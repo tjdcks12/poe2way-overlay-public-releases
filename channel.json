@@ -1,11 +1,11 @@
 {
-  "version": "0.4.23",
-  "notes": "# poe2way desktop 0.4.23\n\n게임 데이터를 0.5.5h 패치에 맞췄습니다. 크래프팅 시뮬레이터 카탈로그·가중치와 AI Agent의 게임 자료·검색 정규식이 새 패치 기준으로 갱신됩니다. 이번 패치로 바뀐 아이템·옵션은 없어 동작은 이전과 같습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-11-28T12:20:59.091Z",
+  "version": "0.4.24",
+  "notes": "# poe2way desktop 0.4.24\n\nAI Agent에서 Claude로 대화할 때도 추론 강도를 고를 수 있습니다. 입력창 아래 모델 설정에서 슬라이더로 바꾸면 다음 메시지부터 적용되고, 대화를 새로 시작할 필요가 없습니다. 모델을 고르면 실제로는 '중간'으로 동작하는데 '높음'으로 표시되던 문제도 고쳤습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-11-28T13:59:28.207Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHhNcTY5OXVLdHFwSmdKdzhUbktIeFZrK3p3VDhBS2JPZ2g2WlFNSGRtRG9TSllqQzUvbG9BQThMTzVwbzlnRDBxY3RBVnJwNnhrNGJOcjNnemVrdEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY4MjczCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC4yM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjIzCjNFRThlUDE0YTFmZnp3Q2pzVlhvckpUOHdhc0R2S1doUTdwTU9vbkhHMjVlWFluVGhDcG5iUmNSZmFTNmdjRFlSbC9WOUwwbG5NZURST3BWQWRuaEJ3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.23/poe2way-desktop_0.4.23_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbCt5TzcxTkVGd0U0QkdPNXdrVUExSFdJNGxSMm1Nd2ttRjVkbkNWZnZlR21odjF2MkxyNTNNWXh6VXZzOUNMNTh1UnJPUHR2NnB5SHZaa083ejgrYWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODczODczCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC4yNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjI0Cis1WXlxTUFqNlc5T0F4V01tV2d5T2FhZ1gxTWxDRkZPT0VFUzdrSE5kdysvK3B0Zld5ZmFFdFV1L3grNnk1Z0UwZHBMajBOM2Y1UkVHK2JyYzVoMUNRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.24/poe2way-desktop_0.4.24_x64-setup.exe"
     }
   }
 }
