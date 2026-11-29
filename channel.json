@@ -1,11 +1,11 @@
 {
-  "version": "0.4.27",
-  "notes": "# poe2way desktop 0.4.27\n\n구독 배지가 플랜에 맞게 나옵니다. Premium 플랜은 금색 \"Premium\", 광고 제거 플랜은 \"Supporter\"로 표시하고, 이 PC에 라이선스 키가 없어도 로그인한 계정의 구독을 따릅니다. 관리자 계정도 본인이 구독한 플랜에 맞는 배지가 보입니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-11-29T11:50:39.728Z",
+  "version": "0.4.28",
+  "notes": "# poe2way desktop 0.4.28\n\n빌드 가이드의 스킬·보조 젬 영역에 \"젬 장착 순서\"가 생겼습니다. 스킬 젬과 보조 젬을 이름이 보이는 칩으로 한 줄에 나열해, 액트를 진행하며 어떤 젬을 어떤 순서로 장착하면 되는지 마우스를 올리지 않아도 알 수 있습니다. 보조 젬에는 꽂을 스킬이 함께 표시되고, 스킬보다 먼저 놓인 보조 젬은 따로 알려 줍니다. 가이드 작성자는 칩을 끌어 순서를 바꾸거나 카드 순서로 되돌릴 수 있고, 스킬 카드에도 각 젬의 순서 번호가 보입니다. 가이드 게시에 작성자 이름이 더 이상 필요하지 않습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-11-29T14:22:45.639Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDFQdDJsbG9VTVMrVGhua05adk9SdG00TktUNDhQa0VobW1xa2VVTkNkakZsQVdPRDdJUFJkQ3EvNUFzMnUwKzVOSmFneVhYcFFxOEZnQlJGc1NSZEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUyNzMwCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC4yN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjI3CmxMeGhyWFAwamhCTHR4NWw0TlRHOFRtNkUzWDZXSDJKUFlIM3hJcmo2cjY2L2l1MVNQaXQvT0dCZmhBQU5DVlJiRU5USDRubC9ZeUxGNW0wWXNUN0FRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.27/poe2way-desktop_0.4.27_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDlWQmlhNlFFZnFxTWhrNDBHUkQ2emZUTmxhaVpKRnZvb1IxTnBKeDNYU2FXUXVPNUdUVnh0bXZkSWxoQ052dU9BK244TlFtRzZ4UU5xSEowbGdaY1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYxOTE3CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC4yOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjI4CmxMeExERXhLWnZQRmJLeWJaVkpGMWNTeWRKWHdmTHF4NFpkNnpiYzI3dFlWQnFNZ29zQ1JEL0RCTjZKVCtyOXFWYkd5Z2RRNXZxOTBSNkRZc1JLakR3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.28/poe2way-desktop_0.4.28_x64-setup.exe"
     }
   }
 }
