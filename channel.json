@@ -1,11 +1,11 @@
 {
-  "version": "0.4.30",
-  "notes": "# poe2way desktop 0.4.30\n\n0.4.27부터 앱을 켤 때 데스크톱 창에 \"창에 문제가 생겨 다시 불러오는 중입니다...\"가 잠깐 뜨고, 인터넷 연결이 불안정하면 계속 반복되던 문제를 고쳤습니다. 빌드 가이드에서 AI Agent의 초안 수정 제안 카드가 화면 아래쪽에 떠 있어, 가이드를 아래로 스크롤해도 바로 적용하거나 되돌릴 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-11-29T15:59:20.215Z",
+  "version": "0.4.31",
+  "notes": "# poe2way desktop 0.4.31\n\n빌드 가이드를 읽는 화면에 Mobalytics 원본 가이드 링크가 더 이상 표시되지 않습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-11-29T16:19:27.413Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHhLaUVkUW1lekJPaGprVG5ScFFwMnEyanhLM3ZzNGFtQVh0aGh5RnZIUjkxYXJBRVV5Mzc1aWJaVGxYekRiQTF0dnl0cFg5c2w1a2xqeGtvbDhJcUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY3Nzg3CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC4zMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjMwCjUrMDgyMDBGSzVHNTFHUWFtaEMwcDBydEovREpUcWpRNk1NVkNqcmtyUmFiQ3ZqYXd4M0RzdDhDRFpSM2FTZzIrWW82S0ZsZnV5QWlGMmNSc3c4QkJBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.30/poe2way-desktop_0.4.30_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDdGQy9oNys1dWFzSkNTQ3BVZ3VKL1lyRlJQeUdWa3BldVIrZ0lveUg0YlA2VHo3M1A1d3pjQzNDVU8vQkUzNzVwUlhXdEN5UjJRLzE0ZStvM2pRSVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY4OTg4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC4zMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjMxCkhKVys5MUM0ZENFZWdjMDZCb1ZYd2F6YzY3bmNQcE01cmxTdk9kR1c4bGhwbmhIYVh2WjRzZEhGUEdhYTFMSXd5Z2tJQmVuQ3VENDUySXhJdWxDNkNBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.31/poe2way-desktop_0.4.31_x64-setup.exe"
     }
   }
 }
