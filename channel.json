@@ -1,11 +1,11 @@
 {
-  "version": "0.4.29",
-  "notes": "# poe2way desktop 0.4.29\n\nAI Agent가 빌드 가이드의 젬 장착 순서를 다룰 수 있습니다. 가이드를 읽을 때 작성자가 정한 젬 장착 순서(보조 젬은 꽂을 스킬과 함께)를 알고 \"다음에 어떤 젬을 장착하면 되는지\"에 답하고, 가이드 초안을 만들거나 고칠 때 젬 장착 순서도 제안합니다. 제안은 지금처럼 확인 카드로 보여 주고, 적용해야 반영됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-11-29T15:12:12.126Z",
+  "version": "0.4.30",
+  "notes": "# poe2way desktop 0.4.30\n\n0.4.27부터 앱을 켤 때 데스크톱 창에 \"창에 문제가 생겨 다시 불러오는 중입니다...\"가 잠깐 뜨고, 인터넷 연결이 불안정하면 계속 반복되던 문제를 고쳤습니다. 빌드 가이드에서 AI Agent의 초안 수정 제안 카드가 화면 아래쪽에 떠 있어, 가이드를 아래로 스크롤해도 바로 적용하거나 되돌릴 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-11-29T15:59:20.215Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDREOW9ZTG04MFdKWklSWGxZZ3cveDVqRW9MalZ5WnMvZGZUQzZ5ZlBEZ3I5UUdub0hMOVVxUGxiaG56QnY5Y2ZwRmtxVERUODBkdkpzMXJleUdHT2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY0NzQ5CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC4yOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjI5CitycjljbFZ5bDRTRmxmZDFNY3pzbDZ3QWJOOW5xQzFSbUZJZDltalhxb1o2R2p6V04ybE9NOURmTUp6TW0ra2tjRGtpdndXdW11dTRGOUphQWNJYkFnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.29/poe2way-desktop_0.4.29_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHhLaUVkUW1lekJPaGprVG5ScFFwMnEyanhLM3ZzNGFtQVh0aGh5RnZIUjkxYXJBRVV5Mzc1aWJaVGxYekRiQTF0dnl0cFg5c2w1a2xqeGtvbDhJcUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY3Nzg3CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC4zMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjMwCjUrMDgyMDBGSzVHNTFHUWFtaEMwcDBydEovREpUcWpRNk1NVkNqcmtyUmFiQ3ZqYXd4M0RzdDhDRFpSM2FTZzIrWW82S0ZsZnV5QWlGMmNSc3c4QkJBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.30/poe2way-desktop_0.4.30_x64-setup.exe"
     }
   }
 }
