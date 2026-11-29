@@ -1,11 +1,11 @@
 {
-  "version": "0.4.24",
-  "notes": "# poe2way desktop 0.4.24\n\nAI Agent에서 Claude로 대화할 때도 추론 강도를 고를 수 있습니다. 입력창 아래 모델 설정에서 슬라이더로 바꾸면 다음 메시지부터 적용되고, 대화를 새로 시작할 필요가 없습니다. 모델을 고르면 실제로는 '중간'으로 동작하는데 '높음'으로 표시되던 문제도 고쳤습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-11-28T13:59:28.207Z",
+  "version": "0.4.25",
+  "notes": "# poe2way desktop 0.4.25\n\n빌드 가이드의 장비 카드와 마우스를 올리면 뜨는 툴팁에서, 가이드 작성자가 ★로 지정한 중요 옵션 앞에 금색 별이 보입니다. 상점 검색 정규식과 따라가기 우선 목표에 쓰이는 옵션을 가이드를 보는 쪽에서도 한눈에 알 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-11-29T08:08:30.772Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbCt5TzcxTkVGd0U0QkdPNXdrVUExSFdJNGxSMm1Nd2ttRjVkbkNWZnZlR21odjF2MkxyNTNNWXh6VXZzOUNMNTh1UnJPUHR2NnB5SHZaa083ejgrYWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODczODczCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC4yNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjI0Cis1WXlxTUFqNlc5T0F4V01tV2d5T2FhZ1gxTWxDRkZPT0VFUzdrSE5kdysvK3B0Zld5ZmFFdFV1L3grNnk1Z0UwZHBMajBOM2Y1UkVHK2JyYzVoMUNRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.24/poe2way-desktop_0.4.24_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDhhRTdMSUpRUGJNT1pTVHdKYUFlYjVtREVxazJQR013YXpPZXZkNXhBQUFTcFRnTHNDeHJrcTVxWEdpeVI5SFg5QzZrc1pMeVRPc2hldDJjY1J0N0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM5MzczCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC4yNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjI1CmNzbjNTK2laREJpbi9mZkF2bWRBS25QYTI3a2N5T1BVMkJpdlRLNnRmditub3RHOWYxWXFXa0x4L3oxc3RFQTN3VlRtc0prQlpLQ0JlN3JydmVLMkNRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.25/poe2way-desktop_0.4.25_x64-setup.exe"
     }
   }
 }
