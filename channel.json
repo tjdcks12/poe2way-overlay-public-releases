@@ -1,11 +1,11 @@
 {
-  "version": "0.4.26",
-  "notes": "# poe2way desktop 0.4.26\n\n빌드 가이드의 PoB 가져오기가 PoB를 그대로 가져오면서 확인할 점을 알려 줍니다. 주 스킬이 꺼져 있거나 없는 그룹은 보조 젬을 주 스킬로 올리지 않고 주 스킬 자리를 비워 두며(\"확인 필요\"), 스킬을 고르기 전에는 게시할 수 없습니다. 가져오기 전에 젬·장비 세트 공유, 꺼진 젬, 같은 구성 반복 같은 확인 항목을 목록으로 보여 줍니다. 무기 Set 1/Set 2 버튼이 빌드 변형 목록을 가리지 않고, 가이드 제목 영역이 아래 카드와 같은 폭으로 맞춰졌습니다. 구독 중이면 상단 바에 Premium 배지가 보입니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-11-29T11:02:28.183Z",
+  "version": "0.4.27",
+  "notes": "# poe2way desktop 0.4.27\n\n구독 배지가 플랜에 맞게 나옵니다. Premium 플랜은 금색 \"Premium\", 광고 제거 플랜은 \"Supporter\"로 표시하고, 이 PC에 라이선스 키가 없어도 로그인한 계정의 구독을 따릅니다. 관리자 계정도 본인이 구독한 플랜에 맞는 배지가 보입니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-11-29T11:50:39.728Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDRoMnNRclA5T1dGOU1rb2tiRzUrbW9mUHVPalZFUWNBWVBJRGRVN3hVUmJ5QnBCZGlid2lnRW9mbEwyNVlTdDRrRkI5NVFzNE5yRENDdHpNZ1VrSFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ5ODEwCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC4yNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjI2CmdyYnlzRTZnVDZ4dTIvVitDWnduM3VCZ0xlWDJZa01QbEdaUmNEQnN5R3RpY2JvcFJYSkQ0TlNMakdNLzliVk9ZMjNidGdDVUhTUlVjemJBWEd2cUN3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.26/poe2way-desktop_0.4.26_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDFQdDJsbG9VTVMrVGhua05adk9SdG00TktUNDhQa0VobW1xa2VVTkNkakZsQVdPRDdJUFJkQ3EvNUFzMnUwKzVOSmFneVhYcFFxOEZnQlJGc1NSZEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUyNzMwCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC4yN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjI3CmxMeGhyWFAwamhCTHR4NWw0TlRHOFRtNkUzWDZXSDJKUFlIM3hJcmo2cjY2L2l1MVNQaXQvT0dCZmhBQU5DVlJiRU5USDRubC9ZeUxGNW0wWXNUN0FRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.27/poe2way-desktop_0.4.27_x64-setup.exe"
     }
   }
 }
