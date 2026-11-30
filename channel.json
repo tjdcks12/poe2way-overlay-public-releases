@@ -1,11 +1,11 @@
 {
-  "version": "0.4.35",
-  "notes": "# poe2way desktop 0.4.35\n\n이번 버전은 일반판 기능에 바뀐 점이 없습니다. 이전 버전과 똑같이 동작합니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-11-30T14:00:49.239Z",
+  "version": "0.4.36",
+  "notes": "# poe2way desktop 0.4.36\n\n이번 버전은 일반판 기능에 바뀐 점이 없습니다. 이전 버전과 똑같이 동작합니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-11-30T14:27:35.634Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDBzZzhIUlNodzBvUWNmYU1yc1VMcFdrbENIWWkxVHVZVXh1TWYvZ3Y2OEF1WWhWd2puckhXVkl5OTNGT044Q0J2R3lqRVdPRU1ZTjVzbHYvcGJIaFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ3MDA5CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC4zNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjM1CnVFdkJubG1IcTRZanlkK0VYcXZpWFVCc1dWUkczNWRXTENqMEpsWlFrUTdBYWNmUkRRSTRiMDJhREg1Wis4SFJlN25sOUFSYTRvNEg3eGxqSHBXN0JnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.35/poe2way-desktop_0.4.35_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDY4SS9uWUZ0TUtuSlg5dWUzRjdzNm1yOSs4RDBPUFdLemlRMjNpdDN1OVUxa09zcDd3WnRpdFBHellxQ0NOc3ZYUE9qZE44K0JqZ2xTcE1Fck1Ca2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ4NjIwCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC4zNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjM2CnIxOTQvRU1qbXRLaVE5STNHK3FRcmUvZHVBR0xUVmhwNXZXQlMyaHEvTmlLdzBEN1JYK3Zjb1QwRHAvTlJrV2d3Tjd3eThKeVRMa2NpbTZNbHFlR0J3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.36/poe2way-desktop_0.4.36_x64-setup.exe"
     }
   }
 }
