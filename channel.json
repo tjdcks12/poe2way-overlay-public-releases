@@ -1,11 +1,11 @@
 {
-  "version": "0.4.41",
-  "notes": "# poe2way desktop 0.4.41\n\n게임 위 빌드 가이드 창에서 빌드 변형을 직접 바꿀 수 있습니다. 변형 이름 양옆의 화살표로 이전·다음 변형을 보고, \"레벨에 맞추기\"를 누르면 다시 캐릭터 레벨에 맞는 변형으로 돌아갑니다. 고른 변형은 같은 가이드를 새로고침해도 유지됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-11-30T17:07:31.796Z",
+  "version": "0.4.42",
+  "notes": "# poe2way desktop 0.4.42\n\n게임 위 빌드 가이드 창을 더 간결하게 정리했습니다. 빌드 변형 줄은 화살표와 변형 이름만 한 줄로 보이고, 상점 검색 정규식의 설명 문구를 뺐습니다. 스킬 젬과 보조 젬에는 가이드 페이지와 같은 장착 순서 번호가 붙습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-11-30T17:44:01.756Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDd3cTlYYU5OUlFGa3VYd04yczl4bUVmNk1rTjFQTlJjdnpXUnBqRXlTRzBUYk4zdU1ZNlZRQXdGRnZ2UjBBMlo3RS9YL0U2SkhCQmp4OUVlTVQzQVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU4MjUwCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC40MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjQxCmwrY3pMaXFHaElxMzNMaVJmTXZCeUlzcGlQTHNEYjBpRHNGbDAzZFRUQ1JmNS9FMWgxL2t2U0VpajRIc3MyWmx6NU56bytBa09lbW1CVEY1VEJjNkJRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.41/poe2way-desktop_0.4.41_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHdBK1h2S1pyL1FGVUFESWhjcXBaL0lrcHZ0bVNqN2d5OUlmQUMxeHJUMmhNU2pVQ0lrSGt4WU81YWd2T09iVVpiaWFScmJJVmpkeE9rQjhZbnpDcEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYwNDI0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC40Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjQyCkhuVklUaTVCb3NWaG5GejNGS3VqVVZVTnd2YS9wNnN1M3VzODgrYVFjbmdSNmFKVVhhRnh1UXpzdndjaG5NMERzNFNZVjh1cWthRzFXVmxyR3Q0OUJRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.42/poe2way-desktop_0.4.42_x64-setup.exe"
     }
   }
 }
