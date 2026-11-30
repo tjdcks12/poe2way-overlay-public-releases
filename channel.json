@@ -1,11 +1,11 @@
 {
-  "version": "0.4.42",
-  "notes": "# poe2way desktop 0.4.42\n\n게임 위 빌드 가이드 창을 더 간결하게 정리했습니다. 빌드 변형 줄은 화살표와 변형 이름만 한 줄로 보이고, 상점 검색 정규식의 설명 문구를 뺐습니다. 스킬 젬과 보조 젬에는 가이드 페이지와 같은 장착 순서 번호가 붙습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-11-30T17:44:01.756Z",
+  "version": "0.4.43",
+  "notes": "# poe2way desktop 0.4.43\n\n게임 위 빌드 가이드 창의 스킬 젬 카드와 보조 젬이 장착 순서 번호대로 정렬됩니다. 번호가 1, 4, 9, 6처럼 뒤섞여 보이던 문제를 고쳤습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-11-30T18:11:32.545Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHdBK1h2S1pyL1FGVUFESWhjcXBaL0lrcHZ0bVNqN2d5OUlmQUMxeHJUMmhNU2pVQ0lrSGt4WU81YWd2T09iVVpiaWFScmJJVmpkeE9rQjhZbnpDcEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYwNDI0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC40Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjQyCkhuVklUaTVCb3NWaG5GejNGS3VqVVZVTnd2YS9wNnN1M3VzODgrYVFjbmdSNmFKVVhhRnh1UXpzdndjaG5NMERzNFNZVjh1cWthRzFXVmxyR3Q0OUJRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.42/poe2way-desktop_0.4.42_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDJmcXdkZUpyT3VXZjloZ0l4Tnc1LzZUQUpDcnVudTRRK3pXbEp1Zlp1bkdnaGtWd1l6anRzWjdvUVBZWnFVMnh5NnFCVW5GVzZGSjZTWllybmJ0ZUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYyMDU3CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC40M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjQzCklHU1ZNU08vdVlBVUd1R0RMb01xaHk4TlNPMTU5NUt4MWNWUVUvaCtpTCtYZVVsVUhCdGp3QTFONGVQd2xFNmFDVDZqSTZyQWlYTXpNMGdETlBQaUN3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.43/poe2way-desktop_0.4.43_x64-setup.exe"
     }
   }
 }
