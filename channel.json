@@ -1,11 +1,11 @@
 {
-  "version": "0.4.40",
-  "notes": "# poe2way desktop 0.4.40\n\n빌드 가이드 따라가기 창의 스킬 젬 칸에서 보조 젬이 없는 스킬이 칸 가운데로 내려가 보이던 문제를 고쳤습니다. 이제 모든 스킬 젬이 칸 맨 위에 같은 높이로 정렬됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-11-30T16:39:09.879Z",
+  "version": "0.4.41",
+  "notes": "# poe2way desktop 0.4.41\n\n게임 위 빌드 가이드 창에서 빌드 변형을 직접 바꿀 수 있습니다. 변형 이름 양옆의 화살표로 이전·다음 변형을 보고, \"레벨에 맞추기\"를 누르면 다시 캐릭터 레벨에 맞는 변형으로 돌아갑니다. 고른 변형은 같은 가이드를 새로고침해도 유지됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-11-30T17:07:31.796Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDZSUVQzQm1NZWZYV1ZpUlh5QUNZWGFpTXF4cC9NMW9EU3BMNnNLcUhqaE9KcWUzbUpBUnVlZGVmVm9JTlY4V0ZKSklqb1RIT3hyb3dqdlB2ak92bkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU2NTI2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC40MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjQwCmM5TmVxdnI3eGdJQzVGU3JSRnNCa1p2ZnZUeVFOVDR1Z0lvM2tyallRQzU4ZFNqTUVZV3pXYmZyUG8rTTJ6LzFJQXJjdEV1T29SSW9Ed01vbnQ4RkFnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.40/poe2way-desktop_0.4.40_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDd3cTlYYU5OUlFGa3VYd04yczl4bUVmNk1rTjFQTlJjdnpXUnBqRXlTRzBUYk4zdU1ZNlZRQXdGRnZ2UjBBMlo3RS9YL0U2SkhCQmp4OUVlTVQzQVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU4MjUwCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC40MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjQxCmwrY3pMaXFHaElxMzNMaVJmTXZCeUlzcGlQTHNEYjBpRHNGbDAzZFRUQ1JmNS9FMWgxL2t2U0VpajRIc3MyWmx6NU56bytBa09lbW1CVEY1VEJjNkJRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.41/poe2way-desktop_0.4.41_x64-setup.exe"
     }
   }
 }
