@@ -1,11 +1,11 @@
 {
-  "version": "0.4.33",
-  "notes": "# poe2way desktop 0.4.33\n\nAlt+E 아이템 평가 창이 처음부터 결과가 들어올 자리만큼 채워진 상태로 열립니다. 거래소 정보를 받는 동안 작게 열렸다가 결과가 오면 커지던 현상이 없어졌습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-11-30T09:05:22.493Z",
+  "version": "0.4.34",
+  "notes": "# poe2way desktop 0.4.34\n\n빌드 가이드를 아래로 읽다가 위로 살짝 스크롤하면 나타나는 상단 바에 뒤로가기 버튼이 생겼습니다. 이전 화면으로 돌아가려고 맨 위까지 올라가지 않아도 됩니다. 가이드 상단의 가져오기·다운로드 메뉴가 카드에 가려 보이지 않던 문제를 고쳤고, 빌드 플래너 파일을 설치한 뒤 바로 빌드 플래너 폴더를 열 수 있습니다(다운로드 메뉴에서도 열 수 있습니다).\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-11-30T12:48:08.312Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDVzVlBMY28wZCtpVDVvaWYrWDJKQklqZGZCdE1waytZM244d2FRTTFEYllPZkQ1TlgyMFlKOW1rc01aUEJlRnNBK2xPQjk0NnhwRWYwVWxjNk43aFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI5MzI4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC4zM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjMzCmhSVU84YlVwT0NZQTdacFBxU0pQUE9xVDJCZjdJU2JZTVdXUW1USzhROTFDb1ZUdnJGVEprL2l4V3k5aTF0Mm85dEJwS2pVakFwK3YvekNtaWpLdkF3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.33/poe2way-desktop_0.4.33_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHhpbHhPVTN4a2pBRWNoalgxaVdSVDAwTHF3NUxWdjF0dGtaSGg1bFFXVkkzWFl3UWxDWkp1TlZ4bDEwdnhyNWk1WlhSZE8yTXJ0WTlyUTRKMEVzUlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQyNjk4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC4zNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjM0CmxzeE9OZjVUVzZnNUlaaWkxWjVub0Z2LzJDTit2V3hLVWtsdHZRVmg5alo1RDFDQ2Z6MUZnU3RzS0p4eFhjWU5lM1Ezd01hS3lQK2c5S2psQW9TOUFnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.34/poe2way-desktop_0.4.34_x64-setup.exe"
     }
   }
 }
