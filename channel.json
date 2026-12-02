@@ -1,11 +1,11 @@
 {
-  "version": "0.4.50",
-  "notes": "# poe2way desktop 0.4.50\n\n추천 PC 장비 카드의 정리: 제휴 안내 문구는 창 하단 띠 맨 아래에 한 번만 나오고, 카드의 가격은 상품 이름 아래에 표시됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-02T13:59:59.506Z",
+  "version": "0.4.51",
+  "notes": "# poe2way desktop 0.4.51\n\n한국에서는 추천 PC 장비 자리에 쿠팡이 고른 맞춤 상품 배너가 나오고, 상품을 누르면 기본 브라우저로 열립니다. 광고 옆의 \"광고 제거\" 버튼으로 구독 안내를 바로 열 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-02T14:20:57.620Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHp3aXpMem5IdnJPbW5aaWdreklTTWM1N3B2dERKazczMENxeVdsNTB4WVNVMXJSWnM5aXJCdVNFWWs0TzZuc0kvSjg5QjhuOTdLMnAyaUs5SERFV0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE5ODA5CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC41MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjUwCkxROVo5a0tvNE9QOXVkZ0FBeXlrK0xwdUY4R0NBR3l0YXg4NUJGSTlvcG5CYVIzbnRFTGVadFlDaUVyVDg4c2JULzJPUHdCdDlPVzk3a2tBa2IvWUFRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.50/poe2way-desktop_0.4.50_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDZlVzBzbml1RXIyT0xKSDhFbU1EY2NoVyt3VVZNRlF5K1kzUUg0N0dRRWtZdU1vemMrYVEvU2RkUzF0RnJibjYxVGc1YnpxMGE3MmVFd1JPSWVtb2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIxMDQ0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC41MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjUxCmJoY3BpWWR4QnNuOUdqM3FYeDlzU2lOdWhtVUVTUGtVUklDRWlmR2JvUnJjTzJ2WFlNQUhxb0JrVFZSa2pwK29kOS9kVjdRQ3ZmekpMdG5RZHJVZER3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.51/poe2way-desktop_0.4.51_x64-setup.exe"
     }
   }
 }
