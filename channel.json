@@ -1,11 +1,11 @@
 {
-  "version": "0.4.45",
-  "notes": "# poe2way desktop 0.4.45\n\n앱 화면 아래와 양옆에 나오던 광고를 없앴습니다. 설정의 구독 안내 문구도 광고 대신 후원 안내로 바꿨습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-02T06:44:47.003Z",
+  "version": "0.4.46",
+  "notes": "# poe2way desktop 0.4.46\n\n한국에서는 설정의 구독 안내 아래에 추천 PC 장비 카드가 나올 수 있습니다(쿠팡 파트너스, 구독하면 보이지 않음). 카드를 누르면 기본 브라우저로 열립니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-02T09:09:57.799Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHlNekZyd1lZb3RrZXoxeW83T3ZGL0pSandZT21YZFp3Umo2N1lNbGtrMVltZEpDSk1NNTdzWUZQYWwrdllFRVRTRHNyaHRqbVJPbUE4ckV5NGhxR1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTkzNzM4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC40NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjQ1ClJIcEVQdkNBQW4weGN0aFBXRWRxb3dGaFR1ZzFVaFpIdCtHdisyS1o2VWZEZkRLblpDU09ac1pJM0tBcURQaHY3ZVRyYVNmYk54YUZHbVBmSzlrUUFnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.45/poe2way-desktop_0.4.45_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDI2Wkl4eHhrTkh2OWtKL1pwWmpHV1B2SkJrekQzWk1sQXBrMnhlTDVHTkIzTndMMkN5VlpVZVl2aXQ0OTZ3WllUK3VNVy9XOXp4WW5PMlU2L2NuYXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAyNDE3CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC40Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjQ2CmpqUEJaOS94Zm5WRzE2TlV2MHk1MmhyNDYvc0hnRitkbEkxekJUbWFTUVk3Y2NzY3gzeTBycHNlVnNqN2hrSmJjS0hZYWcvczRwMTB2dnJwQ0hEWUF3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.46/poe2way-desktop_0.4.46_x64-setup.exe"
     }
   }
 }
