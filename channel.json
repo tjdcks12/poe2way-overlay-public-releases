@@ -1,11 +1,11 @@
 {
-  "version": "0.4.44",
-  "notes": "# poe2way desktop 0.4.44\n\nAlt+E 아이템 평가 창을 영어 등 다른 언어로 쓸 때, 접속한 거래소가 다른 언어(예: 카카오 거래소)면 아이템 베이스 이름과 합계 줄이 거래소 언어로 나오던 문제를 고쳤습니다. 이제 앱 언어로 나옵니다. 내 빌드 탭에서 바꿀 장비 이름도 앱 언어를 따릅니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-11-30T19:02:50.389Z",
+  "version": "0.4.45",
+  "notes": "# poe2way desktop 0.4.45\n\n앱 화면 아래와 양옆에 나오던 광고를 없앴습니다. 설정의 구독 안내 문구도 광고 대신 후원 안내로 바꿨습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-02T06:44:47.003Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHc4dDNDWENLUndaN2RkTEM1OG1PWWZPaVBXanF4a0dEbVA5SVZaSHl4ZGJaZXN0dlBVK2pVdWt5bE5LZ2tsSlhJTG1PM3VpMm9xaTZXUnFKTkI3TkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY1MTg5CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC40NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjQ0Ci9NbVhkYW4vMnV3Skl1dGNuYnZ5anVMTDZsc3RLbVBoMkwyZHo5U1pkdDF2a3RtWTlxUitObFM3V3U5RUsxLytKQ2FSRUF2RXpmYXRQZXBROXVMc0NBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.44/poe2way-desktop_0.4.44_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHlNekZyd1lZb3RrZXoxeW83T3ZGL0pSandZT21YZFp3Umo2N1lNbGtrMVltZEpDSk1NNTdzWUZQYWwrdllFRVRTRHNyaHRqbVJPbUE4ckV5NGhxR1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTkzNzM4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC40NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjQ1ClJIcEVQdkNBQW4weGN0aFBXRWRxb3dGaFR1ZzFVaFpIdCtHdisyS1o2VWZEZkRLblpDU09ac1pJM0tBcURQaHY3ZVRyYVNmYk54YUZHbVBmSzlrUUFnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.45/poe2way-desktop_0.4.45_x64-setup.exe"
     }
   }
 }
