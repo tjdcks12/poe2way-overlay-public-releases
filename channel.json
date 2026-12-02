@@ -1,11 +1,11 @@
 {
-  "version": "0.4.47",
-  "notes": "# poe2way desktop 0.4.47\n\n액트 가이드 챕터 위에 그 지역의 몬스터 레벨이 표시됩니다. 레벨업 로그로 캐릭터 레벨을 알면 레벨 차이와 경험치 페널티 여부를 색으로 알려 줍니다(초록은 페널티 없음, 주황·빨강은 페널티 구간).\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-02T11:33:38.434Z",
+  "version": "0.4.48",
+  "notes": "# poe2way desktop 0.4.48\n\n설정 탭의 추천 PC 장비 카드에 아마존 상품이 추가됐습니다. 한국 외 지역에서는 아마존 상품이, 한국에서는 쿠팡 상품이 나오고, 탭을 열 때마다 다른 상품이 보입니다. 구독자에게는 나오지 않습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-02T13:00:26.331Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDVXTFRpM21EZ2VCeUowZHp0czFxb2x5VlZRd1VQSEZGTXFBZHo4RnZDZzZSQ2xWc3Bia1IreWlJRGVUeEZJRlQxeklwbzNMdXQ0Uy9FYWJ0RUFwQXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjExMDQ4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC40N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjQ3CkFVRHBhZDQ4ZGNMOU9YbkJaenRIejVWK1NsUmtVS0xoV1g4VjZHTVdrRFJ2SjRWVnV0YTRHMy9zajFpUTVwSGpMQno3VnRDNWRyZjArMGY1ZnNQZEF3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.47/poe2way-desktop_0.4.47_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDZlQnVhRFRXMDB1TVcvSGpWVVEvamZtbm9mRVZmektHaEdIVmlaT0IvNHZ4Sk5TQnJJejUyVFdtcVFRTHYxZDR3V1NVK25EZE8zbVpBR1JONWZIWVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE2MTkyCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC40OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjQ4CmRIRTdOMitlVTJ4dU9JSFIrM1JpNy9VZnByd3JCRHp1dTRTcTZqOXQzZ2VTN2k4UFd5anF6cmpYODFLRW5xZmgxTE05M3FWdnFDNTFCR1JhVWhrbURRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.48/poe2way-desktop_0.4.48_x64-setup.exe"
     }
   }
 }
