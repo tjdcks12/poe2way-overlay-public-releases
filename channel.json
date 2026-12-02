@@ -1,11 +1,11 @@
 {
-  "version": "0.4.60",
-  "notes": "# poe2way desktop 0.4.60\n\n설명 카드와 기본 말풍선이 함께 뜨던 문제를 고쳤습니다. 빌드 가이드 머리글의 버튼처럼 설명이 있는 영역 안의 버튼, 상단 메뉴에서도 이제 앱 스타일 설명 카드 하나만 마우스 아래 요소의 설명으로 뜹니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-02T19:20:57.613Z",
+  "version": "0.4.61",
+  "notes": "# poe2way desktop 0.4.61\n\n액트 가이드의 참고가 중요·필수·공략 팁·선택 보상·리그 보상·안내로 나뉘어 보입니다. 중요한 내용은 챕터 위 경고 상자에, 선택·리그 보상은 보상 표에, 팁은 공략 팁 상자에 모였고, 패치 한정 내용에는 버전이 표시됩니다. 등록된 이미지가 있는 보스는 다시 이름을 눌러 이미지를 볼 수 있습니다. 웹사이트가 기존 방식으로 돌아가면 앱도 예전처럼 보입니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-02T20:47:48.039Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDgxZFgzOEdUcS9xVU9kMUZFRFJGb0dtemZUSGxOeVJsT1lsd09mWUVWR1A1YklrOXZQV3FuL20yNSs2cjhMaEtsY2hSNXNsVzZZQWxvZnR2cWFpM2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM5MDc4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC42MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjYwClBnWlp4WHRLK0xhemNlNEVOUmx0TnpJVjdzMTBqWHFCZytDa04rSFRCR0RaRmJ6ZUdIMER6d2JIcXhFa1lKZ0VCTHNIRnRSU3JIZjROMDgyU3JaVUJ3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.60/poe2way-desktop_0.4.60_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDBVTVpNOEI1VXJnSWJhdnNOUFROeE9LMVJjUm45c1FwRjE2MlN2UmoxUVRyTDFoK1VqL2trWTc3YmNDZlczZ09tZGorQjRPc1BuNUVMMXJ5d2hrK2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ0Mjc3CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC42MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjYxCnpnZGRzWnprTW9yNVlvVFo4aEc2MjhYRVNIc1hLUkRYaXZKYkovS1JydXo1Y2xIMzQ2QmxhV3h5aG1HYmJYSmNqUHNmdzdxYldjdnh0VmZVMkl1aENnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.61/poe2way-desktop_0.4.61_x64-setup.exe"
     }
   }
 }
