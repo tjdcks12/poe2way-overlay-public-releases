@@ -1,11 +1,11 @@
 {
-  "version": "0.4.56",
-  "notes": "# poe2way desktop 0.4.56\n\nAlt+E로 아이템 평가 창을 열 때 창이 작게 떴다가 커지던 문제를 고쳤습니다. 이제 새 아이템을 다 그린 크기로 바로 열립니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-02T17:00:56.237Z",
+  "version": "0.4.57",
+  "notes": "# poe2way desktop 0.4.57\n\n희귀·마법 장비, 주얼, 경로석도 Alt+E 때 바로 유사 매물을 찾습니다(설정의 \"유사 매물 자동 검색\"이 켜져 있을 때). 평가 창 검색 바의 가격 화폐·판매 상태·등록 기간 칸이 잘리지 않고 고른 값이 다 보이며, 좁은 배치에서는 검색 버튼이 아래 줄로 내려갑니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-02T18:09:38.923Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDhMRlBWY3FzaU9ycldLYmdiMytKM1RmTExtelZMWTRKOURMb09wbzBLVm1Za3pyaGU5TlBPNUY4R2o1SEV5QVd2eEVPeUdMb0tUVm5MRmdBVzF3cFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjMwNjQ1CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC41Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjU2CjREeWZ3M0htYWFkMWxnNFZDRDd2K1hMaHYvby9CVXhObjlCN3QwVlVJSHdBQ1dsVkJtZ0xSU253N1BGMDdDWXEyTjZrclJFWVlEOFduK3NXZDkzM0J3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.56/poe2way-desktop_0.4.56_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDB0VFFDK0w0MnhIVDBxSzVwS2ZwS3NVT21GNTFxb01KRzNBTXNLTGw3YVpwaEhReFhpbzRHcFRLZEdnUHh6d2ZLSUpQMEdIc3NKSlpvV21rZXF3VUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM0NzYzCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC41N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjU3CmRkbXUrc1BqODA5OVlJRzM1bnp4dEpudGVBK2cxZldVNzBqMXcxaTIzOFlPQXlwL0ZpYVVseStrNTczSlR6d09xRVVIa2NqOHpua25MVWZXcFN2bkRnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.57/poe2way-desktop_0.4.57_x64-setup.exe"
     }
   }
 }
