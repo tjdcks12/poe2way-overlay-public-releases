@@ -1,11 +1,11 @@
 {
-  "version": "0.4.52",
-  "notes": "# poe2way desktop 0.4.52\n\n게임 위 오버레이(액트 가이드·빌드 가이드·마켓) 하단에 얇은 추천 상품 띠가 나옵니다(한국은 쿠팡, 그 외 지역은 아마존). 구독자에게는 나오지 않으며, 띠의 \"광고 제거\"로 구독 안내를 열 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-02T14:43:14.475Z",
+  "version": "0.4.53",
+  "notes": "# poe2way desktop 0.4.53\n\n빌드 가이드 목록에 검색과 직업 필터가 생겼습니다. 빌드 이름·작성자로 찾고, 직업 초상화를 눌러 직업별로 거른 뒤 전직까지 고를 수 있으며, 최신순과 좋아요순으로 정렬할 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-02T15:08:51.710Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDhFTU5IMjJWcno5SHRwRGp5Rko4SUVrek5DM1lKZ052aDEvOGVaY3Y3OG1pNForY3hoY0xMRWdTU3g1UHZNKzVHSFhZMTRVV0hUdnZlVHh3b0Z2WGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIxNzgxCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC41Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjUyCnFheHl2NFZHSDZPT1hlMEQzeEcrSlR1WGNndlBJbTdIWlF3dmhaMStYOUt5Mll0RW1ZRWg0TzNwM21KWTZmZStaSG9hMjZTaDdyb0RqanhUek9rVUNnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.52/poe2way-desktop_0.4.52_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDdLdlFGbDUyZzdrVURSZDRXajg5a1oyYmVDK2VXRlJzeFprK1o3elZhVzJKTVZ2RURNOWhDdUJiQ1FEVDJNNkJxdjZmeTB5SXR5MXN0Z3dld2xMSVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIzOTIxCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC41M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjUzCjB3MThjcy9qN1pEQnhUKzRLdGFSOHY1WS8vU2JGOS9rYm9XR2FoVG5VU0tRNHh6TG13MStqY0JTdGJSMDJPNHUzNFN0ZlNpVWU3VjJJK3NWMUtNY0RRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.53/poe2way-desktop_0.4.53_x64-setup.exe"
     }
   }
 }
