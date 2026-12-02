@@ -1,11 +1,11 @@
 {
-  "version": "0.4.51",
-  "notes": "# poe2way desktop 0.4.51\n\n한국에서는 추천 PC 장비 자리에 쿠팡이 고른 맞춤 상품 배너가 나오고, 상품을 누르면 기본 브라우저로 열립니다. 광고 옆의 \"광고 제거\" 버튼으로 구독 안내를 바로 열 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-02T14:20:57.620Z",
+  "version": "0.4.52",
+  "notes": "# poe2way desktop 0.4.52\n\n게임 위 오버레이(액트 가이드·빌드 가이드·마켓) 하단에 얇은 추천 상품 띠가 나옵니다(한국은 쿠팡, 그 외 지역은 아마존). 구독자에게는 나오지 않으며, 띠의 \"광고 제거\"로 구독 안내를 열 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-02T14:43:14.475Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDZlVzBzbml1RXIyT0xKSDhFbU1EY2NoVyt3VVZNRlF5K1kzUUg0N0dRRWtZdU1vemMrYVEvU2RkUzF0RnJibjYxVGc1YnpxMGE3MmVFd1JPSWVtb2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIxMDQ0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC41MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjUxCmJoY3BpWWR4QnNuOUdqM3FYeDlzU2lOdWhtVUVTUGtVUklDRWlmR2JvUnJjTzJ2WFlNQUhxb0JrVFZSa2pwK29kOS9kVjdRQ3ZmekpMdG5RZHJVZER3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.51/poe2way-desktop_0.4.51_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDhFTU5IMjJWcno5SHRwRGp5Rko4SUVrek5DM1lKZ052aDEvOGVaY3Y3OG1pNForY3hoY0xMRWdTU3g1UHZNKzVHSFhZMTRVV0hUdnZlVHh3b0Z2WGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIxNzgxCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC41Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjUyCnFheHl2NFZHSDZPT1hlMEQzeEcrSlR1WGNndlBJbTdIWlF3dmhaMStYOUt5Mll0RW1ZRWg0TzNwM21KWTZmZStaSG9hMjZTaDdyb0RqanhUek9rVUNnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.52/poe2way-desktop_0.4.52_x64-setup.exe"
     }
   }
 }
