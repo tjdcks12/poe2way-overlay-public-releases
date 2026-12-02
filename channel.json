@@ -1,11 +1,11 @@
 {
-  "version": "0.4.59",
-  "notes": "# poe2way desktop 0.4.59\n\n앱의 모든 창(데스크톱 창, 아이템 평가·마켓·가이드·트래커 등 게임 위 창)에서 버튼과 항목에 마우스를 올렸을 때 뜨던 기본 말풍선을 앱 스타일의 설명 카드로 바꿨습니다. 잠깐 올려 두면 마우스 아래에 뜨고 창 밖으로 잘리지 않으며, 벗어나거나 누르면 닫힙니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-02T18:56:55.122Z",
+  "version": "0.4.60",
+  "notes": "# poe2way desktop 0.4.60\n\n설명 카드와 기본 말풍선이 함께 뜨던 문제를 고쳤습니다. 빌드 가이드 머리글의 버튼처럼 설명이 있는 영역 안의 버튼, 상단 메뉴에서도 이제 앱 스타일 설명 카드 하나만 마우스 아래 요소의 설명으로 뜹니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-02T19:20:57.613Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHdJdk5Yenl3L09CUVZnRkIvS1FldWp0UzlIM2FjVXBaMG1PbXVablJCNkNwUHZlcmRFbUMvZS9aRHprbFFVUUVxdkpwNlQ1Z01mS1laK2RmM0lpZFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM3NTM4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC41OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjU5ClFnUW9lQlE3eXV5ZnV1cGNrNTBuRW9sRnBnQnFYd3NlYWo5cWs4NkUraEdGOFdWVXlZZTZLcllaSFBmT0lnZXNmcC9QcWIvWTdnT0FuT2hRVDM5ZUFnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.59/poe2way-desktop_0.4.59_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDgxZFgzOEdUcS9xVU9kMUZFRFJGb0dtemZUSGxOeVJsT1lsd09mWUVWR1A1YklrOXZQV3FuL20yNSs2cjhMaEtsY2hSNXNsVzZZQWxvZnR2cWFpM2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM5MDc4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC42MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjYwClBnWlp4WHRLK0xhemNlNEVOUmx0TnpJVjdzMTBqWHFCZytDa04rSFRCR0RaRmJ6ZUdIMER6d2JIcXhFa1lKZ0VCTHNIRnRSU3JIZjROMDgyU3JaVUJ3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.60/poe2way-desktop_0.4.60_x64-setup.exe"
     }
   }
 }
