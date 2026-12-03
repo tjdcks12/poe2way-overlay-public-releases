@@ -1,11 +1,11 @@
 {
-  "version": "0.4.64",
-  "notes": "# poe2way desktop 0.4.64\n\n이번 버전은 일반판 기능에 바뀐 점이 없습니다. 이전 버전과 똑같이 동작합니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-03T11:29:42.022Z",
+  "version": "0.4.65",
+  "notes": "# poe2way desktop 0.4.65\n\n빌드 가이드 편집기를 다듬었습니다. 글자 색이 선택한 게임 용어에도 적용되고, \"기본\"을 고르면 색이 지워지며, 색 위에 새 색을 칠하면 바뀝니다. 문단 메뉴에 제목 3과 인용이 생겼고, 되돌리기·다시 하기 뒤에도 커서가 바뀐 자리에 남습니다. 모바일리틱스에서 가져온 가이드는 줄바꿈이 문단으로 나뉘고 빈 줄은 한 줄까지만 남으며, 가이드 본문의 문단 간격이 편집기와 같아졌습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-03T14:49:39.529Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDVYNUt6SFhtUFJnQlp3bGNXUG5ySHMrSWE2WjVIVmIxNnJMbVNaS2lQY0VyRlNmYW8wVVAwK0FFaVp6emlGQVFCOGtkTDdZN1Q2MldUazMwcXFtZmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk3MTUzCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC42NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjY0CjlKZDErOEhTWFFSMjZ1ZFkwTStQZEFEaTJZMXRTbU0yWVNqaDhabGRySUhYMzFCK1h3VlExWHRtR1NEeGNvemZFNzZJVEs0MlA2THhJclVnODNEcERBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.64/poe2way-desktop_0.4.64_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHgyVE11VVQvQ0FTQ2lSZDJlVWMxcm9WVUpKZUZBWmNHZmFEOGRoTzNDY29wUHBXcnlQQjBrMm9UYVVJMHYwZ2pzeGUxSWN3QVN4dyt5WFJaUDJtMlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA4OTYzCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC42NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjY1CmZtOXhTVm5CYWVJSFFYK0xBM2NHalQ2OVczeldvUnpHenRVdkhOMWdxc3IrMmg1ViswNVpQcVNRblhaQVBGSGd1aGsrMllXUHlrdFFiYmJxVytJOEJ3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.65/poe2way-desktop_0.4.65_x64-setup.exe"
     }
   }
 }
