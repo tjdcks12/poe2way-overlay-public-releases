@@ -1,11 +1,11 @@
 {
-  "version": "0.4.66",
-  "notes": "# poe2way desktop 0.4.66\n\n게임 위 액트 가이드에 간소화 보기가 생겼습니다. 맨 위 메뉴의 접기 버튼을 누를 때마다 기본 → 간단히 → 바 형태로 바뀝니다. 간단히 보기는 타이머·불투명도·지역 줄을 숨기고, 바 형태는 챕터 이름과 이전·완료·다음 버튼, 목적·필수·보상만 남기며 창 높이가 내용에 맞춰 줄어듭니다. 게임이 관리자 권한으로 실행 중일 때 게임 위 창을 끌어 옮긴 자리가 저장되지 않아 다음 챕터로 넘기면 원래 자리로 돌아가던 문제를 고쳤습니다. 자동 따라가기를 켰을 때 지금 있는 지역이 보고 있는 챕터와 다르면 지도가 \"저장된 지형이 없습니다\"로 비던 문제도 고쳐, 이제 챕터 지도가 그대로 보입니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-03T15:36:35.671Z",
+  "version": "0.4.67",
+  "notes": "# poe2way desktop 0.4.67\n\n게임 위 액트 가이드를 바 형태로 줄여도 창 하단의 추천 상품 띠가 나옵니다. 광고가 나오지 않는 계정에서는 바 높이가 이전과 같습니다. 그 밖의 동작은 이전 버전과 같습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-03T18:58:01.390Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDRMZGdaOFpVbzhDUmZxNW5sYmFLZG5kQlNkOFRRY3YyUnpmazNqYzFSVW1NRVIzS0x5K2QxRXhpZlM2YTNLeVdFdVVnK3Jwak9XaE1LNnNWZnU0d0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzExOTgxCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC42Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjY2CjdvTnRpWVdMVGgwQjZhb2FNaXg4TG12SjBvOHpNUXF1ZW52V0Irb2FpeU15Uk9JQnlVNE9QNzYrMmg0SHcvSDZoakNtNmVkR0JYZGIyaERhcDdrZkFRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.66/poe2way-desktop_0.4.66_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHh2V1QxdW1aaEhXa1lSZWRZWFNiRE9jeEVKMS9pVlVibm1ETW80ZDV4NVpMTCtWOWI4NVhtcGFUQ3Fnd2kvcEhnemFsVzJjbFlIbFBmTlFLSUpON3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI0MTA0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC42N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjY3CkF2RkdJdm41OFNwdlhYTGVwSU8vSTJsNDJlcWFGL25CMnhDNXRZMDhubmI2Q1h5WGNtUEhmSjIzNllkS3NONEpkOFJ3dTlTZ3hBT3EzTUhJM251bUN3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.67/poe2way-desktop_0.4.67_x64-setup.exe"
     }
   }
 }
