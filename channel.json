@@ -1,11 +1,11 @@
 {
-  "version": "0.4.61",
-  "notes": "# poe2way desktop 0.4.61\n\n액트 가이드의 참고가 중요·필수·공략 팁·선택 보상·리그 보상·안내로 나뉘어 보입니다. 중요한 내용은 챕터 위 경고 상자에, 선택·리그 보상은 보상 표에, 팁은 공략 팁 상자에 모였고, 패치 한정 내용에는 버전이 표시됩니다. 등록된 이미지가 있는 보스는 다시 이름을 눌러 이미지를 볼 수 있습니다. 웹사이트가 기존 방식으로 돌아가면 앱도 예전처럼 보입니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-02T20:47:48.039Z",
+  "version": "0.4.62",
+  "notes": "# poe2way desktop 0.4.62\n\n0.4.60에서 업데이트한 뒤 액트 가이드가 예전 참고 형식으로 보이던 문제를 고쳤습니다. 이전 버전이 저장한 가이드를 한 번 새로 받아 중요·공략 팁·보상 표가 정상으로 표시됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-03T04:30:47.682Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDBVTVpNOEI1VXJnSWJhdnNOUFROeE9LMVJjUm45c1FwRjE2MlN2UmoxUVRyTDFoK1VqL2trWTc3YmNDZlczZ09tZGorQjRPc1BuNUVMMXJ5d2hrK2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ0Mjc3CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC42MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjYxCnpnZGRzWnprTW9yNVlvVFo4aEc2MjhYRVNIc1hLUkRYaXZKYkovS1JydXo1Y2xIMzQ2QmxhV3h5aG1HYmJYSmNqUHNmdzdxYldjdnh0VmZVMkl1aENnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.61/poe2way-desktop_0.4.61_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC9EMElWUTJnUndHUkgrMUpoQnFqYkhsTnpaQ1FnVUJnaUc5RlRNTENadTdpRmZwYjA0MkNDRG9WTnpjM3lGSHlhbGxLeWU1Rzl6TnRZNmlOY2R1RWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjcyMDUyCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC42Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjYyCitDSWc4ZUxUMXlXbno4ZHd0NWhZdWl5Q0FkWDdVTEE3WGJOZ0lnVUk0YXVIM20xcEkzRWtNRjNsQVVXNVZicmhyemZraFg2eG5YWTBwMVBpcUZkN0FnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.62/poe2way-desktop_0.4.62_x64-setup.exe"
     }
   }
 }
