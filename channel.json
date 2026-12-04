@@ -1,11 +1,11 @@
 {
-  "version": "0.4.69",
-  "notes": "# poe2way desktop 0.4.69\n\n빌드 가이드에서 변형(1막·2막 등)을 바꿔도 화면이 가이드 밖으로 밀려 내려가지 않고, 고른 변형이 처음부터 보입니다. 안내 문구가 뜰 때 화면이 따라 움직이지 않습니다. 가이드 목록에 원문 언어가 국기와 함께 표시되고, 번역된 글과 번역 언어 수가 보입니다. 앱 언어를 바꾸면 열어 둔 가이드가 그 언어의 번역본으로 바뀌며, 번역이 없는 글은 원문 언어를 알려 줍니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-04T08:05:55.453Z",
+  "version": "0.4.70",
+  "notes": "# poe2way desktop 0.4.70\n\n내가 쓴 빌드 가이드도 읽기 화면에서는 앱 언어의 번역본으로 보이고, \"원문 보기\"나 편집으로 내가 쓴 글을 볼 수 있습니다. 가이드 작성 화면의 \"다른 언어로 자동 번역\" 선택이 없어졌습니다(번역은 자동으로 이뤄지지 않습니다). 그 밖의 동작은 이전 버전과 같습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-04T08:40:21.607Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDJMUU43SnpKeXJjZjdXNGNCWEttSWs0U1Brb0lOTm5KdDFoZHlJOUNrekkwbkNwenFrRGRYVmlUWE8vWldBdXphL2FBREpTWnBocURZR2FBM29SZkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzcxMzU5CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC42OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjY5CmlxVXdiR2hNbHZiSzNTNWRQMTRLczA3Q1NuM2lwSno3VytxaEt4VTdzUU81MHRpSGc3ekwxV1YwY0ZCc0dWeG1ST1g3bkZmOWhiaWhKNFR4c2dLOENBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.69/poe2way-desktop_0.4.69_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC9UQjhpbXRDNmFITVFqbS9ZbTlqMnU4NGcwRkFiYUVxanptdUFVMnlNL1VXcStlMzRFY2hHcFpYUjRBV3dZM2xKWDJqemdYbG5xSDZKM0RYREhFNFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzczMzQ4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC43MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjcwCkEvS1dlRTZTQWdaaUVySG1BMmoyUkswOFRKQVhxYmtQK0FSeDFNZ2dvc3BRV2M5elRkV3lRTklDVVZNMk1ka2tLNVExUWZWd2hFZFlEZGZmOGhOcUR3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.70/poe2way-desktop_0.4.70_x64-setup.exe"
     }
   }
 }
