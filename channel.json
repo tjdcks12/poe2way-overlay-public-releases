@@ -1,11 +1,11 @@
 {
-  "version": "0.4.67",
-  "notes": "# poe2way desktop 0.4.67\n\n게임 위 액트 가이드를 바 형태로 줄여도 창 하단의 추천 상품 띠가 나옵니다. 광고가 나오지 않는 계정에서는 바 높이가 이전과 같습니다. 그 밖의 동작은 이전 버전과 같습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-03T18:58:01.390Z",
+  "version": "0.4.68",
+  "notes": "# poe2way desktop 0.4.68\n\nAI Agent에게 게시된 빌드 가이드를 다른 언어로 번역해 달라고 할 수 있습니다. 번역은 로그인한 계정으로 사이트에 저장되어 그 언어 사용자에게 보입니다 (AI 도구 사용 권한 필요, 작성자가 번역을 끈 가이드는 제외). 빌드 가이드 화면과 게임 위 따라가기 창은 번역본이 있으면 앱 언어로 보여 주고, \"원문 보기\"로 작성자가 쓴 글과 오갈 수 있습니다. 목록에는 번역된 글과 다른 언어로 쓰인 글이 표시됩니다. 가이드를 쓸 때 다른 언어로의 번역을 끌 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-04T06:25:46.961Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHh2V1QxdW1aaEhXa1lSZWRZWFNiRE9jeEVKMS9pVlVibm1ETW80ZDV4NVpMTCtWOWI4NVhtcGFUQ3Fnd2kvcEhnemFsVzJjbFlIbFBmTlFLSUpON3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI0MTA0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC42N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjY3CkF2RkdJdm41OFNwdlhYTGVwSU8vSTJsNDJlcWFGL25CMnhDNXRZMDhubmI2Q1h5WGNtUEhmSjIzNllkS3NONEpkOFJ3dTlTZ3hBT3EzTUhJM251bUN3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.67/poe2way-desktop_0.4.67_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC9VREpUVkdrcXl6YUp2SllYWVRZTC96VnBkMm9JQ1RYMkZnUkREU1dTNVJwWDVLN1g3N2pYd1lsVksvei9QSTcwaVhjRkFUeSs1M3R3bTFYMlZtRVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY1MzU2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC42OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjY4Ck8wM053SjhaMk4vYmd6bGhDMU81ZUhlMFI1TVN5TkpBV21QVm8vS1c3TjNHNERISldrdE44SDFVaG9WYjVuNW9USjRMMmxvdEkzQ3FmdDFZK2VBdkNBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.68/poe2way-desktop_0.4.68_x64-setup.exe"
     }
   }
 }
