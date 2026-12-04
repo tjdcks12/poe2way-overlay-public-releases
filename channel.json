@@ -1,11 +1,11 @@
 {
-  "version": "0.4.71",
-  "notes": "# poe2way desktop 0.4.71\n\n크래프팅 작업대에 \"옵션 직접 부여\"가 생겼습니다. 재화를 쓰지 않고 베이스가 가질 수 있는 옵션을 골라 붙이거나 떼고 희귀도를 정해, 구매한 베이스처럼 옵션이 이미 붙은 아이템에서 제작 연습을 시작할 수 있습니다. 그 밖의 동작은 이전 버전과 같습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-04T13:31:36.696Z",
+  "version": "0.4.72",
+  "notes": "# poe2way desktop 0.4.72\n\nAI Agent의 Antigravity 대화가 \"연결 중…\"에서 멈춰 메시지를 보낼 수 없던 문제를 고쳤습니다. 이제 Antigravity의 답이 Codex·Claude처럼 대화 화면에 바로 표시되고, 입력창 아래에서 모델과 추론 강도를 바꿀 수 있으며, \"권한 전체 허용\"으로 시작할 수 있습니다. poe2way 도구를 쓰려면 첫 질문 때 뜨는 카드에서 Antigravity 설정에 도구 허용 규칙과 작업 폴더 신뢰를 추가해야 하며, 동의할 때만 추가됩니다. 대화 아래의 \"CLI로 확인\"으로 Antigravity 터미널 화면을 열 수 있습니다. Antigravity 대화는 이미지 첨부를 지원하지 않습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-04T14:34:46.672Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDViSGF1MkN2QnFKS1BVcHVRVXAwOC9Sc2FsV2lSQ1Z4VjBSUHdjMTBwN2Y1MlI4T0tod1AxUk5SdmJycjVGNEZBTnVERnphSkg1S002R0xuL3RSakE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwODU0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC43MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjcxClFhNSs5WVhuOU5STWk2Qkl2eWRtUHJpVkQ2VUdma04xTzlmV0hEM1krODZFL3p0OVM0YkhYTDhxK2k4VGFwLzFoUVhLVFo3TmpWTlRiRC8yakxVbUFRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.71/poe2way-desktop_0.4.71_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHpFcmtsNUtLN2hDZmlFWlFzQjRnZ2Z5SU5ld1pNQW0vcFNzVDF0RWdWekFtbkRVbE40T1VhSmIvaWpBbitmRllMK3EzVE9xRk4wSUpQTzJNaTNxN3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk0NzAzCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC43Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjcyCjQ1ajhYU1Z5UFpQWGJRS0s4c0l5YmY0YU81S0RsY29jMEJkVXhHRFRrcE15d2NjNkJZdCtkUHJnL2RUNFJwaDlMNWhoUDJCM09MTGNLYUg1QUJSVENRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.72/poe2way-desktop_0.4.72_x64-setup.exe"
     }
   }
 }
