@@ -1,11 +1,11 @@
 {
-  "version": "0.4.70",
-  "notes": "# poe2way desktop 0.4.70\n\n내가 쓴 빌드 가이드도 읽기 화면에서는 앱 언어의 번역본으로 보이고, \"원문 보기\"나 편집으로 내가 쓴 글을 볼 수 있습니다. 가이드 작성 화면의 \"다른 언어로 자동 번역\" 선택이 없어졌습니다(번역은 자동으로 이뤄지지 않습니다). 그 밖의 동작은 이전 버전과 같습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-04T08:40:21.607Z",
+  "version": "0.4.71",
+  "notes": "# poe2way desktop 0.4.71\n\n크래프팅 작업대에 \"옵션 직접 부여\"가 생겼습니다. 재화를 쓰지 않고 베이스가 가질 수 있는 옵션을 골라 붙이거나 떼고 희귀도를 정해, 구매한 베이스처럼 옵션이 이미 붙은 아이템에서 제작 연습을 시작할 수 있습니다. 그 밖의 동작은 이전 버전과 같습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-04T13:31:36.696Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC9UQjhpbXRDNmFITVFqbS9ZbTlqMnU4NGcwRkFiYUVxanptdUFVMnlNL1VXcStlMzRFY2hHcFpYUjRBV3dZM2xKWDJqemdYbG5xSDZKM0RYREhFNFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzczMzQ4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC43MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjcwCkEvS1dlRTZTQWdaaUVySG1BMmoyUkswOFRKQVhxYmtQK0FSeDFNZ2dvc3BRV2M5elRkV3lRTklDVVZNMk1ka2tLNVExUWZWd2hFZFlEZGZmOGhOcUR3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.70/poe2way-desktop_0.4.70_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDViSGF1MkN2QnFKS1BVcHVRVXAwOC9Sc2FsV2lSQ1Z4VjBSUHdjMTBwN2Y1MlI4T0tod1AxUk5SdmJycjVGNEZBTnVERnphSkg1S002R0xuL3RSakE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwODU0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC43MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjcxClFhNSs5WVhuOU5STWk2Qkl2eWRtUHJpVkQ2VUdma04xTzlmV0hEM1krODZFL3p0OVM0YkhYTDhxK2k4VGFwLzFoUVhLVFo3TmpWTlRiRC8yakxVbUFRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.71/poe2way-desktop_0.4.71_x64-setup.exe"
     }
   }
 }
