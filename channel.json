@@ -1,11 +1,11 @@
 {
-  "version": "0.4.73",
-  "notes": "# poe2way desktop 0.4.73\n\nMobalytics URL 가져오기가 작성자 프로필에 올라온 빌드 주소(https://mobalytics.gg/poe-2/profile/작성자/builds/이름)도 받습니다. 이전에는 \"공개 Mobalytics PoE 2 빌드 가이드 주소를 입력해주세요.\"라고 나오며 불러오지 못했습니다. AI Agent에게 프로필 빌드 주소를 주고 번역 초안을 만들게 하는 것도 됩니다. 그 밖의 동작은 이전 버전과 같습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-05T01:45:34.873Z",
+  "version": "0.4.74",
+  "notes": "# poe2way desktop 0.4.74\n\n빌드 가이드 목록의 카드 정렬을 바로잡았습니다. 좋아요 수는 모든 카드의 오른쪽 아래에, 날짜 줄은 카드 맨 아래에 놓이고, 직업·버전·언어 태그는 같은 높이로 맞춰집니다. 그 밖의 동작은 이전 버전과 같습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-05T05:09:48.833Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDBwYXFzZWdjdjJPWk9zTVFrWTFXYzU2a0hsVHArMnNOTittejZ6QWp1SzN4aTJGVDI3MkRWR3RBb0l4cmxjR3EvMGZ2aFVISEtoWnlTUEthZUl5T2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM0OTM2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC43M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjczClN1YjBKQ3NUK1Y2cy9OWmdjY2k4MEtoeFdjSDZ6eVZOaFF1MlUxdGYzN1J1bXZSUDd0Qk00Mlp1K1E5OVVkMGE0WWVRUEJUWGN2SE9ETEFHcEhSRERBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.73/poe2way-desktop_0.4.73_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHlJTEE0dHFFc0JEU3dId0R2RG9wN2M3Mm1KMEFiQWdpdlY0WEZhMVppQklhcEVheE8vaHU4WC9JTnREMjBERUc0eUhtWEJFQlVmVWZJNFhNaVlMaHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ3MjA4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC43NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljc0CkVZUExmNjBBVXRGbEs4ZXgxZWhhcVpsNFhQLzJ2aXJLcDRrVjZhcjJ3cE5ONDhUNFNDRVo3OTJWMUcxLzkwQndNZVVkVzBjck84cHQxTkl6blgzOERRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.74/poe2way-desktop_0.4.74_x64-setup.exe"
     }
   }
 }
