@@ -1,11 +1,11 @@
 {
-  "version": "0.4.75",
-  "notes": "# poe2way desktop 0.4.75\n\nSteam·공식판에서 패널을 등록할 필요 없이 소지품·캐릭터·스킬·패시브를 열면 가이드와 지도 수집을 자동으로 숨길 수 있습니다. 설정에서 기능을 켜면 변경한 단축키와 마우스·컨트롤러 버튼에도 반응합니다. 게임 창 연결과 다국어 레벨업·파티 로그 처리를 개선했습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-05T08:42:50.787Z",
+  "version": "0.4.76",
+  "notes": "# poe2way desktop 0.4.76\n\n업데이트 알림을 띄운 뒤 새 버전이 배포돼도 설치 버튼을 누르면 최신 버전을 확인해 한 번에 설치합니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-05T10:06:27.411Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDk1YzZpSHM2Zm5aMlBBWDR4SEhjZHhUeS81WmxGSmpaMmRnWGxuZnVUTmVQS3NiaGVjOURENVdaTmp4N1dHUk0vdXNkaHp2Q25JTGZvTGVrWUhSQ2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDU5OTU5CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC43NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljc1CldOSnpUNm50QzEwMTVEQ0ZReXdzSkNuUU8xTkhhb1pWRnV1QkNwU3hxTU1pY3JiaEZOalFSNXA0MzZpR0EyTzd5SVFrOHlzOXdvaUJkdGRJNlF3QURRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.75/poe2way-desktop_0.4.75_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC8xTnowT2FwL0RKc3B1NFZJTHUzMkJvRm1pZGxyaEthTEsxNmYydnRWVTJWOFhmQUJoc3I0bDhoTk1JaWlHSmk5elhCOXpUSWU3VGRUOS9HMGxTQ1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDY1MDExCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC43Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljc2CnlDRDNtdEw3ZUJmMzdObkZNSGZKclRFY0xmR2J0NHRKbzRrWTQ2YmlaamRGS1dwTGJ6QzJVL3FyQUhEWGNvM0REZStPckJtWHFZZXdsZVpEcjFQWEFRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.76/poe2way-desktop_0.4.76_x64-setup.exe"
     }
   }
 }
