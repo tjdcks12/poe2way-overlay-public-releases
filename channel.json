@@ -1,11 +1,11 @@
 {
-  "version": "0.4.78",
-  "notes": "# poe2way desktop 0.4.78\n\n최소화한 액트 가이드를 경험치 바 바로 위까지 옮길 수 있습니다. 하단에서 가이드를 펼치면 화면 안에 맞춰 표시되고, 다시 접으면 지정한 위치로 돌아갑니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-05T14:20:27.580Z",
+  "version": "0.4.79",
+  "notes": "# poe2way desktop 0.4.79\n\n액트 가이드를 접거나 바 형태로 줄이면 상단에 몬스터 레벨이 표시됩니다. 캐릭터 레벨을 감지하면 레벨 차이와 경험치 페널티 구간도 함께 확인할 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-05T17:11:33.404Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDB6VVA1SGMrVklVemxpQ1ZyOUhwMktHMTVOTXFjTzBkZGc5cUZGUzVBL1d6cjU0K3o0azdIK09mQ0Q2cStha1l0ZkxUNzZid2ZtUW9iV2g4OUNNTHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgwMjM5CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC43OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljc4CjRTSlBqTm5KQktNN0RZcS84QkVNRlRwWW11S2I0YlBOSjk1WGZYUENJOFZpMzNKd2FhV3RuT0xWeks0T1Qxb1NyaEhQKy9jcUNweWY3NWNHMjhEMUNBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.78/poe2way-desktop_0.4.78_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDJRQldpb0lvU3V2QVk1NmphZ0lDVGZyOUs0OHhKcElVcExCMGMzaUlKczNDYmdjL0R4bUQ1b29ySnUzSEFMM2w5OXY2M0FuOU04a08zVXBTM25iRWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDkwNTE2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC43OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljc5CkxzQ1VMakRjcHcrbUt2VTl3RW8vZjFGb1FlVE1PMHVTYzM5bWhLVnR5SkYzbFhvV25VL2plODdSK3FKYnRZU1ZUWXZGKzM1d3NnODFUS1pheHpBSUJBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.79/poe2way-desktop_0.4.79_x64-setup.exe"
     }
   }
 }
