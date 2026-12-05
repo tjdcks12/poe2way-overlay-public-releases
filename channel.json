@@ -1,11 +1,11 @@
 {
-  "version": "0.4.81",
-  "notes": "# poe2way desktop 0.4.81\n\n새 휴대폰 연결 QR이 POE2WAY 정식 도메인으로 열립니다. 기존 연결은 유지됩니다. 연결 요청은 PC 팝업에서 승인하고, 휴대폰 알림은 마켓에서 켜거나 끌 수 있습니다. 게임과 오버레이의 실행 권한이 맞지 않으면 구매 요청 전에 안내합니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-05T18:59:02.840Z",
+  "version": "0.4.82",
+  "notes": "# poe2way desktop 0.4.82\n\n휴대폰 QR 연결 안내에 iPhone과 Android의 홈 화면 설치 과정을 보여주는 애니메이션을 추가했습니다. 실시간 매물 창에서는 카드 높이가 달라져도 이전·다음 매물 버튼이 같은 자리에 유지됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-05T19:19:06.772Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDUxemsxa05DSVZ2a25WM2dEdnVSZ1VEQVliRldpRjNjcWwrNmJ1M2tLT1Y2NHVRM05xd3hTcE9RNEhPM2E1SzFWQlJzVU9IMnVHS2M1MTgxcURmUndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk2OTY3CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC44MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjgxCnArNXA5K1VNT2JuTXkxQURkS0hIbVNWeUZlSWhRSVNza0E1Z0pabEZaVU5XQUJEYVhxMkVRYXV5ZTRSU3lPNlRpbStzT3FUeDcwL2pZOTZod0tYQUNnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.81/poe2way-desktop_0.4.81_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDc2VXFJRW1xWjZvcnhCM2RKYUJLY1RROGl0QUcvaExnWGJWWVVsMjQzN1lZcFhPUHFlNFhXUW83aXlvRG1lWW5hY0xzWFZkM1NsS3NnVlFUSHA2N3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk4MTg5CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC44Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjgyCkNqUkswVFlQRTNMQ1A5QmJPbWg5ZnlhOERVT2hqa1d5U3VLVzI4MnhwY1YwODBndDgyMEtlYlpwTXZPWHpBOURTTnNsSHRwaWE1SWJSWXlTM2RsdER3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.82/poe2way-desktop_0.4.82_x64-setup.exe"
     }
   }
 }
