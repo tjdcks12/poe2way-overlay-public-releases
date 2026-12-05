@@ -1,11 +1,11 @@
 {
-  "version": "0.4.74",
-  "notes": "# poe2way desktop 0.4.74\n\n빌드 가이드 목록의 카드 정렬을 바로잡았습니다. 좋아요 수는 모든 카드의 오른쪽 아래에, 날짜 줄은 카드 맨 아래에 놓이고, 직업·버전·언어 태그는 같은 높이로 맞춰집니다. 그 밖의 동작은 이전 버전과 같습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-05T05:09:48.833Z",
+  "version": "0.4.75",
+  "notes": "# poe2way desktop 0.4.75\n\nSteam·공식판에서 패널을 등록할 필요 없이 소지품·캐릭터·스킬·패시브를 열면 가이드와 지도 수집을 자동으로 숨길 수 있습니다. 설정에서 기능을 켜면 변경한 단축키와 마우스·컨트롤러 버튼에도 반응합니다. 게임 창 연결과 다국어 레벨업·파티 로그 처리를 개선했습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-05T08:42:50.787Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHlJTEE0dHFFc0JEU3dId0R2RG9wN2M3Mm1KMEFiQWdpdlY0WEZhMVppQklhcEVheE8vaHU4WC9JTnREMjBERUc0eUhtWEJFQlVmVWZJNFhNaVlMaHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ3MjA4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC43NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljc0CkVZUExmNjBBVXRGbEs4ZXgxZWhhcVpsNFhQLzJ2aXJLcDRrVjZhcjJ3cE5ONDhUNFNDRVo3OTJWMUcxLzkwQndNZVVkVzBjck84cHQxTkl6blgzOERRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.74/poe2way-desktop_0.4.74_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDk1YzZpSHM2Zm5aMlBBWDR4SEhjZHhUeS81WmxGSmpaMmRnWGxuZnVUTmVQS3NiaGVjOURENVdaTmp4N1dHUk0vdXNkaHp2Q25JTGZvTGVrWUhSQ2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDU5OTU5CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC43NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljc1CldOSnpUNm50QzEwMTVEQ0ZReXdzSkNuUU8xTkhhb1pWRnV1QkNwU3hxTU1pY3JiaEZOalFSNXA0MzZpR0EyTzd5SVFrOHlzOXdvaUJkdGRJNlF3QURRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.75/poe2way-desktop_0.4.75_x64-setup.exe"
     }
   }
 }
