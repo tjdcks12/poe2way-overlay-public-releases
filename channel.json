@@ -1,11 +1,11 @@
 {
-  "version": "0.4.83",
-  "notes": "# poe2way desktop 0.4.83\n\n휴대폰 마켓에서 구매 기한이 지난 매물이 자동으로 사라지고, 최근 거래 결과는 PC를 다시 켜도 남습니다. 목록 비우기와 화면별 이용 안내를 추가했습니다. 창 모드와 울트라와이드의 상점 매물 칸 인식도 개선했습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-05T20:04:59.920Z",
+  "version": "0.4.84",
+  "notes": "# poe2way desktop 0.4.84\n\n휴대폰 구매에서 은신처 도착 직후 상점 화면이 늦게 표시되어도 매물 칸을 찾을 수 있도록 대기 시간을 늘렸습니다. 매물 칸을 찾지 못하면 원인 확인용 화면을 로그 폴더에 남깁니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-05T20:39:04.946Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDhIbjVHYlJvOVpLVXNOZnRoeDlTRlpvaHN6YmdwS0s3Q1Y0NGlYUWJIS2l0WlNNY09VVmR6c3NTWTVSSFhOdTgzdStDcVFCdDJQTkdiL2RmQUo1N3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAwODk4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC44M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjgzClpiZ0lEcUM3SjdMQUlFb2VmaVQvUFBLRFVQMTJwbk04SnVBNXNBRlJlUjNoaGoxcDJ5MjBBZDdqdXc0bDhmblpLM21kZ3k2VjVMaS9xUzRJaE5HNkJBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.83/poe2way-desktop_0.4.83_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC9sbkVRRmtyVmhhYTdvL1NwQkpWUXNGeHVqVTRuaXQ3aDBnZGlnU0ZSMURaTGtEczZ5RE9kbE1meVFsZW8vOXNhY0U5MW9GM3RxR0xxV2RCU1BnYndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAyOTYzCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC44NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljg0CkZ2UGNRSzZyVGJIYkRhVzEybjlnb2dXKzg2c0VxcFZPS2x4eFc0dzVjeisyaHlWcFVTSWFMbEc3YW1iVElFUFg2VlFPWUs2UlF2d3hqTHJLZ1pIQ0FRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.84/poe2way-desktop_0.4.84_x64-setup.exe"
     }
   }
 }
