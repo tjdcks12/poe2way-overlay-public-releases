@@ -1,11 +1,11 @@
 {
-  "version": "0.4.77",
-  "notes": "# poe2way desktop 0.4.77\n\n현재 지역을 따라가는 가이드가 액트를 건널 때 해당 액트의 챕터를 선택합니다. 액트별 지역과 보스 연결, 아이템 언어팩, 창고와 거래 분류를 갱신했습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-05T10:18:00.170Z",
+  "version": "0.4.78",
+  "notes": "# poe2way desktop 0.4.78\n\n최소화한 액트 가이드를 경험치 바 바로 위까지 옮길 수 있습니다. 하단에서 가이드를 펼치면 화면 안에 맞춰 표시되고, 다시 접으면 지정한 위치로 돌아갑니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-05T14:20:27.580Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDhoOTlvOVozOEJHeEFJeFd0QmM3dVdhbmRuTjVWelZYangyMXRoem5tWkFoTElQd3U5RlJ5Sms1SXlHcnR6cDBTUC9NeVlhNzhSNnZjV0RIcGl5Y2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDY1Njk2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC43N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljc3Cms0R1h1YWJTQnZMSG1odjVxWEVxVHVYanN0c3RMTk9HQk1uSGtRRlNFWFdNN2IydW1adnE2cmFKVUhqVEtDdVJXUnVsOXVXUk5FQUIxNlNHSjBQc0FBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.77/poe2way-desktop_0.4.77_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDB6VVA1SGMrVklVemxpQ1ZyOUhwMktHMTVOTXFjTzBkZGc5cUZGUzVBL1d6cjU0K3o0azdIK09mQ0Q2cStha1l0ZkxUNzZid2ZtUW9iV2g4OUNNTHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgwMjM5CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC43OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljc4CjRTSlBqTm5KQktNN0RZcS84QkVNRlRwWW11S2I0YlBOSjk1WGZYUENJOFZpMzNKd2FhV3RuT0xWeks0T1Qxb1NyaEhQKy9jcUNweWY3NWNHMjhEMUNBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.78/poe2way-desktop_0.4.78_x64-setup.exe"
     }
   }
 }
