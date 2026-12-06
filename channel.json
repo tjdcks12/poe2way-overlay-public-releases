@@ -1,11 +1,11 @@
 {
-  "version": "0.4.92",
-  "notes": "# poe2way desktop 0.4.92\n\n빌드 가이드 따라가기 카드에서 젬 정보가 마우스를 올릴 때가 아니라 젬을 클릭할 때 작은 고정 창으로 열리고, 닫기 버튼으로 닫을 수 있습니다. 스킬 젬·보조 젬마다 세팅 완료 체크를 할 수 있고, 체크는 빌드 변형이 바뀌어도 유지되며 체크 초기화 버튼으로 지울 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-06T06:25:17.316Z",
+  "version": "0.4.93",
+  "notes": "# poe2way desktop 0.4.93\n\nAI Agent에게 아이템 검색 정규식을 부탁할 때 스킬 레벨을 종류별로 고를 수 있습니다. 모든 스킬, 주문, 화염·냉기·번개·카오스·물리 주문, 공격, 근접, 투사체, 소환수 스킬 레벨을 각각 찾을 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-06T07:19:56.663Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDB5OENJOENpUXRoaHpyZzNLZGNtalA1OEl4YlR1S0xKckp6bU92cHYyWVJMYm1iNXN6bnJlQ2M2N2FXRzBuLy9sM2ozZnBWcGh5QTFQc3l3YkplWnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM4MTI2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC45Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjkyClNBTzhWdWVsbVg0NjdwdU5mVStqcXJGZ0dpOUxWMW5aOWRZbUpCM3IyV0RBVEFBVHVHQ05VRFVZTFR0NFlYbnRLSmpIaUFPV25GdEsxME1wVGFZb0J3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.92/poe2way-desktop_0.4.92_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDcwZUxoakV6VmgvRjdJc0ttWmwvYnFJNjZiWmFGSHk1ZTMveXhmUXJJczV0czRiV3E3Ni9lclNJYlZxS29JRjFEbThHdloxd013UTdvSDNEc2lzSmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQxMzkzCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC45M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjkzCmlMckV4bGhXS1oyS2hWMDA2ZUdEem12dEJIWlBGWnBtUzM4eTk2ZmJ6TldUMGdrUlkyR0FsTUwvQ3NoaTFSTkJrWWxvZGpsNlpiRXlmZFJCUUFDWENBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.93/poe2way-desktop_0.4.93_x64-setup.exe"
     }
   }
 }
