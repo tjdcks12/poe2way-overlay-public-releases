@@ -1,11 +1,11 @@
 {
-  "version": "0.4.88",
-  "notes": "# poe2way desktop 0.4.88\n\n빌드 가이드 따라가기 카드에서 스킬 젬·보조 젬에 마우스를 올리면 젬 정보(등급, 요구 레벨 또는 드롭 레벨, 능력치, 설명)가 툴팁으로 표시됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-06T05:35:29.152Z",
+  "version": "0.4.89",
+  "notes": "# poe2way desktop 0.4.89\n\n관리자가 허용한 회원은 Mobalytics에서 가져온 빌드 가이드도 앱에서 공개 게시할 수 있습니다. 허용되지 않은 계정에서는 지금처럼 비공개 초안으로만 저장됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-06T05:45:17.926Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDFsZDIyMUVYRVpzY1F0ekZkRVFPQlEreUE2a0g1WW1LOFByZUp1N2lzK2ZnQkZndE5sYThRZ2E2TmRXa1plcUMyaDVSZUZMOWE0RmNicnVkSTVNWHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM1MTM4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC44OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljg4Ci9pOFJUYzVvR0hKT3B3MEgyWGZmMHVkVFlNUWlPTlM5L1FSR0RLOFRVVnROUCtYbDFRTjNJRllEaVp3amhmdW40cUUxeHBKT1MzSnFodlZaSTBUdEFnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.88/poe2way-desktop_0.4.88_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHo3REQ5VlZTSDJkeWxxeCtXbVNqbTZoOS8rZE9BY3B2cW5vUGNMc1NKa2dZdnNBNEs2T2JSZ1h4VjVBc3hPOXRkUXNoYUlwaHlSZ1NXdUN2bFN6TXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM1NzQzCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC44OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljg5CnU1VURSYncyMjFxZFl4ak5LTGwyTG5VQnVBTllaVit1V0NpZmgvMWZHNXViM1lnSnZoZFVPUGdOSnJPc0JBSFkweWZGek9xaWhHaiswcnVvRFF0OUNRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.89/poe2way-desktop_0.4.89_x64-setup.exe"
     }
   }
 }
