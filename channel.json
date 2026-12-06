@@ -1,11 +1,11 @@
 {
-  "version": "0.4.90",
-  "notes": "# poe2way desktop 0.4.90\n\nAI Agent로 빌드 가이드에 넣은 전직 패시브가 패시브 트리 화면에 표시되지 않던 문제를 고쳤습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-06T05:56:51.468Z",
+  "version": "0.4.92",
+  "notes": "# poe2way desktop 0.4.92\n\n빌드 가이드 따라가기 카드에서 젬 정보가 마우스를 올릴 때가 아니라 젬을 클릭할 때 작은 고정 창으로 열리고, 닫기 버튼으로 닫을 수 있습니다. 스킬 젬·보조 젬마다 세팅 완료 체크를 할 수 있고, 체크는 빌드 변형이 바뀌어도 유지되며 체크 초기화 버튼으로 지울 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-06T06:25:17.316Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDdRL1RIUFV4Z0pFb2VrV1diK1VLemozU2poSWZDV0s0TkhoNkl4eTFjK1dKbDE4REhXSWNuMUNYZHF5T1g5Z3dVOUxhcUUrWHVIZzE1YTFTMjhaVHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM2NDQwCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC45MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjkwCjc3bTI0UVFxbzhzMkZVZjRmcnZWVjVQR2xYVnJnOHpmb0dUK3JwdTlwZlI5Y3JDdXdkbk0xREtuSy9vb0hBUTlhZURvL0h3S0lWd1pkL0EyanRCakJnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.90/poe2way-desktop_0.4.90_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDB5OENJOENpUXRoaHpyZzNLZGNtalA1OEl4YlR1S0xKckp6bU92cHYyWVJMYm1iNXN6bnJlQ2M2N2FXRzBuLy9sM2ozZnBWcGh5QTFQc3l3YkplWnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM4MTI2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC45Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjkyClNBTzhWdWVsbVg0NjdwdU5mVStqcXJGZ0dpOUxWMW5aOWRZbUpCM3IyV0RBVEFBVHVHQ05VRFVZTFR0NFlYbnRLSmpIaUFPV25GdEsxME1wVGFZb0J3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.92/poe2way-desktop_0.4.92_x64-setup.exe"
     }
   }
 }
