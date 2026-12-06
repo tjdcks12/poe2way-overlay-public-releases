@@ -1,11 +1,11 @@
 {
-  "version": "0.4.96",
-  "notes": "# poe2way desktop 0.4.96\n\n인게임 빌드 가이드의 젬 정보 창에서 제목 줄만 보이고 본문이 보이지 않던 문제를 고쳤습니다. 젬 정보 창은 드래그해서 원하는 자리로 옮길 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-06T08:37:24.996Z",
+  "version": "0.4.97",
+  "notes": "# poe2way desktop 0.4.97\n\n액트 가이드를 최소화했을 때 리그 보상이 \"보상\"으로만 표시되던 것을 \"리그 보상\"으로 표시합니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-06T12:12:26.075Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDl5TG1zczUzS001T3JVcWlLQ0RNRCtSY2Z5MnFOYnc4OWMrbVBXNlZNdE1rWVNYRURMeEFnYUREVnpxWnY1ZXVqc3NVNFU2b0R2VDJBdmRzc1NnK0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ2MDUxCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC45Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljk2CjNJZEMwRVFKTGQwRUNTWFJkSlRZWlFMMDBFdW9FV3VITmlLZFU4S1VFZU8rQXU2MExaNmtLczdvQjVQMW1xdFRHQUdBcEpvcXN1azBwV1dpNjA3ckNRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.96/poe2way-desktop_0.4.96_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDQ1cUs0ZTdBTFVpbjVQZ25uV1pQRjA1cXBZYVM3bE5FTE1KZGRvazhRNzZ1dS9hTDYxT2crVTZqK0dwTThlbkhYd2FORjE1Q1pGUUFKZGZlTGNRc3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU4OTQzCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC45N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljk3CjNTMjVyN3JIYUQ3bEEwQzBFSkdSSE0vKzBBcng5d0JaTEVrb2IyUW5xTERDWVlwZmhlckdIUDJrUFlNOFE5SWU2eUx1VnpOZWlsNk1NbmhVOTFVTkRRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.97/poe2way-desktop_0.4.97_x64-setup.exe"
     }
   }
 }
