@@ -1,11 +1,11 @@
 {
-  "version": "0.4.87",
-  "notes": "# poe2way desktop 0.4.87\n\n휴대폰 마켓을 휴대폰 브라우저로 먼저 연결한 뒤에도 연결 창에 8자리 연결 코드가 유효 시간 동안 표시되어, 홈 화면에 추가한 앱에서 같은 코드로 연결을 옮길 수 있습니다. 무료 계정의 보관함 탭 한도 안내에 프리미엄 설명을 더했습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-06T04:35:24.742Z",
+  "version": "0.4.88",
+  "notes": "# poe2way desktop 0.4.88\n\n빌드 가이드 따라가기 카드에서 스킬 젬·보조 젬에 마우스를 올리면 젬 정보(등급, 요구 레벨 또는 드롭 레벨, 능력치, 설명)가 툴팁으로 표시됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-06T05:35:29.152Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHhxNFZxS0JZdVM2Rk1QczVNdnFlU0NxQUxKblJ4VGRSKzhGYmRYemFWc0tBeFpFZWp2bjBWb0dWOGRnQ3NpM3VKNDZqUjNTTERmZWVuMS9TeHRIb2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMxNTI4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC44N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljg3Ci9HaEV5VnMvd3JZM1Ard0VHOFJ6RWtYRFNTOTBwellPTXJ3dFNJR0xQMFFCVUpPeGEyeGxndWNyWmtxZU1TWUpoYTM2aVl4N3BOYW5NRDJoM295ZkNRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.87/poe2way-desktop_0.4.87_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDFsZDIyMUVYRVpzY1F0ekZkRVFPQlEreUE2a0g1WW1LOFByZUp1N2lzK2ZnQkZndE5sYThRZ2E2TmRXa1plcUMyaDVSZUZMOWE0RmNicnVkSTVNWHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM1MTM4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC44OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljg4Ci9pOFJUYzVvR0hKT3B3MEgyWGZmMHVkVFlNUWlPTlM5L1FSR0RLOFRVVnROUCtYbDFRTjNJRllEaVp3amhmdW40cUUxeHBKT1MzSnFodlZaSTBUdEFnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.88/poe2way-desktop_0.4.88_x64-setup.exe"
     }
   }
 }
