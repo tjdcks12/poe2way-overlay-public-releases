@@ -1,11 +1,11 @@
 {
-  "version": "0.4.94",
-  "notes": "# poe2way desktop 0.4.94\n\n빌드 가이드의 주요 패시브 우선순위와 전직 패시브 우선순위 카드에 마우스를 올리면 가이드 안 패시브 트리에서 해당 노드가 금색으로 빛납니다. 읽기 화면과 편집 화면 모두에서 동작하며, 트리가 그 노드로 이동하지는 않습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-06T07:31:21.723Z",
+  "version": "0.4.95",
+  "notes": "# poe2way desktop 0.4.95\n\n인게임 빌드 가이드 창에서 젬을 클릭하면 젬 정보가 창 옆의 별도 창으로 열립니다. 빌드 가이드 편집기에 복사한 제목·목록·문단을 붙여넣으면 블록 구조가 그대로 들어가고, 복사한 화면의 글자 색이나 굵기가 함께 박히지 않습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-06T07:51:53.674Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDBvT3RBdW5wZFBuY2wybmVsTTlsYjBXMmJhTzVOUEdqdGhIRXFKTjlUZHlFbGVaWHltY3VGSHF0T0VpTXl2UW1Zdm54U3d1RGduaElRTkhrOE9rdVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQyMDcxCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC45NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljk0CmxMRzBLOGVUYVpZRXRTNXJPbUMzS3gwYXpxc3NMbjlIbzVGdkZzWUg0WTBGcFM2cEppemtRNzNUblhHTkx1d0ZIajRZM3VzMzRucGRBOG9xalorakRBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.94/poe2way-desktop_0.4.94_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDJQYnorZk5aN2kxdlhtc3ZOVW95dUpLUlZTMit5dGU1c0l6S2kveGk3OFNqR29Fek5idzRBR3d1Zk15WGtyaXVuRmUwM3Q1YkdxZHRXMGQxcGRjcEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQzMjkwCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC45NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljk1CkJBME9TNWFOWDVxcDYyV1NmQ2owOXhXQ2I2eWNJYWN6L0FNU3EyY08yaXA0ZS9zZUx5OVhBaXpGZFV5eTluR3ZZMnIzWTEyMXk4QTcrM2ttZXJUZER3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.95/poe2way-desktop_0.4.95_x64-setup.exe"
     }
   }
 }
