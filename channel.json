@@ -1,11 +1,11 @@
 {
-  "version": "0.4.84",
-  "notes": "# poe2way desktop 0.4.84\n\n휴대폰 구매에서 은신처 도착 직후 상점 화면이 늦게 표시되어도 매물 칸을 찾을 수 있도록 대기 시간을 늘렸습니다. 매물 칸을 찾지 못하면 원인 확인용 화면을 로그 폴더에 남깁니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-05T20:39:04.946Z",
+  "version": "0.4.85",
+  "notes": "# poe2way desktop 0.4.85\n\n조건이 너무 넓은 실시간 검색이 거래소 요청 한도를 다 써서 다른 검색의 새 매물까지 놓치던 문제를 줄였습니다. 새 매물이 받을 수 있는 것보다 빨리 올라오는 검색만 천천히 받고, 그 검색의 조건을 좁히라는 안내를 표시합니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-06T03:28:11.078Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC9sbkVRRmtyVmhhYTdvL1NwQkpWUXNGeHVqVTRuaXQ3aDBnZGlnU0ZSMURaTGtEczZ5RE9kbE1meVFsZW8vOXNhY0U5MW9GM3RxR0xxV2RCU1BnYndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAyOTYzCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC44NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljg0CkZ2UGNRSzZyVGJIYkRhVzEybjlnb2dXKzg2c0VxcFZPS2x4eFc0dzVjeisyaHlWcFVTSWFMbEc3YW1iVElFUFg2VlFPWUs2UlF2d3hqTHJLZ1pIQ0FRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.84/poe2way-desktop_0.4.84_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC9ydFVMK0ZZVE5QV3hqQVN4RzMxQUtYdDhZRmRHKzd4dHRmKzVwWTBSK2hLZC82eE1sMmJLSFRJbm53S0JVOXRVL0M5S1h2cG96dXR5dFE3dGlkdVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3NTA0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC44NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljg1CkU1ZnY2d3YwMUM1Ym8xUzVOcnhLR0ptOGpaZUNsaWcxZVVHTWRzdGZ1SW9pU0JybUhYSUVBZ2poMzZhbzhQc1dFbWo0VEkvQWVHRkNzR1RlSTlzTUFnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.85/poe2way-desktop_0.4.85_x64-setup.exe"
     }
   }
 }
