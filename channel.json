@@ -1,11 +1,11 @@
 {
-  "version": "0.4.95",
-  "notes": "# poe2way desktop 0.4.95\n\n인게임 빌드 가이드 창에서 젬을 클릭하면 젬 정보가 창 옆의 별도 창으로 열립니다. 빌드 가이드 편집기에 복사한 제목·목록·문단을 붙여넣으면 블록 구조가 그대로 들어가고, 복사한 화면의 글자 색이나 굵기가 함께 박히지 않습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-06T07:51:53.674Z",
+  "version": "0.4.96",
+  "notes": "# poe2way desktop 0.4.96\n\n인게임 빌드 가이드의 젬 정보 창에서 제목 줄만 보이고 본문이 보이지 않던 문제를 고쳤습니다. 젬 정보 창은 드래그해서 원하는 자리로 옮길 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-06T08:37:24.996Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDJQYnorZk5aN2kxdlhtc3ZOVW95dUpLUlZTMit5dGU1c0l6S2kveGk3OFNqR29Fek5idzRBR3d1Zk15WGtyaXVuRmUwM3Q1YkdxZHRXMGQxcGRjcEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQzMjkwCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC45NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljk1CkJBME9TNWFOWDVxcDYyV1NmQ2owOXhXQ2I2eWNJYWN6L0FNU3EyY08yaXA0ZS9zZUx5OVhBaXpGZFV5eTluR3ZZMnIzWTEyMXk4QTcrM2ttZXJUZER3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.95/poe2way-desktop_0.4.95_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDl5TG1zczUzS001T3JVcWlLQ0RNRCtSY2Z5MnFOYnc4OWMrbVBXNlZNdE1rWVNYRURMeEFnYUREVnpxWnY1ZXVqc3NVNFU2b0R2VDJBdmRzc1NnK0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ2MDUxCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC45Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljk2CjNJZEMwRVFKTGQwRUNTWFJkSlRZWlFMMDBFdW9FV3VITmlLZFU4S1VFZU8rQXU2MExaNmtLczdvQjVQMW1xdFRHQUdBcEpvcXN1azBwV1dpNjA3ckNRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.96/poe2way-desktop_0.4.96_x64-setup.exe"
     }
   }
 }
