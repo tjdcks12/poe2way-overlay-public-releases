@@ -1,11 +1,11 @@
 {
-  "version": "0.4.85",
-  "notes": "# poe2way desktop 0.4.85\n\n조건이 너무 넓은 실시간 검색이 거래소 요청 한도를 다 써서 다른 검색의 새 매물까지 놓치던 문제를 줄였습니다. 새 매물이 받을 수 있는 것보다 빨리 올라오는 검색만 천천히 받고, 그 검색의 조건을 좁히라는 안내를 표시합니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-06T03:28:11.078Z",
+  "version": "0.4.86",
+  "notes": "# poe2way desktop 0.4.86\n\n무료 계정은 보관함 탭을 1개까지 등록할 수 있고, 프리미엄은 개수 제한 없이 등록할 수 있습니다. 이미 등록한 탭은 그대로 쓸 수 있습니다. Wine(Linux·Steam Deck)에서 앱이 시작되지 않던 문제도 줄였습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-06T04:17:18.115Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC9ydFVMK0ZZVE5QV3hqQVN4RzMxQUtYdDhZRmRHKzd4dHRmKzVwWTBSK2hLZC82eE1sMmJLSFRJbm53S0JVOXRVL0M5S1h2cG96dXR5dFE3dGlkdVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3NTA0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC44NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljg1CkU1ZnY2d3YwMUM1Ym8xUzVOcnhLR0ptOGpaZUNsaWcxZVVHTWRzdGZ1SW9pU0JybUhYSUVBZ2poMzZhbzhQc1dFbWo0VEkvQWVHRkNzR1RlSTlzTUFnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.85/poe2way-desktop_0.4.85_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC9SaGtPWXp3NXBTd0ZCTmtWb01yU1AzSGRtbkZXenZNSnFxV3VJa0FHY3NWRzFHT0hpcXpHUkFLUXFNeDY5MWRIWTlEekFVVEpQejFTZ3IydTdPVGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMwNDI5CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNC44Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ljg2CklsakJhc1VmbEpGQ05SUzAvVWxMak5YaHdEd1RSOWhrdjBPY3BQS0FBOTFyQkYxNFFpUWpvRkNUWUZrV0RtRXBNUklNaUVEMDBrTnNRSVg2R3U1L0RnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.4.86/poe2way-desktop_0.4.86_x64-setup.exe"
     }
   }
 }
