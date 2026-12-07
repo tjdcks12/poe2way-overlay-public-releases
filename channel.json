@@ -1,11 +1,11 @@
 {
-  "version": "0.5.3",
-  "notes": "# poe2way desktop 0.5.3\n\n패치노트 왼쪽 목차를 보기 쉽게 바꿨습니다. 왼쪽에 세로선이 생기고, 섹션별 개수가 한 줄로 정렬됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-07T13:31:07.326Z",
+  "version": "0.5.4",
+  "notes": "# poe2way desktop 0.5.4\n\n설정의 버그 신고가 \"버그 신고·기능 제안\"으로 바뀌었습니다. 버그 신고와 기능 제안을 골라 보낼 수 있고, 답변을 받고 싶으면 이메일 주소를 적을 수 있습니다(선택 사항).\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-07T14:05:57.385Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbCtpRWZpbWxEd3ZjRFhKMFNlUzZ1am5ydGtoaFNzQ3kyQWpadXFiUjdzYThKb0NNdnZ4dnY1c2hEWE5sVm5RbkZDT2x2YWN0TzVicm9tK01zYW1UTFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUwMDU2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMwpwclFiU3o2cERnbDlzUlVRaGpyaWZiNDkya1pOTnQzbjdTREMxS29iZmNOSG1OR3c4QUVieFpRdkh4K01aSTJQTlFyc2FZRVpnVVFqUHNCRlk1RERDZz09Cg==",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.3/poe2way-desktop_0.5.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHhuRUVpUW01Y3JCQVBidnFMZUVHSWE0VnNTTkd3WURMY3pCbk9tNVd6Z0RETXFwTHhpVEgyMlFWSk9XTFh6SERUZVB5QVhmOXlyWHhwQ3c4aEQ3ZGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUyMTU3CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNApLTFVyRngzQll5S3NmdnZSc1d1QjNqRWliM21YY25zVzk4bkxlVDRIMFJnK1R6UDRBVlc5dEUvT09mbFJqYW9kOGZNbzRqemZ2cTdqeEVoTUYxVUNBdz09Cg==",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.4/poe2way-desktop_0.5.4_x64-setup.exe"
     }
   }
 }
