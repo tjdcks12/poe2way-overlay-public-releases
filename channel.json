@@ -1,11 +1,11 @@
 {
-  "version": "0.5.2",
-  "notes": "# poe2way desktop 0.5.2\n\n새로 나온 기능의 탭과 홈 항목에 빨간 점이 붙습니다. 한 번 열어 보면 그 기기에서는 사라집니다. 지금은 패치노트에 붙어 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-07T12:39:08.046Z",
+  "version": "0.5.3",
+  "notes": "# poe2way desktop 0.5.3\n\n패치노트 왼쪽 목차를 보기 쉽게 바꿨습니다. 왼쪽에 세로선이 생기고, 섹션별 개수가 한 줄로 정렬됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-07T13:31:07.326Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHkrc2pHZnFhelhNSnNCZjI0MkNVcTRMQUNnVUg4Qms3YW9jV2tHRHJwZjNITmR0ZktxaUprZmhMRGFGc0t6OWM4cEJRTzJETFZMb3VDQzZTTENrSVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ2OTI0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMgpIc2Q1Q1krVG9UTTRQTHRsQ2dpTFgzay95dDZCN3JhVFdKRXBlOWdJK0xhekcrTDJRNFZLcG5UeGhFc2svVmxhWWVJcnJ4Nldicmg2bGVsMDl4UW5DZz09Cg==",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.2/poe2way-desktop_0.5.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbCtpRWZpbWxEd3ZjRFhKMFNlUzZ1am5ydGtoaFNzQ3kyQWpadXFiUjdzYThKb0NNdnZ4dnY1c2hEWE5sVm5RbkZDT2x2YWN0TzVicm9tK01zYW1UTFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUwMDU2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMwpwclFiU3o2cERnbDlzUlVRaGpyaWZiNDkya1pOTnQzbjdTREMxS29iZmNOSG1OR3c4QUVieFpRdkh4K01aSTJQTlFyc2FZRVpnVVFqUHNCRlk1RERDZz09Cg==",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.3/poe2way-desktop_0.5.3_x64-setup.exe"
     }
   }
 }
