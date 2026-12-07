@@ -1,11 +1,11 @@
 {
-  "version": "0.5.0",
-  "notes": "# poe2way desktop 0.5.0\n\n패치노트 탭을 추가했습니다. 1.0.0 패치노트를 검색하고 상향·하향·변경별로 걸러 볼 수 있으며, 스킬·아이템·패시브에 마우스를 올리면 상세 정보가 뜹니다. \"AI에게 물어보기\"를 누르면 AI Agent에 질문이 채워져 내 빌드에 미치는 영향을 물어볼 수 있습니다(AI 분석은 프리미엄).\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-07T11:24:12.129Z",
+  "version": "0.5.1",
+  "notes": "# poe2way desktop 0.5.1\n\nAI Agent가 답변 없이 \"기다리는 중\"으로 끝나던 문제를 고쳤습니다. 백그라운드 작업이 끝난 뒤 이어지는 답변이 대화에 표시되고, 패치노트 질문은 사이트의 패치노트 자료를 먼저 읽습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-07T12:08:51.454Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC9MLy9acXUxWXp0R1NPQVluL2prenNwLy8xK09uRkNhalZlcWtjS3dyOGF0bXNqbjZyd0pzeEpKOUl2b25sb3hnVm52eXJUYkNDUGxUcTNqbENoUmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQyNDA3CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMAo2Z1hXQzBXZU52d09pdVlkL244bm1Lb3M2bzVsdWs3cFM0eldxSWRmUVpna0FjSmdmV0trNDZtenBtcElLSXI2VDg3Mi9UZk9VTFpRZlExaU5CTVVDdz09Cg==",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.0/poe2way-desktop_0.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDdyT3p6bW40SUl4K0tZYTVCcStQZUpveGV5d04zNXQ4L3N0ZUJrVldXTUIxdDJUT0tITm5abGViRTRXS2NKek1ya1BlbnEreW94cnpWb2w0Q1ZHTndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ1MTQwCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMQorYVVlcUI0MXNuZGcrb29rWk5jOFQxWDlFbjlCOXpsUUtJU3RtYzYzMFVkVVJ3VmF1WXY5dVZPK2VLNjFUdWFRUEpoRytFUE90eG5VbjVITmVyWWlDUT09Cg==",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.1/poe2way-desktop_0.5.1_x64-setup.exe"
     }
   }
 }
