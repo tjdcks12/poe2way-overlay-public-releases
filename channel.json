@@ -1,11 +1,11 @@
 {
-  "version": "0.5.4",
-  "notes": "# poe2way desktop 0.5.4\n\n설정의 버그 신고가 \"버그 신고·기능 제안\"으로 바뀌었습니다. 버그 신고와 기능 제안을 골라 보낼 수 있고, 답변을 받고 싶으면 이메일 주소를 적을 수 있습니다(선택 사항).\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-07T14:05:57.385Z",
+  "version": "0.5.5",
+  "notes": "# poe2way desktop 0.5.5\n\n빌드 가이드의 아틀라스 패시브 트리를 펼치면 오른쪽에 찍은 노드의 효과 합계가 나옵니다. 같은 효과는 수치를 더해 한 줄로 보여 줍니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-07T19:39:10.425Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHhuRUVpUW01Y3JCQVBidnFMZUVHSWE0VnNTTkd3WURMY3pCbk9tNVd6Z0RETXFwTHhpVEgyMlFWSk9XTFh6SERUZVB5QVhmOXlyWHhwQ3c4aEQ3ZGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUyMTU3CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNApLTFVyRngzQll5S3NmdnZSc1d1QjNqRWliM21YY25zVzk4bkxlVDRIMFJnK1R6UDRBVlc5dEUvT09mbFJqYW9kOGZNbzRqemZ2cTdqeEVoTUYxVUNBdz09Cg==",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.4/poe2way-desktop_0.5.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDRsbnFXS1lqNThpMnpUb2R0Vjg1NGVrQytObHdpckl4MElxdVRlZ3ZmRnhQelpCM3o3ekFEajZQL1JBdVVGWk56bnV0ODROSENHMkZrUVdQekRveEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjcyMTEyCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNQoydS9yTzJRVXdvN01BMWxUYVVYWk9ReTUrTzlsaE9vQjV3RXNXYkpBTkU0N2MvVGlURmZFa3Jkbi9sVlZCT0ZmZGpKOGo3NXV6c0hlY2xSeU9LZXJCUT09Cg==",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.5/poe2way-desktop_0.5.5_x64-setup.exe"
     }
   }
 }
