@@ -1,11 +1,11 @@
 {
-  "version": "0.5.20",
-  "notes": "# poe2way desktop 0.5.20\n\n아이템 평가의 '내 빌드' 비교에서 고유 아이템 썸네일이 그 아이템의 그림으로 보이고, 비교 아이템에 마우스를 올리면 게임 툴팁과 같은 틀로 옵션·요구 사항·스킬 부여·고유 아이템 문구를 보여 줍니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-08T15:24:27.146Z",
+  "version": "0.5.21",
+  "notes": "# poe2way desktop 0.5.21\n\n빌드 가이드에서 PoB·아이템 복사로 가져온 옵션에 ★를 켜면 상점 검색 정규식에 빠지던 문제를 고쳤습니다(예: '번개 피해 1~19 추가'). 아이템을 붙여넣을 때 굴린 값이 들어가는 단계로 옵션을 찾아 연결합니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-08T17:59:19.348Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHlJbmtRRm5SM0liQUtPNHNFdWtOaXRrTzhrOTk2N2k5a2prR1g4bmFBMkwwVnR0dHlESFEvTXp5dXJsRzJ6bUJKMkZwb00wNFZYZVZtZmpqV3VBM1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQzMTM4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4yMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjIwCjNhckRDU2JwUnJUejluUndndHVyQ2ZMU2ttVWlHUVBmSXVrWGlFdHVjc1B2S3YzVGd4cGNwTXNXV2k3VDRXUCtXSzFiU2kzOUo5a2s4bExWUkRMUEJ3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.20/poe2way-desktop_0.5.20_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHhhZHNITHhzYWRSNmhxdnQ0ZFkwenlZNW9iU2w0S1ZhVksvWnl1LzliQTFYbVU0QmJmenVrY2xLc0d0ZWcwUzNhb084ODdTUEtyRXdYQlhub25tL1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzUyNTM4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4yMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjIxCmtiVlBVSy9lUURrUHFYRlduV2U0bzRHTjFNMGR4Y1VOaGlPQXVqenZsNzd6cWpxempoYjJYdnlJdGlaaGtLSEppTWFwRHJ4YStYNWFkeHFRZHRMQUF3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.21/poe2way-desktop_0.5.21_x64-setup.exe"
     }
   }
 }
