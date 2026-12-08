@@ -1,11 +1,11 @@
 {
-  "version": "0.5.13",
-  "notes": "# poe2way desktop 0.5.13\n\n패치노트에서 스킬·아이템·패시브 링크를 누르면 게임 안처럼 정보 카드가 링크 옆에 고정됩니다. 카드는 끌어서 원하는 곳으로 옮길 수 있고, 여러 장을 함께 띄워 둘 수 있으며, 페이지를 스크롤해도 그 자리에 남습니다. 카드마다 ✕ 버튼으로 닫고, Esc는 맨 앞 카드부터 닫습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-08T07:29:05.951Z",
+  "version": "0.5.14",
+  "notes": "# poe2way desktop 0.5.14\n\n아이템 평가에서 두 줄짜리 옵션(예: 물리 피해 증가 + 정확도)을 한 옵션으로만 판정합니다. 핵심·주목 표시도 그 옵션의 첫 줄에 한 번만 보입니다. 아직 학습 표본이 부족한 조합은 판정하지 않고 그 이유를 보여 줍니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-08T08:05:55.275Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDRwT3RPU2xvRjNJZHlKdTRuSkFud0F3bE9iWU5uTzRsZWFKVFJjWjgwR0tRbklWWVNqajhhaDluSVNYRGNsLy9CdGRGb25QWjZCMEdXbHg2dVk4TUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE0NzcwCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4xM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjEzCm56RExySkNXU2JtVjZmKzhpS29KUnJGRWIwSjIxczFCYUcvODZvbTUwUW9JbEpsTVN4WVNZNU9HU1F2Tm50N3A1ZkEvczFzV3ZPRFRDZXNwbzl0ekNRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.13/poe2way-desktop_0.5.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHl2ejhjd2VITnhiZXZGVi9uZWpOckVsVWo5aGpzcGlVR3JBSU1JRHBLVzFZaFJ6d2dmL09EaVFxUitwNVd1U2JOZlNyOE9BVEQrZ1RjVVNWaFI3cmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE2OTY4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4xNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjE0CnM3ZmIvMFpWN0s4MUo5aGJRbFgyeEFYSmxHTFlTdHVRbVRkZGU3NTN0N0h2cU1SaklBMkUxWlNkMGpYa1QrM2ZSR1ZEY0NkRnBhaktOR29ISU9jekRnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.14/poe2way-desktop_0.5.14_x64-setup.exe"
     }
   }
 }
