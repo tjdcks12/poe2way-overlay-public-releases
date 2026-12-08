@@ -1,11 +1,11 @@
 {
-  "version": "0.5.18",
-  "notes": "# poe2way desktop 0.5.18\n\n아이템 평가의 핵심·주목 표시가 옵션 자체의 시세 가치로 정해집니다. 같은 옵션은 어느 아이템에 붙어도, 수치가 높든 낮든 같은 표시가 나옵니다(옵션이 붙은 매물이 없는 매물보다 1.35배 이상이면 핵심, 1.1배 이상이면 주목). 시세를 오히려 낮추는 옵션이 핵심으로 표시되던 문제도 고쳤습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-08T13:48:09.242Z",
+  "version": "0.5.19",
+  "notes": "# poe2way desktop 0.5.19\n\n보관함 추적의 아이템 테두리 표시가 4칸 보관함에서 툴팁이 떠 있는 것으로 잘못 판단되어 사라지던 문제를 고쳤습니다. 아이템 평가에서 같은 옵션이 여러 줄에 걸쳐 붙은 아이템의 두 줄짜리 옵션이 한 옵션으로 판정되고, 평가 결과를 옆에 둘 때 옵션 목록이 칸 안에서 스크롤됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-08T14:10:40.406Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDlXYU50QUI5SjFmelRGb0s3cGVxc2VjbW1wQU1GSklqZVZuL2MwT0FRQ3VkSVFrbFJzeW9XdW5mZzAvY3RqQlNheVlqeFIxdzhzZ2dTdTNxUTMrand3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM3NDkyCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4xOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjE4ClYzdWpyM290RnArZk82TlZ0aEpoQ0dWcnRkclNDTXhaQndpdElURmVvbFR2cjJvMzZkNVJKSm5RUGMyclcxY3JRdDNBd1JUbkRVeHlyM2E0a2NUdENBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.18/poe2way-desktop_0.5.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDdvaHZCYlc3RU9JdEpqc2daa2s3RTk5b0hzeFVGcE5JMW5rU0ZYdlNya1RZQTNHNHZPdU5CMXorKzE4QW9DV2U0Z1M1OXFOcUJoNkJYWWdJczcycWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM4ODY1CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4xOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjE5CnIxaUFxaXZITlh6S3A4NmlGR2tlWUEzS1VPWXN5aFdpNmZDOGZJTW11U2JKTis2dm5qci9LWFhLa3c5ZTREM01QTmhkMTJvVHJZVDRFa0NiL09IOUJ3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.19/poe2way-desktop_0.5.19_x64-setup.exe"
     }
   }
 }
