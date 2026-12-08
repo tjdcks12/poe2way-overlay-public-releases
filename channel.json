@@ -1,11 +1,11 @@
 {
-  "version": "0.5.11",
-  "notes": "# poe2way desktop 0.5.11\n\n아이템 평가에서 고른 시즌(리그)이 끝나 거래소에 없으면, 검색 조건 오류 대신 \"끝난 시즌일 수 있으니 시즌을 바꿔 주세요\"라고 알려 줍니다. 패치노트의 정보 카드가 처음부터 제 크기로 열립니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-08T06:48:50.341Z",
+  "version": "0.5.12",
+  "notes": "# poe2way desktop 0.5.12\n\n아이템 평가에서 두 줄짜리 옵션(예: 물리 피해 증가 + 정확도)이 한 상자로 묶여 보입니다. 등급 칩과 핵심·주목 표시는 그 옵션의 첫 줄에 한 번만 나오고, 검색 조건은 지금처럼 줄마다 켜고 끌 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-08T07:09:44.008Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHhwUTBYOG9xVUJOem9uZG9ReFJzTUpwMFIwWGIyR2VQNmxNMUxOY3VZWTNXcFJ4eUtqZXlVekkwUWV4Vk1xUE5ySHhDRER6emVnZWVSSVZjblZNbWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzEyMzM0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjExCllVVGJMc2ZLUlJmZVVjQk43SjdNYmhaVkY5cEk2N3lHRUlnWlhDZmFFcElRVFpWbXByMnhxNVh2bzdScnBiN2kzNDg4QkdHS1h1dURGWkl0bVFjTENRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.11/poe2way-desktop_0.5.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDMxTXZqR1daaVliZW1LVlBtVFNpUjBBUWRnY0NacXRMUDV6T2FBdkYzSmpCMjlLUFB3Rlg5YzFpS0ZtYmV1K3lMRWt6aFVCN1FCTDFMK3N3bXhYTlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzEzNTgzCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4xMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjEyCjhFYmVGdkVQR04xQnA4dzIvbUVMTXpDZCs3WmxGYVp1Ky9aRTNmbGdnOHF3U08rWkZUWWFGaHNDWHV0QlQ1OUJOY1BZNmJ0MThSdTZnNXN2blVvYUNBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.12/poe2way-desktop_0.5.12_x64-setup.exe"
     }
   }
 }
