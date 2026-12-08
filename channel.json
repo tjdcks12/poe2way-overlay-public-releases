@@ -1,11 +1,11 @@
 {
-  "version": "0.5.8",
-  "notes": "# poe2way desktop 0.5.8\n\nWindows x64 일반판입니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-08T05:21:19.095Z",
+  "version": "0.5.9",
+  "notes": "# poe2way desktop 0.5.9\n\n패치노트에서 스킬·아이템·패시브 링크를 누르면 게임 안 툴팁처럼 생긴 정보 카드가 고정되어 열립니다. 젬은 레벨별 수치·요구 능력치·품질 효과까지, 고유 아이템은 요구 사항과 설명 문구까지 보여 주며, 닫기 버튼·Esc·바깥 클릭으로 닫습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-08T06:18:13.890Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDFnSXNmTG8xWlRQVnZLN08wRVlUNWgvc3I2M04xMVkxNDN5ZUJzWmhwY29PRzlOQVZ1dDJTaTFkVkhCY2tYd1I4bExXUWhWT2hadFpRbzF2bmFuaVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzA3MDc0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuOApNR3R2dWdHMjh2a25sMkEyQk1CODkyNzhhY3lCVHdCVVppcHFNRk9zdXhtTG1yT2poUnFIdlJkYTIwKzE1aGxMd0VpWFJrbTZDc3VsRXlLR0x1MmdBQT09Cg==",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.8/poe2way-desktop_0.5.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDVGOWN2NExqTGorT2FDWUhSUkRNckxmSC9xVjU0NzdqN2VrUEw1Zjl4NEt0UHVEVTF2YTdWeVE5c2hERFpmUTZkeHdFRkJJLys4Yms5bHYrdFBzaWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzEwNDgyCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuOQpjWHZaaHh2bkxsZ2Fyd3JKNHpLYUZ6dEduVmJxOTZCRmo0WGwwR2VKVXVSVUYxdHRJL1MxUnlLZ0d6T1lmZHdQZjMwT2JkSWdWUjh3eWNrajM1T3NCUT09Cg==",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.9/poe2way-desktop_0.5.9_x64-setup.exe"
     }
   }
 }
