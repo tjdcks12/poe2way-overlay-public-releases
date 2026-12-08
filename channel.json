@@ -1,11 +1,11 @@
 {
-  "version": "0.5.7",
-  "notes": "# poe2way desktop 0.5.7\n\n패치노트에 전직 공개 이미지가 들어갑니다. 이미지 위 노드·스킬 설명 상자가 선택한 언어로 번역돼 겹쳐 보이고, 아이콘과 함께 보입니다. 마우스를 올리면 크게 보이고, 이미지를 크게 보는 창도 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-08T03:49:25.829Z",
+  "version": "0.5.8",
+  "notes": "# poe2way desktop 0.5.8\n\nWindows x64 일반판입니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-08T05:21:19.095Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC9QYWlHVFRUTHJJSE9qY1FLV1lhNFpvTnUwQVg4RFRvVGdXRzZQdlBhYnNFNFdDZjI4NTFhSDhTaGRxdnFqZ3FiMjVhcFhzMVNlSDhEeGI3N2tnTVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAxNTYzCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNwo1bUJqUlNCUWJRcDNCcHU3b1dFOVA4ckt2Z05qN1ZTVWJKa2VaOGgxaFhONThFQkxlcUhvdFEzQlcvNnFsZDgxY0thdVJucVNLYmpmMXNBZnQzMGxEQT09Cg==",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.7/poe2way-desktop_0.5.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDFnSXNmTG8xWlRQVnZLN08wRVlUNWgvc3I2M04xMVkxNDN5ZUJzWmhwY29PRzlOQVZ1dDJTaTFkVkhCY2tYd1I4bExXUWhWT2hadFpRbzF2bmFuaVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzA3MDc0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuOApNR3R2dWdHMjh2a25sMkEyQk1CODkyNzhhY3lCVHdCVVppcHFNRk9zdXhtTG1yT2poUnFIdlJkYTIwKzE1aGxMd0VpWFJrbTZDc3VsRXlLR0x1MmdBQT09Cg==",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.8/poe2way-desktop_0.5.8_x64-setup.exe"
     }
   }
 }
