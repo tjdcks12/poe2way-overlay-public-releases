@@ -1,11 +1,11 @@
 {
-  "version": "0.5.10",
-  "notes": "# poe2way desktop 0.5.10\n\n아이템 평가창이 4K·높은 화면 배율이나 Windows 텍스트 크기를 키운 환경에서 오른쪽이 잘려 보이던 문제를 고쳤습니다. 패치노트에서 스킬·아이템 링크를 누르면 웹 페이지가 열리지 않고 정보 카드만 고정됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-08T06:36:54.094Z",
+  "version": "0.5.11",
+  "notes": "# poe2way desktop 0.5.11\n\n아이템 평가에서 고른 시즌(리그)이 끝나 거래소에 없으면, 검색 조건 오류 대신 \"끝난 시즌일 수 있으니 시즌을 바꿔 주세요\"라고 알려 줍니다. 패치노트의 정보 카드가 처음부터 제 크기로 열립니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-08T06:48:50.341Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHd0OVF3RW9RNVhhUFJkKzBtdXBnY3hSQ0dSWmJpdVlJcTJ0dHZ2OE5hWC8zNU90MUQ1d05QTnJvWXVWWS8xelIrelhsWHZ0UWNYYkFSTzJJaHBBc3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzExNjAyCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjEwCllJVTVPZkhaa0dMaE1jay9rbS9UWktacEtDU2lzcm1PUjZJem54MGVhMnZKRllTTlVhYnVWWllUUGNxQThaY1VQa3kwSHVKdVZEQmN2OGdYb3dUVkRBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.10/poe2way-desktop_0.5.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHhwUTBYOG9xVUJOem9uZG9ReFJzTUpwMFIwWGIyR2VQNmxNMUxOY3VZWTNXcFJ4eUtqZXlVekkwUWV4Vk1xUE5ySHhDRER6emVnZWVSSVZjblZNbWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzEyMzM0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjExCllVVGJMc2ZLUlJmZVVjQk43SjdNYmhaVkY5cEk2N3lHRUlnWlhDZmFFcElRVFpWbXByMnhxNVh2bzdScnBiN2kzNDg4QkdHS1h1dURGWkl0bVFjTENRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.11/poe2way-desktop_0.5.11_x64-setup.exe"
     }
   }
 }
