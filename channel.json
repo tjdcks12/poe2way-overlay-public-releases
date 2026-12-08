@@ -1,11 +1,11 @@
 {
-  "version": "0.5.17",
-  "notes": "# poe2way desktop 0.5.17\n\n설정 › 단축키에 '캐릭터 선택으로 나가기 (/exit)'를 추가했습니다. 하드코어 위급 상황에 누르면 캐릭터 선택 화면으로 나갑니다(기본 키 없음, 직접 지정).\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-08T09:54:03.481Z",
+  "version": "0.5.18",
+  "notes": "# poe2way desktop 0.5.18\n\n아이템 평가의 핵심·주목 표시가 옵션 자체의 시세 가치로 정해집니다. 같은 옵션은 어느 아이템에 붙어도, 수치가 높든 낮든 같은 표시가 나옵니다(옵션이 붙은 매물이 없는 매물보다 1.35배 이상이면 핵심, 1.1배 이상이면 주목). 시세를 오히려 낮추는 옵션이 핵심으로 표시되던 문제도 고쳤습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-08T13:48:09.242Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHlYK2FDWFZlKzNCMFhLZE9DZmlCQnQramhDeWNRdGRJNW5TZEQ4SDNWUkJvazlLT05SV2xaSnF1YVVFTzYzRFppVXBqY29TVnYreFBHRzZWMDI3bUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzIzNDY4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4xN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjE3CjIwTlRxckFEYTFRVXl5TzFmVTR4Q0gxYXkvVndJZzduNDFoeUdkci8yWVNZdDhldzkzVnBhdlFQVGxFOU9sZnJjdUNXRGJlbXYxTkNvQnViS3BtVENnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.17/poe2way-desktop_0.5.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDlXYU50QUI5SjFmelRGb0s3cGVxc2VjbW1wQU1GSklqZVZuL2MwT0FRQ3VkSVFrbFJzeW9XdW5mZzAvY3RqQlNheVlqeFIxdzhzZ2dTdTNxUTMrand3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM3NDkyCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4xOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjE4ClYzdWpyM290RnArZk82TlZ0aEpoQ0dWcnRkclNDTXhaQndpdElURmVvbFR2cjJvMzZkNVJKSm5RUGMyclcxY3JRdDNBd1JUbkRVeHlyM2E0a2NUdENBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.18/poe2way-desktop_0.5.18_x64-setup.exe"
     }
   }
 }
