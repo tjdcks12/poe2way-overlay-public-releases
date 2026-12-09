@@ -1,11 +1,11 @@
 {
-  "version": "0.5.22",
-  "notes": "# poe2way desktop 0.5.22\n\n아이템 평가 '내 빌드' 비교가 PoB에 낀 장비를 기준으로 하고, '비교 대상' 칩으로 다른 PoB 장비(무기 세트 2 등)와 비교할 수 있습니다. 계산 기준 스킬 메뉴에 스킬 아이콘과 공식 스킬·하수인 이름이 보이고, 빌드 가이드 창 젬 정보가 게임 툴팁으로 보입니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-08T18:24:34.922Z",
+  "version": "0.5.23",
+  "notes": "# poe2way desktop 0.5.23\n\n단축키를 CapsLock 하나로 지정할 수 있습니다(은신처 이동 등). 게임이 앞에 있을 때만 단축키로 잡힙니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-09T07:35:57.374Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDRHZ3dKVnp3YVJNY09QZzVCQTB2SHh3MTR4ek8rTmh2eHFZcy9RUVg1dDVkbGNFQTFVcVBwV2hKc0tVRkx2SWlvbVBtMVVRcE9RKyt2VndGRFdZWVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU0MDM0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4yMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjIyCnJad29hT2lvVFJoaXRoYzQvemNybmYwcE9UVUswdkZQUWwvbUVwVDlGMUxmcVVHZFMrdGFJdVVuWkhPWTBaNmd3aVF1MDFYZzZHMlZoc25vaDdvZEF3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.22/poe2way-desktop_0.5.22_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDlNd24ya2RwVEdDVnJXelcxQ1JDbEZRVUVVa0pGazZnZWppM0tCMFlhOU9ndXJkMkw1Q3laczhnS3JyTjNtaVZpQ2tJY3ArcDdlenVDd0dCd2xFTHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAxNTk4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4yM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjIzCnN5MWRvTDU2cXJBZjZtV2hFbHlraEVod0RkWjRBNngrWEs0M1BVZWlsTEM2ZnUzRm81YmJtcisxZ0dKN3pZSTREb0pkdzR4RFczUG5rb0tSMnBwUEN3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.23/poe2way-desktop_0.5.23_x64-setup.exe"
     }
   }
 }
