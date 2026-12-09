@@ -1,11 +1,11 @@
 {
-  "version": "0.5.26",
-  "notes": "# poe2way desktop 0.5.26\n\n평가창을 게임 클릭·W·A·S·D로 닫는 설정과 평가창을 띄운 채 계속 플레이하는 설정을 넣었고, 경제 지도에 어두운 톤 등락 색을 추가했습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-09T16:37:34.608Z",
+  "version": "0.5.27",
+  "notes": "# poe2way desktop 0.5.27\n\n홈 화면에 POE2WAY 기능을 10분 만에 둘러보는 소개 영상을 넣었습니다. 영어·일본어 등 9개 언어 더빙으로 볼 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-09T18:54:06.689Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDM0YnRVdjhHSS9BdDI1MlllcUFWb3Q2RlBVbnJBMVI4Vy9kS1ArK1BhRk5DS2tYaXh5YTN4Ym8wS1plVVY1b1dhcGo3K0ZVVFpPVHc3RG1pU2hwSFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM0MDcyCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4yNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjI2CnJEcmYyZjBkd0pSaGFJY3pSYVp3SWhhMFRPbmZOY2trMFJiZXduS3ByeVp2MjkvZTFhblhsVkNyZ1Axd3RCby8rOGdRZkYyZzZncWJmc2RmbExmTkRRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.26/poe2way-desktop_0.5.26_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHdYN3BiOGxjNVZMeDNUQW96bS9VRWdBVDdwc2txN2ZwdHFBeUgzNkhTa0NiUERwbjZQb2dpVEhjT2lrT0JsZUlZbjhubGZCK0ZTc0tXYm1EeFRaa0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQyMDU5CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4yN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjI3Cng2QTdDeUl1c1BDM3A5cFNoUlU4TTlMbWVUMFpFQWV4RmdvejllNXVlYUx4TVY2QWx6Y1E5NnBpNWNpcHZTSEZzS0xHZmpYMDh5Q3pNcGxJR1V5UkJRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.27/poe2way-desktop_0.5.27_x64-setup.exe"
     }
   }
 }
