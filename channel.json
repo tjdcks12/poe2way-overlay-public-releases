@@ -1,11 +1,11 @@
 {
-  "version": "0.5.25",
-  "notes": "# poe2way desktop 0.5.25\n\n게임 위 창 크기 목록에서 이 모니터에서 글자가 읽기 어려울 만큼 작아지는 값을 뺐습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-09T12:01:42.709Z",
+  "version": "0.5.26",
+  "notes": "# poe2way desktop 0.5.26\n\n평가창을 게임 클릭·W·A·S·D로 닫는 설정과 평가창을 띄운 채 계속 플레이하는 설정을 넣었고, 경제 지도에 어두운 톤 등락 색을 추가했습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-09T16:37:34.608Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDNKY3RVNzZ0blNJOVlUYTdUd0Zsc0YvSkpmNVcrb1pMOUtqQUt0YWE0ejdPNnh4c09wRzNCMjJwZS9pRzZDOWovNXR6TGNWQlVDcDRLamdsZWZ1N2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE3NTE2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4yNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjI1CkFqSnNRT3BwZ2wyaGV1c1c5bDdSV3hSZ3dyb210NVpLQkZLNWJlZllDMk40QXZJUzhBWXFJQjV1d01QQ1dmanVQMzN0b1k0M3VtU2lCeFZJQ1Y4N0R3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.25/poe2way-desktop_0.5.25_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDM0YnRVdjhHSS9BdDI1MlllcUFWb3Q2RlBVbnJBMVI4Vy9kS1ArK1BhRk5DS2tYaXh5YTN4Ym8wS1plVVY1b1dhcGo3K0ZVVFpPVHc3RG1pU2hwSFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM0MDcyCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4yNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjI2CnJEcmYyZjBkd0pSaGFJY3pSYVp3SWhhMFRPbmZOY2trMFJiZXduS3ByeVp2MjkvZTFhblhsVkNyZ1Axd3RCby8rOGdRZkYyZzZncWJmc2RmbExmTkRRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.26/poe2way-desktop_0.5.26_x64-setup.exe"
     }
   }
 }
