@@ -1,11 +1,11 @@
 {
-  "version": "0.5.35",
-  "notes": "# poe2way desktop 0.5.35\n\n빌드 가이드를 만든 기기가 아니어도, 작성자 계정으로 로그인하면 가이드 상단의 '편집' 버튼으로 바로 편집할 수 있습니다. 처음 만든 기기에서도 지금처럼 편집됩니다. 카카오게임즈판에서 소지품·캐릭터·패시브뿐 아니라 보관함·상인·설정 등 게임 내 창을 열면 가이드와 지도 수집이 숨겨지도록 고쳤습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-10T11:03:34.696Z",
+  "version": "0.5.36",
+  "notes": "# poe2way desktop 0.5.36\n\n게임이 관리자 권한으로 실행 중인데 poe2way는 아니면, 키보드·마우스 입력을 감지할 수 없어 게임 내 창을 열어도 가이드가 숨겨지지 않습니다. 이때 설정의 '게임 내 창을 열면 가이드·지도 수집 숨기기' 아래에 이유와 '관리자 권한으로 다시 실행' 버튼이 나옵니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-10T11:16:57.645Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDdPV0IvUlAxQWd4aW5Ba05EeDJ4b3NwUTFZN0lDS2t4Yy9SdmxhMlNtdGpuSWtUblVEMWNUb2FLYkZNbUxxZmN6dmZqZlpjWGZtbmZwOEIrMTBBL3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAwMzkyCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4zNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjM1CmVSdGlqd01xdFVhMUpWMDFkb21DTi81MkVWVWxCNGZpaXJiTFNzU0FCNkdNbmZQWk9nbHBRUlZNL3JFUllEaWZ0aG8rOGdvR3o3WFBzaG5yNUVmaUJnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.35/poe2way-desktop_0.5.35_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDRyRnA5UDd3UDJhaThlNEVIYmRYMjJaSmQrMmVickw5RzFmTnFiNDBHaFJWUEFIMG1mNXV5SkxFVzhYRitXUHpuUFdZaXBQb2VTVlkrOTNCUDBaZndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAxMjQ0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4zNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjM2CkhMdlJ0RzFKbmZwZmhDNXpBNXhielp0aU9PbE1hUWpEcXVQbGp0NUNjT1d2OXZpaEdTYkl4d09jcGNzWWRnVFJacDlsRno2ZUxmUTl2UHd5blU5SkNnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.36/poe2way-desktop_0.5.36_x64-setup.exe"
     }
   }
 }
