@@ -1,11 +1,11 @@
 {
-  "version": "0.5.38",
-  "notes": "# poe2way desktop 0.5.38\n\n게임 위 오버레이와 앱이 서버를 확인하는 횟수를 줄였습니다. 웹사이트에서 구독을 사면 앱으로 돌아올 때 바로 반영됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-10T15:15:04.140Z",
+  "version": "0.5.39",
+  "notes": "# poe2way desktop 0.5.39\n\nAI Agent에서 대화를 종료한 뒤 새 대화를 시작하면 \"CLI를 시작하지 못했습니다\"가 나오고 앱을 다시 켜야 풀리던 문제를 고쳤습니다. Agent가 앱과 연결하지 못하고 꺼질 때도 그 이유가 앱 로그(poe2way.log)에 남습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-10T16:04:32.861Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDdMcUZrbVFBdFpHeVBsd0VnSndiNEtKUE1tSmVYdms2WVJVeWxVV0hFekp3ckllZldoaHMwNGhHV1lRcmxlMWpYRG4zc2ZadU9iK1NMTmlIbEs1b0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE1MTk2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4zOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjM4CjN3eGlXRGNSQ3Ztd0NuWG8zVmtTRTlQUmRXNGFaU2UyT0locmFTR3RudVppVlI2emszUUE3RXpsc3grOWRGcmxlZng2V0loMk1oeEl2M0lmMXZ3YkJBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.38/poe2way-desktop_0.5.38_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHo0T2VoNzdFRkdLYjEwenlncW5UZEdNK3ArNGxRVVYwQVpBTDJtbzNtRjB1SFpsTk9IODZLZ0FuUWNIVGQrSS9oblB5VzB3Yk1SOEJhK0paRHoveEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE4MjYwCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4zOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjM5CnBubk9vRmFiSFB6dUxXM0kwYXpRUCtjb3BuOXlRL3BqamxmbEVNc3NKRG5kdGlJVFp0c1NTVDlielBFc3QyMmQ3UEFhWGlLbUsrTWdtUnpyZEVOaUJRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.39/poe2way-desktop_0.5.39_x64-setup.exe"
     }
   }
 }
