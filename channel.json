@@ -1,11 +1,11 @@
 {
-  "version": "0.5.30",
-  "notes": "# poe2way desktop 0.5.30\n\n카카오게임즈판도 Steam·공식판처럼 버튼을 누를 때 게임 화면을 판독해 소지품·캐릭터·스킬·패시브 창을 감지합니다. 게임 메모리는 읽지 않으며, 창을 열고 닫을 때 가이드가 더 빨리 숨겨지고 다시 나옵니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-10T03:32:39.795Z",
+  "version": "0.5.31",
+  "notes": "# poe2way desktop 0.5.31\n\n관리자 권한으로만 동작하는 Windows(UAC를 끈 PC, 기본 Administrator 계정)에서 AI Agent가 \"Shell identity is not the same non-elevated user\" 오류로 시작되지 않던 문제를 고쳤습니다. 이제 Agent와 AI CLI는 같은 계정의 일반 권한으로 낮춰 실행됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-10T05:30:58.995Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDB4Vi91RHpabDd5aDN3MHIrRUdTdXZYTEJVQURWSjZBM21JWUtMRVR4SGJOTERZSE1xbFg3Z3VMVzg2c0lJT24zRkZhUjh6SE5BRnBGWFc2N3ZERVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODczMzY2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4zMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjMwCnRHU1lVZnRJUkpnTmdjM0xGTnV6QUdBUStyZnJmeE10WWtWS3kxcVlIMHB0OGNzRGsvc0hoLzlWTUpoTFhhYk5tTStPRkUvTW13eTBndDZDU3NrYUFRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.30/poe2way-desktop_0.5.30_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDN4L3JHRTR4T3Q3U0ZiYjJxZ3kydlVQbGxzZVNxSGVhTmdVN1Ezd3ArN1ZnbEppVFdORkhXeTRGeG0za3E0RGNid3VneXRUQlpKSURYZmRWblljeWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODgwNDYyCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4zMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjMxCjRXekh6Ri9JSWJvOUk0cHRvLzRucytLSWRCS3o4b1VvVGZ5UWRVOGVxcmNNcXRvL3dVdlJYZmFVTDIxNTRHRGRJR1lPVjYwWXFad3J3R20wSG5SOENRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.31/poe2way-desktop_0.5.31_x64-setup.exe"
     }
   }
 }
