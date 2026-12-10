@@ -1,11 +1,11 @@
 {
-  "version": "0.5.40",
-  "notes": "# poe2way desktop 0.5.40\n\n빌드 가이드에 크리에이터 인증 배지가 붙습니다. YouTube·CHZZK·Twitch·SOOP 채널을 인증한 작성자의 가이드에 플랫폼 배지와 채널 링크가 나오고, 목록에서 '크리에이터만 보기'로 그 가이드만 모아 볼 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-10T17:07:16.760Z",
+  "version": "0.5.41",
+  "notes": "# poe2way desktop 0.5.41\n\n소지품창에서 무기 세트를 전환할 때 아이템 설명이 떠 있어도 액트 가이드·빌드 가이드·지도 수집 창이 숨겨진 상태를 유지합니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-10T18:10:23.563Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbCtySFhuVTJROXNXRjFiTUVrakw2bHd2WG5Femd2MVBmRTJEVjc1L2xaVmd2dzdTaVdIOHhzU1pISU9lVlZTR1Zwb1h6WHNaczNMeDJ2ZDRkemRMU1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTIyMDE1CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS40MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjQwCnZBNlR6cUNFZzFVTU1zdi9DekphU3NRMG1CYkZkSTd2UTVIM2FTUGJ1NGVJNVRFNGxxMWVCbmFoNXZWVlg5QkpLQVRnTDREZkUwcWlrekd3dVdXYUFBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.40/poe2way-desktop_0.5.40_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDMyekx6ZlpkYzNUNGFWTnRUcXRYOFQrM3hGMmI1RjNUWlhTZDIyWGh0MGx4bDQraXpRcFhqaWVlUkRLcXZsd0Yyb0pGaHBPTW4rWnQ0a0g1VGJtb3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI1Nzk2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS40MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjQxCmluQ1B6OHQrcjc0K21RbURiTmVvRFdBMERMRTUxSjY5ODlCZitwWmNKRXgwaFZiRnF5VzJHck55ZVBJSytDeWFCNGIyWVFEdmNNYkdrMDNaQTZrSEJBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.41/poe2way-desktop_0.5.41_x64-setup.exe"
     }
   }
 }
