@@ -1,11 +1,11 @@
 {
-  "version": "0.5.29",
-  "notes": "# poe2way desktop 0.5.29\n\n휴대폰 원격 구매가 두 단계로 바뀌었습니다. 먼저 「은신처 방문」을 누르고, 휴대폰에 \"은신처 방문 성공\"이 뜨면 「구매하기」를 눌러 구매합니다. 한 번에 이동과 구매까지 이어지던 방식은 없어졌습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-10T03:26:08.313Z",
+  "version": "0.5.30",
+  "notes": "# poe2way desktop 0.5.30\n\n카카오게임즈판도 Steam·공식판처럼 버튼을 누를 때 게임 화면을 판독해 소지품·캐릭터·스킬·패시브 창을 감지합니다. 게임 메모리는 읽지 않으며, 창을 열고 닫을 때 가이드가 더 빨리 숨겨지고 다시 나옵니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-10T03:32:39.795Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDc1UmxvQ2hwOFQzanlxQzBuZVh1eHJwREVNNHMxNXg0UW00a2VQaGM3a2tKZGRqaG1XVSs5N2VYTmtKUEMrN3lXVGdMUm5pQ29lS2NBemdDeG9Bb1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODcyOTY5CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4yOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjI5CjVpbDIraVBZcE9acGpXYXZoU1Y2Sk10K08vTldscHByaStDakZ6TTR5UHV4Q25helZobVN1bC8vL1kxOFBYb3Z5TEpJMnl4U2tmRHdlM0xVL09IaUFRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.29/poe2way-desktop_0.5.29_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDB4Vi91RHpabDd5aDN3MHIrRUdTdXZYTEJVQURWSjZBM21JWUtMRVR4SGJOTERZSE1xbFg3Z3VMVzg2c0lJT24zRkZhUjh6SE5BRnBGWFc2N3ZERVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODczMzY2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4zMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjMwCnRHU1lVZnRJUkpnTmdjM0xGTnV6QUdBUStyZnJmeE10WWtWS3kxcVlIMHB0OGNzRGsvc0hoLzlWTUpoTFhhYk5tTStPRkUvTW13eTBndDZDU3NrYUFRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.30/poe2way-desktop_0.5.30_x64-setup.exe"
     }
   }
 }
