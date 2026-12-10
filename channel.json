@@ -1,11 +1,11 @@
 {
-  "version": "0.5.32",
-  "notes": "# poe2way desktop 0.5.32\n\n크래프팅 제작 방법·비용 비교가 옵션 없는 일반 아이템에서 시작할 때 카오스 오브를 반복하지 않고 새 아이템으로 다시 시작하는 경로를 고르도록 고쳤습니다. 수백만 Ex로 나오던 예상 비용이 정상 범위로 돌아오고, 결과가 같은 방법은 한 장으로 합칩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-10T07:28:32.178Z",
+  "version": "0.5.33",
+  "notes": "# poe2way desktop 0.5.33\n\n홈 화면에 공지사항이 생겼습니다. 점검·업데이트·이벤트 소식 가운데 최근 3개가 고정 공지부터 보이고, 안 읽은 공지에는 빨간 점이 붙습니다. 공지를 누르면 본문이 열리고, 전체 보기로 웹의 공지사항 목록을 볼 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-10T08:44:03.165Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDVPMFZ6UnVhdlNNNEhUYTdXMTlkMFFEV1YxQTRMc241UGpHbVFWdCtTZFJmU25PV2Q0cGdRTTdLTGl1bVprNEFVVFpGZnFIQUZzZVBWbjhuYnlEK2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODg3NTA4CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4zMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjMyCkhBYyt1dFczUVVKenJWWnVaRzFBMllIUjBlTnlzcm5BRHJJSitZNXY0aWViSStjMjhtTzZINTJhcnkzV2FlRDliMlNSTGtDMTdQUnRueVg2UTl5Z0RRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.32/poe2way-desktop_0.5.32_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDBiSzRRTTBVQnVkOTY5aE5WSzFnTzk5dS9qajRiQzZhWGtjVzZQcmNDMXNRT0RTWHFsVDMxWWorZVNVcFZ0MHk0S3FnT09YZnFZcWZCMEYvcDA5NUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkyMDQ2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4zM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjMzCnNGWkNOOHlRdzRHckpxMWVPU0tNdEpUbHdmU0ZUWnp1cmk5M0NYZjE0Y3BrMmpYaUNodGJpNC9yTzJ5bFl5OGpKdGw1U0NnNmRJQXU2OTBXYXNsQ0FBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.33/poe2way-desktop_0.5.33_x64-setup.exe"
     }
   }
 }
