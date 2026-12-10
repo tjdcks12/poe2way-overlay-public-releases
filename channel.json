@@ -1,11 +1,11 @@
 {
-  "version": "0.5.33",
-  "notes": "# poe2way desktop 0.5.33\n\n홈 화면에 공지사항이 생겼습니다. 점검·업데이트·이벤트 소식 가운데 최근 3개가 고정 공지부터 보이고, 안 읽은 공지에는 빨간 점이 붙습니다. 공지를 누르면 본문이 열리고, 전체 보기로 웹의 공지사항 목록을 볼 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-10T08:44:03.165Z",
+  "version": "0.5.34",
+  "notes": "# poe2way desktop 0.5.34\n\nUAC를 끈 PC나 기본 Administrator 계정에서 AI 대화를 열면 agent_host.exe가 0xc0000142 오류로 시작되지 않던 문제를 고쳤습니다. 보관함 가치는 이제 자동으로 조회하지 않고, 보관함 화면에서 직접 조회할 때만 기록합니다. 설정의 보관함 자동 조회 항목은 없어졌습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-10T10:07:07.606Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDBiSzRRTTBVQnVkOTY5aE5WSzFnTzk5dS9qajRiQzZhWGtjVzZQcmNDMXNRT0RTWHFsVDMxWWorZVNVcFZ0MHk0S3FnT09YZnFZcWZCMEYvcDA5NUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkyMDQ2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4zM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjMzCnNGWkNOOHlRdzRHckpxMWVPU0tNdEpUbHdmU0ZUWnp1cmk5M0NYZjE0Y3BrMmpYaUNodGJpNC9yTzJ5bFl5OGpKdGw1U0NnNmRJQXU2OTBXYXNsQ0FBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.33/poe2way-desktop_0.5.33_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHh3V3FOa3NSUkt4Q24veVh4NG96N0UzM3RwWnFkUnBidml1RUVTNzVTVlFCMWpKSXJOTXNqQXoxN29hbjRsbGtlN2FpSC9FbzYzS1I2SXo0YTN0dVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk3MDMzCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS4zNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjM0ClB3SXFBL3dralo1aE1aV2NxOHRDMkVkUlBMWFJHaCswejdrU2I4K1lnUDV4Z2dqbmpDQ0dPVkk4ZDdzOGRHLzJia1pEK0wvTVNpVFpXcmtlNkZ6WUN3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.34/poe2way-desktop_0.5.34_x64-setup.exe"
     }
   }
 }
