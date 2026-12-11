@@ -1,11 +1,11 @@
 {
-  "version": "0.5.51",
-  "notes": "# poe2way desktop 0.5.51\n\n패시브 트리에 큰 선택 해제 버튼을 추가했습니다. 노드 설명을 스크롤하는 동안에도 버튼이 보이며, Esc로도 선택을 해제할 수 있습니다. 숨겨진 노드의 해금 조건과 목걸이 도유 재료도 확인할 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-11T13:24:42.387Z",
+  "version": "1.0.1",
+  "notes": "# poe2way desktop 1.0.1\n\n액트 4 가이드에 화산 땅굴에서 마티키를 구출한 뒤 히네코라의 눈으로 향하는 순서를 반영했습니다. 액트 1~4의 이전 리그 보상에는 0.5 기준과 1.0 확인 중 표시를 추가했습니다. 오프라인에서도 10개 언어로 확인할 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-11T16:35:45.359Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDdua3FadFhzWnN6U0FBdzNTV2ZrRlpEVWhHNEpGK0V5OGFEK2xDcW9vMFQ0MGlVR0lWOXBBdUgxS2Z2N1JETnRxNFc5RERiMXpQamxubGxSM1NhTHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk1MTM1CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS41MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjUxCm5HbnIwdkswdGMxRVRjUlBxSloyZHJ5NUpHRTlWYUNUWVRqdXZRTkE1MGVSdXkwdjY2aEJVUUZEQkF2ZGUyTXkybGQ4T2VVeXFxK0FmOWRON2xyTUNRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.51/poe2way-desktop_0.5.51_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDJnam5LT2s2azBpdnNSbUZvRU42Q2dhVDh6RmpwNjhicUZjMVVWM1pwMFR3dm5WaS9VNGdweHJUWGQvek5kWi9NSjZHQ1NxOWlDcVcxUmpHQU1OSHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA2NTE5CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMQpDOW56QkkxTmNabjdxSDJwZmRqVkJYa09QMzhacmVGa2k2cmw2VGhPL2lISTNacFRUQlZSdlUwbnZ2VDNJVEltNi8wNDRUc2ZwVU9GbTBEckhiUm1EUT09Cg==",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.1/poe2way-desktop_1.0.1_x64-setup.exe"
     }
   }
 }
