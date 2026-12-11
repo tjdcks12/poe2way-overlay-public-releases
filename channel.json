@@ -1,11 +1,11 @@
 {
-  "version": "0.5.46",
-  "notes": "# poe2way desktop 0.5.46\n\nPoE 2 1.0.0 신규·분리 장비(방패 3종·덫·한손검·양손검·단검)와 혈통 보조 젬 데이터를 복구하고, 덫 무기·경로석 몬스터 레벨·영문 이름+한국어 옵션 혼합 클립보드 판독을 지원합니다. 크래프팅 작업대에 1.0 규칙(최대 퀄리티 50%, 덫·분리 방패, 분열의 오브, 제작+분열 에센스·액체 감정)을 반영했으며, 빌드 가이드 호신부 슬롯을 6칸으로 확장하고 패치 버전 필터(1.0.0)를 추가했습니다. 경로석·유물·서판·액체 감정·아틀라스 맵 데이터도 1.0 기준으로 갱신했습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-11T11:52:29.182Z",
+  "version": "0.5.47",
+  "notes": "# poe2way desktop 0.5.47\n\n빌드 가이드 장비판에서 플라스크와 호신부 슬롯의 테두리가 보이도록 수정했습니다. 데스크톱 AI에서 웹 전직 도감을 열 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-11T12:45:49.140Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHdFUWFORE1wbFNyTTdlb3hEaTMyQXZMTVd3WXF1bG0ydTd0MGEyTDlLZWd6cDV2bGFYTWRVWnZXamZFWHBNT0V6YVZFL1VwMmp3MERjbnd3TUpscndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTg5NTk0CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS40Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjQ2Clp3TGQ2Y0xnODZEMnYvMFprZ0tZbGZuRCtRNzBnRWVZQlNzMGVsNDc1ZUNuOXF4Tzd3UHhTTHJndmx1N09CUEtIZURiWVRKa3RUWTA3a3NSOWtnNUJBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.46/poe2way-desktop_0.5.46_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC9xaUJ2c3ppa2JTbTdtdHUyZmVVaUE1akJFd1NxNHc0SEdub2RuVU9UbklIWlVubzBDdDZ6VFRKNTRRYnJmZGluTTFrRG0zV1BoOHgzckVGUVFvaEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkyODA5CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS40N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjQ3Cmc0YTlZTFZMUDBxTGhSY2xyL1lLU01Odys0a1QzVnhnVk5ON0t5ektEMXRkWm0xamplQTJuRzZKTGtTOTRkNWViTXJLWnJNOFY0ZkpoRkJJSDBPVURnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.47/poe2way-desktop_0.5.47_x64-setup.exe"
     }
   }
 }
