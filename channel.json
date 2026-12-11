@@ -1,11 +1,11 @@
 {
-  "version": "1.0.5",
-  "notes": "# poe2way desktop 1.0.5\n\n빌드 가이드와 인게임 오버레이에서 젬 번호를 아이콘 모서리에 표시합니다. 젬을 체크하면 남은 습득 순서가 당겨지고, 장착 순서의 배경색으로 연결된 스킬과 보조 젬을 구분할 수 있습니다. 본문의 젬 이름에 마우스를 올리면 게임 형식의 설명이 표시되며, 클릭하면 카드를 고정해 다른 젬과 비교할 수 있습니다.\n\n패시브 트리의 ‘히든’ 버튼에서 켜짐과 꺼짐 모두 글자가 가운데에 오도록 정렬했습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-11T17:25:25.820Z",
+  "version": "1.0.6",
+  "notes": "# poe2way desktop 1.0.6\n\n빌드 가이드 편집 중에도 본문 젬에 마우스를 올리면 게임 형식의 설명이 표시됩니다. 클릭해 카드를 고정한 뒤 입력하던 위치에서 계속 작성할 수 있습니다. 다른 기기에서 게시한 가이드를 다시 열면 최신 본문과 빌드 변형을 읽을 수 있으며, 기기에 남은 미게시 수정은 편집 모드에 보관합니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-11T17:59:20.384Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHlNbFVsZENNREtzblROc2cveEdhWnFad0ppUUd4YzJWZkF6cXdra05mUDdDNmRHUFhnVkZFNnNLajErOVQ2U2k0VDB2ZDZRYXpSM0ZLSnVJR0doVkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA5NDgyCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNQowVytxTkdYNVlxRFBueHBtVGRSM2pkODJqWkJwbG5pODFYUmxCSE41N2N6STRXY0Q2QWwwMDMvZm5pTkwxSHFjZVVnck1TcHBKS290Vm9keEFQN0dEUT09Cg==",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.5/poe2way-desktop_1.0.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHdPazdOSFFvV0lTWGNsaDZZdXFTcjJNOXN1MXpUNzE0RVRXR1JnZHdLRUI5aDdhanBaZUg0VGdZdUtzam8wUThQOXZyU0wwUWNrTDFGM3cyUE9OQndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDExNjAwCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNgpUSytTekFMNTJWK3gvd1lHemZUNnpMcWxqQzZFbDVGSWV2dWxXQVhaMGVXU1NpZ0toS1dNaTRyaytXREZVb01tV2VCOVp6UmJyTlVGcDE2ZnozY3dBdz09Cg==",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.6/poe2way-desktop_1.0.6_x64-setup.exe"
     }
   }
 }
