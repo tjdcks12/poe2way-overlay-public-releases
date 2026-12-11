@@ -1,11 +1,11 @@
 {
-  "version": "1.0.6",
-  "notes": "# poe2way desktop 1.0.6\n\n빌드 가이드 편집 중에도 본문 젬에 마우스를 올리면 게임 형식의 설명이 표시됩니다. 클릭해 카드를 고정한 뒤 입력하던 위치에서 계속 작성할 수 있습니다. 다른 기기에서 게시한 가이드를 다시 열면 최신 본문과 빌드 변형을 읽을 수 있으며, 기기에 남은 미게시 수정은 편집 모드에 보관합니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-11T17:59:20.384Z",
+  "version": "1.0.7",
+  "notes": "# poe2way desktop 1.0.7\n\n빌드 가이드의 젬 장착 순서에서 아이콘을 카드의 세로 중앙에 맞췄습니다. 스킬 젬 아이콘의 사각 배경과 테두리를 제거해 젬 조합별 카드 색상이 자연스럽게 이어집니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-11T18:17:52.013Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHdPazdOSFFvV0lTWGNsaDZZdXFTcjJNOXN1MXpUNzE0RVRXR1JnZHdLRUI5aDdhanBaZUg0VGdZdUtzam8wUThQOXZyU0wwUWNrTDFGM3cyUE9OQndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDExNjAwCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNgpUSytTekFMNTJWK3gvd1lHemZUNnpMcWxqQzZFbDVGSWV2dWxXQVhaMGVXU1NpZ0toS1dNaTRyaytXREZVb01tV2VCOVp6UmJyTlVGcDE2ZnozY3dBdz09Cg==",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.6/poe2way-desktop_1.0.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHlWNWhxV0t1MEtyOVR2VkUrOTlUSG1TWFNZZ2U5M0J1Y0w5ajNrZ014OGJuYWYzZDR1QmhDWlM1dTBIUzkwUzdLS2I2OTdpOUtOdy9rWUlEa1NVeXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDEyNjM2CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNwo0RnJrMFJqREcva1pKSHBhSWIzYkxnZDQ3N2RmWC85MXlhY00vcVVYZEhtMmg0cGFqTG5wbDZkN3ZhRXdBeFUrMGhCMjV0ZzdCaGY0QUVieGw4dTJCdz09Cg==",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.7/poe2way-desktop_1.0.7_x64-setup.exe"
     }
   }
 }
