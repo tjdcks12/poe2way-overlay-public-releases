@@ -1,11 +1,11 @@
 {
-  "version": "0.5.47",
-  "notes": "# poe2way desktop 0.5.47\n\n빌드 가이드 장비판에서 플라스크와 호신부 슬롯의 테두리가 보이도록 수정했습니다. 데스크톱 AI에서 웹 전직 도감을 열 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-11T12:45:49.140Z",
+  "version": "0.5.49",
+  "notes": "# poe2way desktop 0.5.49\n\n액체 감정 조합 7개의 효과 수치를 수정했습니다. 데스크톱 AI가 두뇌 동결의 냉기 저항 -8% 등 감소 효과의 음수 부호를 올바르게 읽습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-11T13:21:26.424Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC9xaUJ2c3ppa2JTbTdtdHUyZmVVaUE1akJFd1NxNHc0SEdub2RuVU9UbklIWlVubzBDdDZ6VFRKNTRRYnJmZGluTTFrRG0zV1BoOHgzckVGUVFvaEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkyODA5CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS40N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjQ3Cmc0YTlZTFZMUDBxTGhSY2xyL1lLU01Odys0a1QzVnhnVk5ON0t5ektEMXRkWm0xamplQTJuRzZKTGtTOTRkNWViTXJLWnJNOFY0ZkpoRkJJSDBPVURnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.47/poe2way-desktop_0.5.47_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDdMczVOdWpVTHZ2T2E4SHZEY21XQytwZzUrbk95WVhyRHdoTzBJVWV0MytXeFI5Vlp5UU9VUFY5WTBqcEk1T1J1b1J6ZFlWa2Z3a0lxM25qMHIvY3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk0OTQ2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS40OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjQ5ClV5ajFxYUdqenM0TmptcDJRNFRtcmZhamg0TzlLdThXN1JLNzNYeFErTE1Nbm9aTlFzZDBBMjFHLy9OckJocjczSmdWU1N6aEpTOWlCNVFqYW9aeERnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.49/poe2way-desktop_0.5.49_x64-setup.exe"
     }
   }
 }
