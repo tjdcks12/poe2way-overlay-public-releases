@@ -1,11 +1,11 @@
 {
-  "version": "0.5.43",
-  "notes": "# poe2way desktop 0.5.43\n\n보관함 평가를 거래소 반복 조회 없이 로컬 시세 모델 기반 3단계 가치 배수(×2·×4·×8)와 5칸 신뢰도 판단으로 전환했습니다. 필요한 후보만 단건 '실시간 시세 확인'으로 조회할 수 있으며, 인게임 보관함 강조는 상시 캡처 없이 수동 단축키(기본 Alt+Shift+T)로 동작합니다. 커스텀 단위 드롭다운, 모델 배수 안내 툴팁, 상세 패널 아이템 이름 복사 및 게이머 언어 요약 UI를 함께 개선했습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-11T07:33:21.238Z",
+  "version": "0.5.44",
+  "notes": "# poe2way desktop 0.5.44\n\n프리미엄 라이선스 키를 적용한 PC에서 Google 로그인 없이도 보관함 탭 무제한 등록 등 데스크톱 프리미엄 기능이 바로 열리도록 고쳤습니다. 라이선스 키를 적용하거나 해제할 때 권한도 즉시 갱신됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-11T09:17:22.119Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC9FeklSUTJEdUhUUXJtYzZ0eHJ2SU9SVms4ZklYUEIwazhXd0xvaUZYN0Q5VWt4MFloQU1MSlBjUGNjam9LWkI3WFdYaVowcXluZi9vSnhKWjhTNXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc0MDMxCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS40M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjQzCjNsYWhqbzJhRm5XSEE1aXBXdGVhdDRXdjNGeWdWQ0k5QStobE1ya0pCWDhXMUVGR1RQeEFLa096M0pUV3JpUm9xdTFDVjBuMEFBTnlIQlQ5YWloNURBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.43/poe2way-desktop_0.5.43_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDJ2QjNZelV1NXlZMTB3elNhSExMdlFldEhIMzdYUmZhZ2JBRGpORXpmY1ZXRjM1NTNUZmJCS0lmRjByQWNuNlR6SXhNdU1WU2NnK05RUmVMbmFrRmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTgwMTYzCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS40NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjQ0CloxQXRrSDB1U3VHZytsL0I3cTlEQlVxUEgwUjdHaU5MOEFCZ0UwcHhTYmRkcGhncVBtQ2lVdC90dnkyeU0zOEpQTUFVL1Qxa21CbnAzZFRhd2ZjUUF3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.44/poe2way-desktop_0.5.44_x64-setup.exe"
     }
   }
 }
