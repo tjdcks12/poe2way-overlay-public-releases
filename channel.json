@@ -1,11 +1,11 @@
 {
-  "version": "1.0.7",
-  "notes": "# poe2way desktop 1.0.7\n\n빌드 가이드의 젬 장착 순서에서 아이콘을 카드의 세로 중앙에 맞췄습니다. 스킬 젬 아이콘의 사각 배경과 테두리를 제거해 젬 조합별 카드 색상이 자연스럽게 이어집니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-11T18:17:52.013Z",
+  "version": "1.0.8",
+  "notes": "# poe2way desktop 1.0.8\n\n아틀라스 패시브 트리의 선택형 노드 47개에서 옵션을 고를 수 있습니다. 선택한 보너스는 효과 합계에 반영되며, 공유 링크에는 할당한 노드와 선택한 옵션이 함께 저장됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-11T18:28:34.176Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHlWNWhxV0t1MEtyOVR2VkUrOTlUSG1TWFNZZ2U5M0J1Y0w5ajNrZ014OGJuYWYzZDR1QmhDWlM1dTBIUzkwUzdLS2I2OTdpOUtOdy9rWUlEa1NVeXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDEyNjM2CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNwo0RnJrMFJqREcva1pKSHBhSWIzYkxnZDQ3N2RmWC85MXlhY00vcVVYZEhtMmg0cGFqTG5wbDZkN3ZhRXdBeFUrMGhCMjV0ZzdCaGY0QUVieGw4dTJCdz09Cg==",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.7/poe2way-desktop_1.0.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDlnOVdkTE1yc1FkbVNqRzh5bktKY0F1Uzl1ZGdHOEFteTVvQkM0UU5GbVVIQkJpVFUxLy9YekkxWXRIeHFlMUtZSE00UUVKd1ltb1JOOUo0TnAySUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDEzMzE1CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuOApoRmE2WUNsanFmZHl3bGJxQXRhQXRVTXl0V3V0MDFlVTNadFQwYVQ2b00vMzlZS3hFRTF6T3prZ3FnRU1jWWhYdEJjNEhabnExSlMzWnRraUlrZlVEUT09Cg==",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.8/poe2way-desktop_1.0.8_x64-setup.exe"
     }
   }
 }
