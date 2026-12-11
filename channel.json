@@ -1,11 +1,11 @@
 {
-  "version": "0.5.42",
-  "notes": "# poe2way desktop 0.5.42\n\nAI Agent에서 브라우저(Chrome 등)나 데스크톱 앱을 CLI 경로로 잘못 지정할 수 없도록 차단하고, CLI 연결 설정에 경로 초기화 버튼과 미설치 CLI 설치 안내를 추가했습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-10T18:28:44.250Z",
+  "version": "0.5.43",
+  "notes": "# poe2way desktop 0.5.43\n\n보관함 평가를 거래소 반복 조회 없이 로컬 시세 모델 기반 3단계 가치 배수(×2·×4·×8)와 5칸 신뢰도 판단으로 전환했습니다. 필요한 후보만 단건 '실시간 시세 확인'으로 조회할 수 있으며, 인게임 보관함 강조는 상시 캡처 없이 수동 단축키(기본 Alt+Shift+T)로 동작합니다. 커스텀 단위 드롭다운, 모델 배수 안내 툴팁, 상세 패널 아이템 이름 복사 및 게이머 언어 요약 UI를 함께 개선했습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-11T07:33:21.238Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHlldTQ2cldEVTBHRkRodkhZMFg2TXc2N0xsR1ZQSFN3UE9RV2hqUWtWcURvbVR3R2pUb21TeVJBYVlUQjdyV21FU0VTQVRYei9MVk0vWDJRU3lWWWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI2ODE3CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS40Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjQyClZrQjFvd09lNlJrYWFOcEJZazZmQmJSNlc4SGpQQXJxK1hXVUJaWUZ0K2N4RkQwYkpaQ1dDQTBkSDE2QWZJb3laU09BbFNIMjBEQ0hzNmJMTGhvR0RnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.42/poe2way-desktop_0.5.42_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC9FeklSUTJEdUhUUXJtYzZ0eHJ2SU9SVms4ZklYUEIwazhXd0xvaUZYN0Q5VWt4MFloQU1MSlBjUGNjam9LWkI3WFdYaVowcXluZi9vSnhKWjhTNXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc0MDMxCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS40M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjQzCjNsYWhqbzJhRm5XSEE1aXBXdGVhdDRXdjNGeWdWQ0k5QStobE1ya0pCWDhXMUVGR1RQeEFLa096M0pUV3JpUm9xdTFDVjBuMEFBTnlIQlQ5YWloNURBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.43/poe2way-desktop_0.5.43_x64-setup.exe"
     }
   }
 }
