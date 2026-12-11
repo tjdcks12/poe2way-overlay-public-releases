@@ -1,11 +1,11 @@
 {
-  "version": "1.0.8",
-  "notes": "# poe2way desktop 1.0.8\n\n아틀라스 패시브 트리의 선택형 노드 47개에서 옵션을 고를 수 있습니다. 선택한 보너스는 효과 합계에 반영되며, 공유 링크에는 할당한 노드와 선택한 옵션이 함께 저장됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-11T18:28:34.176Z",
+  "version": "1.0.10",
+  "notes": "# poe2way desktop 1.0.10\n\n10개 직업의 패시브 트리와 빌드 가이드에서 직업과 전직에 맞는 노드 이름, 효과, 아이콘을 표시합니다. 빌드를 다시 열 때 선택한 노드를 유지하고, 가이드 본문의 아이템·스킬 태그는 한 줄 높이에 맞춰 표시합니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-11T18:58:02.503Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDlnOVdkTE1yc1FkbVNqRzh5bktKY0F1Uzl1ZGdHOEFteTVvQkM0UU5GbVVIQkJpVFUxLy9YekkxWXRIeHFlMUtZSE00UUVKd1ltb1JOOUo0TnAySUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDEzMzE1CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuOApoRmE2WUNsanFmZHl3bGJxQXRhQXRVTXl0V3V0MDFlVTNadFQwYVQ2b00vMzlZS3hFRTF6T3prZ3FnRU1jWWhYdEJjNEhabnExSlMzWnRraUlrZlVEUT09Cg==",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.8/poe2way-desktop_1.0.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHp6T1B0STAybWNzUWJXRzJVMEtlQUp3ZDBRZWw1bEluMzIvMXRBMDU3d1NxNHVlRjl0NmtQSERvMkNRekIzT3E4NSsyeVJoZjVQVUJlM0ZXZVpZb2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDE1NDU1CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjEwCnhxSklaUk54Y0tZNTI3OVlUSFR6QmFac0VFUmcrU29scUtRNE5MMHRTU1I5ZWd4VHFiWGlsN25VamM1K3Fia2h4ODVOYTF0d0oxV2hzeWYxZkMrUkFBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.10/poe2way-desktop_1.0.10_x64-setup.exe"
     }
   }
 }
