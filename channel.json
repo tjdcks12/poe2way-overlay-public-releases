@@ -1,11 +1,11 @@
 {
-  "version": "0.5.44",
-  "notes": "# poe2way desktop 0.5.44\n\n프리미엄 라이선스 키를 적용한 PC에서 Google 로그인 없이도 보관함 탭 무제한 등록 등 데스크톱 프리미엄 기능이 바로 열리도록 고쳤습니다. 라이선스 키를 적용하거나 해제할 때 권한도 즉시 갱신됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-11T09:17:22.119Z",
+  "version": "0.5.45",
+  "notes": "# poe2way desktop 0.5.45\n\nPoE 2 1.0.0 패시브·아틀라스 트리와 스킬 젬을 갱신했습니다. 빌드 가이드에서 숨은 패시브의 선행 조건을 확인하고, 목걸이 주입 전용 패시브를 검색할 수 있습니다. 아틀라스 숙련과 역사 노드의 선택지도 복구했습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-11T10:13:13.282Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDJ2QjNZelV1NXlZMTB3elNhSExMdlFldEhIMzdYUmZhZ2JBRGpORXpmY1ZXRjM1NTNUZmJCS0lmRjByQWNuNlR6SXhNdU1WU2NnK05RUmVMbmFrRmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTgwMTYzCWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS40NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjQ0CloxQXRrSDB1U3VHZytsL0I3cTlEQlVxUEgwUjdHaU5MOEFCZ0UwcHhTYmRkcGhncVBtQ2lVdC90dnkyeU0zOEpQTUFVL1Qxa21CbnAzZFRhd2ZjUUF3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.44/poe2way-desktop_0.5.44_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDFjbEExT0pHZDBLaktuWjhwaHZ4OURwR1hPd1pnMmlNaTYybUYxNEVPMlpjbklmY2ozL1NGQm9VWVpzZG9taUtEbGdXSm5IZjJoYmg5VCtsbnBBMHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTgzNTg2CWZpbGU6cG9lMndheSBkZXNrdG9wXzAuNS40NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjQ1Ckp3M2lSelNBQUJlRG5DT1JGYnc1Z1N6cmFJdVJjOG5YL2ZISklJUk1HdEVxUUJ0VjNvaUx6ZUsxVTh3RFl1MGhZWkg3bFpONDRZUEhpQkc5cWVoMkJ3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v0.5.45/poe2way-desktop_0.5.45_x64-setup.exe"
     }
   }
 }
