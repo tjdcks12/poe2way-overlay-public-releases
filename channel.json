@@ -1,11 +1,11 @@
 {
-  "version": "1.0.11",
-  "notes": "# poe2way desktop 1.0.11\n\n캐릭터 패시브 트리의 선택형 노드 22개(전직 15개·퀘스트 보상 7개)에서 선택지별 이름과 효과를 확인하고 고를 수 있습니다. 고른 선택지는 효과 합계에 반영되며, 선택지 이름으로 트리 검색도 지원합니다. 1.0 고유 아이템 썸네일과 AI Agent 팩도 최신화했습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-11T19:13:36.138Z",
+  "version": "1.0.12",
+  "notes": "# poe2way desktop 1.0.12\n\n이번 버전은 일반판 기능에 바뀐 점이 없습니다. 이전 버전과 똑같이 동작합니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-11T20:10:55.499Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDI1RlpGRld2dVREMW1JaHhuZHFSQ2xQZWRzb2xlejJMd2hpWXdXcVF0UlBxcnErZmo4YWhCQ0p6RnNtWEFBOVhSNXJKd0VQOUlVQTAwVVRicllZWUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDE2MDEyCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjExCnlRZ3JVenl2NStXR2xxYUM1UzBGNk5DeWtpM0ZkT1BRYWl3cm9zZFlIRzZKSFJZYlAxK3pIQzJDNnNYSThSU3c0SFIwYWR6d2VvNi8yN1gzWVdZV0F3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.11/poe2way-desktop_1.0.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHhUZm9NclFMS042NFhnVy9JV0ZKMlNjWXJoVUlsRVExeU9EKzhIc0tlaFRYT0h2Z0dMU2F3YVNEaTAwOUwrZWZYbWpuZlRvK3VxWkFDRkJvSzE5UHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDE5NDExCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4xMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjEyCnIzVWNzaVRkcHRORllCRENhaE4xUlRnZE9BOHdkaVBybGtuak9TOXBpVC91MkJuRGEvdG5QWW41ZDl0RE9Udk8reHVIZDVFVXJtcE5MOXNMNFludUN3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.12/poe2way-desktop_1.0.12_x64-setup.exe"
     }
   }
 }
