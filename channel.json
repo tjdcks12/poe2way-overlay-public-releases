@@ -1,11 +1,11 @@
 {
-  "version": "1.0.2",
-  "notes": "# poe2way desktop 1.0.2\n\nPath of Exile 2 1.0.0.2 핫픽스와 1.0 공식 거래소 API(Conquerors of Wraeclast) 데이터를 반영했습니다. 1.0 신규 화폐·룬·장비 245종, 정식 액트 5·6 10개 언어 가이드, 액트 4 화산 땅굴 경로, 빌드 가이드 체크 유지·젬 우선순위 개선과 최신 AI Agent 팩을 모두 포함했습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-11T16:46:45.418Z",
+  "version": "1.0.3",
+  "notes": "# poe2way desktop 1.0.3\n\n액트 가이드의 지형 지도에서 가까운 출입구와 오브젝트 이름이 겹치는 문제를 개선했습니다. 지도에서 ‘이름 표시’를 켜거나 끄면 다음 챕터를 열거나 앱을 다시 실행해도 선택이 유지됩니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-11T17:04:39.634Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHk0czhHWGRyTVRJQ3NrY25Dd2dhODl1WEpPSlB5YnBGeEtFbmQ0WE9yUzdNY29kbk1HVlZINW1SdVBneUNEQ1Z1Sk5TOEtCRmJlRGp3NUpva1Q5L0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA3MjIwCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMgpMRGM5SUFFZW5PQ3VHTS9GNkluVmx4RzBVa0kvcVpkd3NlS3JqMkJVM21HTUM4SEN4NlA5a0x4N0x5VkM5bG1FaGx2UEtoL0RGNGV1VGpoZzM1aTBCQT09Cg==",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.2/poe2way-desktop_1.0.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDU0VXpOajRURk5VYURYMnhIcGRuekZIdkNZYi9kU0FSYjQ2TFNWeVhjZ3NHb3lxOEwyRDU4d3BEYXJmakNBWjVQTy94R3FkaElHUzdWc0lqWkk5SndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA4MzExCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMwowTnRuMlJFcHh2ZDBrZU9yMlAwRkEvdlluclFJOVZ4WDFjNkNlcDZ0eExkR094ZFA3VTdxM2U5dlhQN2FpV2NIdzJ4amhxMkF3SzJBbTNMOFBLcUZEQT09Cg==",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.3/poe2way-desktop_1.0.3_x64-setup.exe"
     }
   }
 }
