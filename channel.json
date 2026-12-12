@@ -1,11 +1,11 @@
 {
-  "version": "1.0.13",
-  "notes": "# poe2way desktop 1.0.13\n\n이번 버전은 일반판 기능에 바뀐 점이 없습니다. 이전 버전과 똑같이 동작합니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
-  "pub_date": "2026-12-11T20:43:53.491Z",
+  "version": "1.0.14",
+  "notes": "# poe2way desktop 1.0.14\n\n액트 가이드의 지형 지도와 아이콘 메뉴에 체크포인트, 출입구, 보스, 거점만 표시합니다. 출입구에서는 연결된 지역 이름도 확인할 수 있습니다.\n\n설치 파일의 업데이트 서명과 SHA-256을 함께 제공합니다.\n",
+  "pub_date": "2026-12-12T01:33:39.298Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbCt3QWp2WjVWTEtPV292NXRDUXRyRmxOekVFa01POHErdWlXMWpqejZFVnRlL3VlWEpQMExSS2ZsM25GTXRWZTU1eEI5eGVKbFRRTUpJMjc0YndIRGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDIxNDMyCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4xM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjEzCjdXbW1FYzVSWWl4ejhBejJTektoRndiazFTUjFBdlp2WmhIUjUzc1FsNUxYbzBUL1pBU1NHazhMQjRMckpGTmExU2FTNm9kK0xaNDFPeWRZOXg4ckNRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.13/poe2way-desktop_1.0.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDBvVmVEc1VBeVZ5TG9pVGp4OUxTTjE2RUVuSEoyaWRGN2tVdVFaTjJWZHV0Qml5MmIxQ3RGK0NnNkRFVFZaM3dQdFpVdnJNeVlqMnpBRDZ0alB1aXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM4ODEzCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4xNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjE0CmFZdTFNL1NlVUgzOEw5V294SkZ6Y2U1THVpd0pPM0VmRVMwaE9XN2lNanZGZDN6bERDZ0FWTGh3bC8wbC9WdTc4NmxTUE04MmdXd3pEZVlwZDgvRERBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.14/poe2way-desktop_1.0.14_x64-setup.exe"
     }
   }
 }
