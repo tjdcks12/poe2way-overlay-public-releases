@@ -1,11 +1,11 @@
 {
-  "version": "1.0.20",
-  "notes": "# poe2way desktop 1.0.20\n\n- 빌드 가이드의 공개 화면에서 작성자도 다른 사람과 같은 내용을 볼 수 있도록 수정했습니다.\n- 아직 게시하지 않은 수정본은 ‘수정본 열기’로 이어서 편집할 수 있고, ‘수정 내용 게시’를 누르면 기존 공유 링크에 반영됩니다.\n- 게시가 완료되면 ‘공유 링크에 반영됐습니다’라는 안내와 함께 ‘공유 링크 복사’ 버튼이 표시됩니다.\n",
-  "pub_date": "2026-12-13T09:39:36.5872041Z",
+  "version": "1.0.21",
+  "notes": "",
+  "pub_date": "2026-12-13T11:35:26.0254247Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC9MSlZ0UTVrREZUMEJvZlFMdUJyNExUMkM4a3FqcEZybDRmMmNiZU9MSkdmVzMzenNYOVRkZ3R2dEZRV2srRFl2a2gvOXh1SEZEcDY3NXN4OVYzbXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU1MTk4CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4yMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjIwCnl6akxSL2h2a2tCQjNWRUM5b3A3REVKR2t5dkJUa2wrVzJKeWRScjdoM3JydS85eUNVYkxkMmhCNW03Ynd4NzZHWEowdmVCSVQrcGJqZzFMdmZmSERBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.20/poe2way-desktop_1.0.20_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDJnck8wajRaVjR6OEZGRVRIM3Y5VUtaV0x3ZVNHUE1DMGt5Wll5VDdhcVBpdjdVQVJHUTVGZmFkcit1UktzR1lHdUFEUWlKM1BQTW44SXN4MHIycmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYyMTI3CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4yMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjIxCktieUdNeG1hR2NZUXRDcktJemUzRmh6bmJUT0dKR1Z1dnp5YWI2cVJPT0dGV2VuaU1oZUM4RFVZdk93Zm1LbDhRNmVpOFNRNDlFbWQ4QlA0SERoR0NRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.21/poe2way-desktop_1.0.21_x64-setup.exe"
     }
   }
 }
