@@ -1,11 +1,11 @@
 {
-  "version": "1.0.23",
-  "notes": "",
-  "pub_date": "2026-12-13T13:08:51.7101622Z",
+  "version": "1.0.24",
+  "notes": "# poe2way desktop 1.0.24\n\n- Alt+E에서 고유 아이템의 전체 시세와 내 아이템의 옵션 및 수치에 맞는 시세를 비교할 수 있습니다.\n- 미확인 고유 아이템에 Alt+E를 사용하면 같은 베이스에서 나올 수 있는 고유 아이템 후보와 미확인 시세를 확인할 수 있습니다.\n- 보관함 가치를 계산할 때 비교할 매물이 충분하면 고유 아이템의 옵션별 시세를 반영합니다.\n- 은신처 복귀 알림창을 드래그해 원하는 위치에 고정할 수 있습니다. 제목 표시줄을 두 번 누르면 원래 위치로 돌아갑니다.\n- 복귀 알림창의 미리보기가 화면 여유 공간에 따라 위나 아래로 펼쳐집니다.\n",
+  "pub_date": "2026-12-13T13:55:42.7332310Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDFQcUp0TWc0bS9YaXVpNEFIdXJpUkF3QnpVS25TZXNwM1RPOUQrYVcyL0hrQmlBSXYrUm1FaWdJVkRKUzJ4dmNQYXk1d3piSEppbUhmQW9hZEVvRUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTY3ODA2CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4yM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjIzCmp6aisyUDAyTVRtcHN1OWZsUktIL05vMEE0UkFvRS9Ed200K3VlSCtPNjhYbEd3YWhDN2RkZU0xWE5YRENIcEFXUkRFNS9FQzN2K0RMWjlzUU5TSkFnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.23/poe2way-desktop_1.0.23_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDhBZ3JMOVMvSDBQYzRLRGVxSUhZbGJ1Tlp3SVF6OEJJRFlOTkFYdzkyOFJtU0liSUY1OW0xa0pxZUFDaFlvVFpUL1d5RmcwMlJlQzNpc09zdlZab2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTcwNTk3CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4yNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjI0Ckh2SnhqbmRSajlpTmVFbzdXRjdVNk1oZmVmTW1BU2R2c0Rpc2Q1RnUvZ21EOW5JUjk3VEV5SGtWdmZ2bk9KNjZZOW5sdHpuYUJNc2J0QmYzRlpIVEFRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.24/poe2way-desktop_1.0.24_x64-setup.exe"
     }
   }
 }
