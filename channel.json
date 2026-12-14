@@ -1,11 +1,11 @@
 {
-  "version": "1.0.25",
-  "notes": "# poe2way desktop 1.0.25\n\n- 일부 옵션 분석 자료가 만료되면 Alt+E와 보관함 시세 검색에 쓰는 다른 자료까지 갱신되지 않던 문제를 수정했습니다.\n",
-  "pub_date": "2026-12-13T17:07:38.9084621Z",
+  "version": "1.0.26",
+  "notes": "# poe2way desktop 1.0.26\n\n- 탐험 보상 목록에서 Alt+E를 연달아 사용할 때 보상 이름을 더 정확하게 인식하도록 개선했습니다.\n- Alt+E로 화폐 시세를 확인할 때 최근 조회한 가격이 있으면 먼저 보여 주고 최신 시세로 갱신합니다.\n- 액트 5에서 정신력 보상을 받은 뒤 몰락한 영지로 돌아오면 가이드가 다음 단계로 넘어가지 않던 문제를 수정했습니다.\n- 흑담비 칼날에 붙은 ‘연회의 칼날’ 스킬을 거래소 검색 조건으로 선택할 수 있습니다.\n- 장비 검색용 정규식에서 방패의 막기 피해처럼 수치 앞에 + 기호가 없는 일부 옵션을 찾지 못하던 문제를 수정했습니다.\n- 피의 요람과 흑담비 칼날 등 고유 아이템 정보를 갱신하고 프랑스어와 브라질 포르투갈어의 일부 거래소 옵션 인식을 개선했습니다.\n",
+  "pub_date": "2026-12-14T20:20:59.911887+09:00",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHh0aVFYQmZnQ1ZIQ1NiMTBUWDZnMVVMK1YzY3F6aUFnUDY0K1EvMFgvdWpNV0QyNkVFdEd0TW81Zlg3S2RzK1ZFOUJucG9sa2hUNlU5T3JVbWxJV3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTgyMTE1CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4yNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjI1ClVMSUluSUszMk9HL2xsTlNDYjgrcnZpTXJNbUd3QjdESTZQOVkxdlhKdkFJSlpmVGZWQTlPYWo2M2JVckJUNnoyQUNkYWo0a0htRllMRm5ucVEzZ0NRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.25/poe2way-desktop_1.0.25_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDhjSXQ2LzJrUWc2Q3hkbmNTbGlGc0sxNVNwQ2J0OWIwOFdBK3d3RmJ2Vm9ncnh4azRzOWJpeHpKc3dQeENQNkNGVGZrdmptTkdiK01UckY4M0cwU2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQ3NzA3CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4yNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjI2Ckk2NThoY1hsQnVQK1dDbU53VENTL1pqbFA5Wm5Ca1JRRC9hMU5kMndEMjNuTEs0MnVOOFhCRWdwQ1NmblBiTFhaalljYXNpcDQyVmZNY1pUMDRCM0RBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.26/poe2way-desktop_1.0.26_x64-setup.exe"
     }
   }
 }
