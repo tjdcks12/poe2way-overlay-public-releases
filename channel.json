@@ -1,11 +1,11 @@
 {
-  "version": "1.0.27",
-  "notes": "# poe2way desktop 1.0.27\n\n- 아이템을 판매한 뒤 보관함에서 다른 아이템의 강조 표시가 사라지거나 테두리가 칸에 맞지 않던 문제를 수정했습니다.\n- 보관함 화면에서 ‘전체 갱신’을 누르면 등록한 탭을 한 번에 갱신하고 진행 상황을 확인할 수 있습니다.\n- 액트 가이드에서 이미 받은 선택 보상을 프로필별로 체크해 둘 수 있습니다.\n- Alt+E의 고유 아이템 시세 화면과 미확인 아이템 후보 목록에 아이템 아이콘을 추가했습니다.\n",
-  "pub_date": "2026-12-15T00:32:20.754139+09:00",
+  "version": "1.0.28",
+  "notes": "# poe2way desktop 1.0.28\n\n- 보관함 아이템 평가를 ‘모델 배수(×2, ×4…)’ 대신 별점(★~★★★)으로 표시합니다. 별이 많을수록 시세를 먼저 확인해 볼 만한 아이템입니다.\n- 보관함 강조 설정에 ‘강조 엄격도’ 슬라이더를 추가했습니다. 넉넉하게·균형·엄격하게 사이에서 조절하면 강조되는 아이템을 바로 미리 볼 수 있습니다.\n- 평가를 보류한 아이템에 ? 표시를 켤 수 있고, 별점만 있는 아이템은 보관함 합계에서 제외합니다.\n- 게임 화면 위 보관함 강조와 보관함·자산 화면의 별점 표시를 더 작고 깔끔하게 다듬었습니다. 직접 고른 강조 색은 그대로 유지됩니다.\n- Alt+E에서 검색된 매물을 미리 볼 때 가격과 판매자가 적힌 머리말과 테두리를 붙여, 평가 중인 내 아이템과 쉽게 구분할 수 있습니다.\n- 고유 아이템 시세와 화폐 시세를 필요한 만큼만 받아 오도록 바꿔 데이터 사용량을 줄였습니다.\n- 게임 1.0.0 최신 핫픽스에 맞춰 아이템·패시브·제작 옵션 가중치 정보를 갱신했습니다.\n- Path of Building 0.26.0과의 연동을 확인했습니다.\n",
+  "pub_date": "2026-12-15T21:04:09.9072954+09:00",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDIvOHVuSy9nR3l4bWRzcTg3RlAvbEZiU1RPSFdwZlZCNlA5TzUrejhvMEZqTy8yM25FdndDS2lqTHppYS9yMXpKQnUwaWNaQ0xSNUUwYld3L0gxYlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjYyNzUyCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4yN194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjI3CjBuOXRFMjU1dWRZdnlTcllFelpWMnFuV1pwdk5kdndKNElndkRVa3YvQUxERG8zS3BsR2RJWGdGcnNIL3pJa3UwcWlFRENLMVloRGtsQzVuK0o4akRnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.27/poe2way-desktop_1.0.27_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDFxQjJvQUE5REsrVFNnR09hTTJuZkl0V3p2SndTcERhQ1QzTi96YVNHTU9iTXZncnh5czlzNkQyL1ViczllM25yTUc1M09BVzFsV2pDbEVTWGN0NlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM2NjI1CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4yOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjI4Cm02REc3SGpSbEJRNVViTksvVE8yeFlXa1I0emYreDJvdVdCaFlPZk1LR0lIVkpEdnhZaTVDTExwVy9WNkdoSjYvM3M3QnN3SnRwR0FkOHJyd0E0MUNRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.28/poe2way-desktop_1.0.28_x64-setup.exe"
     }
   }
 }
