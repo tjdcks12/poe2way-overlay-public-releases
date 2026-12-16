@@ -1,11 +1,11 @@
 {
-  "version": "1.0.30",
-  "notes": "# poe2way desktop 1.0.30\n\n- 치명적 송곳의 2회 관통 후 귀환 옵션을 평가할 때 3~4회 매물이 섞여 가격이 낮게 표시되던 문제를 수정했습니다.\n- Alt+E와 보관함에서 고유 아이템의 핵심 옵션을 확인할 수 없거나 비교 매물의 가격 차이가 너무 크면 가격 표시를 보류합니다.\n- 보관함에 저장된 이전 고유 아이템 가격은 제외합니다. 보관함을 다시 조회하면 새 기준으로 평가합니다.\n- 의식 서판의 헌정품 무작위 변경 횟수 등 일부 서판 옵션의 수치가 거래소 검색에 반영되지 않던 문제를 수정했습니다.\n",
-  "pub_date": "2026-12-17T01:11:58.3865449+09:00",
+  "version": "1.0.31",
+  "notes": "# poe2way desktop 1.0.31\n\n- 게임 위에서 바로 쓰는 정규식 창을 추가했습니다. Alt+F로 열고 경로석·서판·유물·상점 검색식을 누르면 복사되며, 게임 검색창에 Ctrl+V로 붙여넣으면 됩니다.\n- 정규식 창에서 나만의 검색식을 만들어 저장할 수 있습니다. 경로석·서판·유물 옵션에는 시세 영향이 함께 표시되고, 따라가는 빌드 가이드의 현재 단계에 맞는 상점 검색식도 볼 수 있습니다.\n- 게임 안에서 Alt+M을 누르면 게임 위 마켓 창이 열립니다. 새로 추가된 즐겨찾기 목록에서 즐겨찾기별 새 매물 수와 최근 매물 가격을 한눈에 보고, 실시간 검색을 바로 켜고 끌 수 있습니다. 게임 밖에서는 전처럼 마켓 탭이 열립니다.\n- 마켓 창의 양옆을 끌어 너비를 바꾸고 배경 불투명도를 조절할 수 있습니다. 즐겨찾기마다 거래소에서 바로 여는 버튼도 추가했습니다.\n- 마켓 창에서 즐겨찾기별로 매물을 나눠 볼 수 있습니다. Alt+↑와 Alt+↓로 다른 즐겨찾기의 매물로 옮깁니다. 단축키는 설정에서 바꿀 수 있습니다.\n- Alt+E로 미확인 고유 아이템을 평가하면 후보를 그림·시세·매물 수와 함께 보여 줍니다. 일부 주얼은 아이템 레벨과 타락 여부로 이름을 추정하며, 추정한 이름은 직접 바꿀 수 있습니다.\n- Alt+E에서 검색된 매물을 미리 볼 때 내 아이템과 매물의 같은 옵션을 한 줄에 맞춰 나란히 비교합니다.\n- Alt+E와 보관함에서 희귀 아이템의 비교 매물을 찾을 때, 현재 붙은 수치에서 가격을 높이는 옵션을 우선으로 고릅니다. 분석 자료가 있는 아이템 종류에 적용됩니다.\n- 방어도·회피·에너지 보호막이 베이스보다 크게 높은 희귀 방어구는 그 최종 수치를 검색 조건에 넣어 비슷한 매물과 비교합니다.\n- 핵심 옵션을 갖춘 분열 아이템이 제작용 베이스로만 검색되어 비교할 매물이 거의 나오지 않던 문제를 수정했습니다.\n- Alt+E에서 베이스 조건을 눌러 끄면 같은 종류의 아이템 안에서 검색합니다.\n- 신고·제안 창에 복사한 스크린샷을 Ctrl+V로 붙여넣을 수 있습니다. 파일 선택을 취소하면 작성 중이던 창까지 닫히던 문제도 수정했습니다.\n",
+  "pub_date": "2026-12-17T05:38:13+09:00",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbCsrTVNVZEtmZnZ4aVdiVjZ4Z2QyVmZiaEg0c3ZLeXJ6aUpxc1RkTzExZ3JKZ3o2SExueEZZSkVtdmtNb010aldOcWFEOTFCRWU4czlFOWZwc0dKOXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM4MTc5CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4zMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjMwCjhTdU1UVHNkVWYySC9peFlTd2JhQmo4akhOUmhxTWk5dGp4ZmFrdlZiTFcweFdBVlh0Ry9jVklWaVY4SlEvM29Db3JFZ1Fud1dBbXhFcDFnVCs3QkRBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.30/poe2way-desktop_1.0.30_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDJlYWJaTDVHS2FLM1BKVzBWMUYrckRiMnFZTmRWalpPVzQ5L2czR0NQeEdNQ0twazJMa1BiNUt0V09zd3ZxNnMzeEl3RWF4QWVkazd6ZTVuWDhlM2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU0MjU3CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4zMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjMxCmkwUGpsd0trMHNsMGZMQncvYmVwQmZFMyt3emJRTUZhVW5JdlQ5dzB5YllPdnVycTBKN2RydVJvR2tqc0ljMDRqejRoaXJmbVdxY1RmL1FwR3UrSEJnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.31/poe2way-desktop_1.0.31_x64-setup.exe"
     }
   }
 }
