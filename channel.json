@@ -1,11 +1,11 @@
 {
-  "version": "1.0.33",
-  "notes": "# poe2way desktop 1.0.33\n\n- 크래프팅에 이번 리그의 재련 재화를 추가했습니다. 제련의 징표와 업그레이드 제련의 징표, 코마키·엘드라·리트바·세비라의 피 약병으로 바꿀 속성을 직접 고른 뒤 재련 작업대에서 결과를 확인할 수 있습니다.\n- 크래프팅에 맹렬한·오싹한·치직대는 유동체를 추가했습니다. 저항 속성 1개를 다른 원소의 같은 등급 저항으로 바꿉니다.\n- 스킬 부여 줄이 있는 덫이나 빈 소켓이 있는 무기처럼, 상세 복사를 해도 잠긴 채로 들어오던 아이템을 크래프팅에서 바로 쓸 수 있습니다.\n- AI Agent도 재련과 유동체 사용을 시뮬레이션할 수 있습니다.\n",
-  "pub_date": "2026-12-17T16:22:18+09:00",
+  "version": "1.0.34",
+  "notes": "# poe2way desktop 1.0.34\n\n- 일부 PC에서 Alt+E로 장비를 평가하면 \"아이템 평가\" 창이 충돌하던 문제를 수정했습니다. 오래된 WebView2가 설치된 환경에서 생기던 문제입니다.\n- 같은 환경에서 크래프팅 화면이 멈출 수 있던 문제도 함께 수정했습니다.\n- 장갑의 공격 속도와 장갑·투구의 정확도로 시세를 검색하면 매물이 나오지 않던 문제를 수정했습니다.\n",
+  "pub_date": "2026-12-17T09:26:51.653Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDczWGpxVXZlZWJqMjlUYU5lWC92d2NIbG5IZW43Q2FHMzRWQnFRZzZnSFVaelJWdkVpWERWekZMcXVXdm1KVWxubk5mV0t4WGtaNmV2ckR2V3JOaGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDkyODI4CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4zM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjMzCkZCb1BPS2haT0ZsVUJMbEwwNzIwU1VzaXllbHhCUVFhVWFJMkpLenR1Yi9ZZExrY2tadkVwVlZFUWdUOTVwb3hpNWF1VjZwaDdPUFFRN0ZXdHNlUUJnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.33/poe2way-desktop_1.0.33_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHlhS0R2d1d3MkYvMVRWcE9ab3pldndocGNzQ01JSjFDbkRyZTROSjlIeitGRWpUVWhGUHNRdWlaY3VDVkNrZ2J4VmV2cmo5N2ZSYWY0L2lyMnVoUGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTAwNDg5CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4zNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjM0Cld6cisxRXB5SUorek13L2R6Szg2UUZCZjZlamtGZzJxU1RCR2dmeGFUS1FMU0Ztcy9NbWlXOEYwOFRaOUNZRVhxNi9hY2gvTkpqZlkva3BNQWpjVURRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.34/poe2way-desktop_1.0.34_x64-setup.exe"
     }
   }
 }
