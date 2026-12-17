@@ -1,11 +1,11 @@
 {
-  "version": "1.0.34",
-  "notes": "# poe2way desktop 1.0.34\n\n- 일부 PC에서 Alt+E로 장비를 평가하면 \"아이템 평가\" 창이 충돌하던 문제를 수정했습니다. 오래된 WebView2가 설치된 환경에서 생기던 문제입니다.\n- 같은 환경에서 크래프팅 화면이 멈출 수 있던 문제도 함께 수정했습니다.\n- 장갑의 공격 속도와 장갑·투구의 정확도로 시세를 검색하면 매물이 나오지 않던 문제를 수정했습니다.\n",
-  "pub_date": "2026-12-17T09:26:51.653Z",
+  "version": "1.0.35",
+  "notes": "# poe2way desktop 1.0.35\n\n- 다른 프로그램이 클립보드를 쓰고 있거나 상세 복사가 되지 않을 때도 Alt+E 아이템 평가가 다시 시도하도록 개선했습니다.\n- 미확인 고유 아이템을 평가할 때, 시세가 없는 고유 아이템도 같은 베이스의 후보 목록에 \"시세 없음\"으로 표시합니다.\n",
+  "pub_date": "2026-12-17T10:22:29.431Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHlhS0R2d1d3MkYvMVRWcE9ab3pldndocGNzQ01JSjFDbkRyZTROSjlIeitGRWpUVWhGUHNRdWlaY3VDVkNrZ2J4VmV2cmo5N2ZSYWY0L2lyMnVoUGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTAwNDg5CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4zNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjM0Cld6cisxRXB5SUorek13L2R6Szg2UUZCZjZlamtGZzJxU1RCR2dmeGFUS1FMU0Ztcy9NbWlXOEYwOFRaOUNZRVhxNi9hY2gvTkpqZlkva3BNQWpjVURRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.34/poe2way-desktop_1.0.34_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC9sQmtaNFRtU1YzMkV4eS8wN25JLzg5UHlwb1lRT1dZS2M0ckxnRTNjellBTTROTXFYbkZWZUFJMEZEN0pKQ2JLc2tvY0lMdlN1M2phWTBiWk52ZlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTAzODIyCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4zNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjM1CmxhU3hudFJRay9UdzNjM1NGcUo2cCs5alRweEc4QkYxUG55Wm14L0M1c3hMZndLdGRZTEtBK0hLRU9GajkwQnJiT0lMQ2hNK0ZEalV4OEhVajE0UkFRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.35/poe2way-desktop_1.0.35_x64-setup.exe"
     }
   }
 }
