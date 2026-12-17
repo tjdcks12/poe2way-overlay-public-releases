@@ -1,11 +1,11 @@
 {
-  "version": "1.0.32",
-  "notes": "# poe2way desktop 1.0.32\n\n- 1.0.0c 패치에 맞춰 아이템·제작·패시브 트리 자료를 갱신했습니다.\n- 진홍 구리·가죽·은의 새 그림과 새 영어 이름(Sanguar Resin·Thread·Oil)을 반영했습니다.\n- 1.0.0c에서 활성화된 새 엔드게임 지도 정보를 AI Agent 자료에 추가했습니다.\n",
-  "pub_date": "2026-12-17T13:40:20+09:00",
+  "version": "1.0.33",
+  "notes": "# poe2way desktop 1.0.33\n\n- 크래프팅에 이번 리그의 재련 재화를 추가했습니다. 제련의 징표와 업그레이드 제련의 징표, 코마키·엘드라·리트바·세비라의 피 약병으로 바꿀 속성을 직접 고른 뒤 재련 작업대에서 결과를 확인할 수 있습니다.\n- 크래프팅에 맹렬한·오싹한·치직대는 유동체를 추가했습니다. 저항 속성 1개를 다른 원소의 같은 등급 저항으로 바꿉니다.\n- 스킬 부여 줄이 있는 덫이나 빈 소켓이 있는 무기처럼, 상세 복사를 해도 잠긴 채로 들어오던 아이템을 크래프팅에서 바로 쓸 수 있습니다.\n- AI Agent도 재련과 유동체 사용을 시뮬레이션할 수 있습니다.\n",
+  "pub_date": "2026-12-17T16:22:18+09:00",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDF5WHBMSFFvdXBsRVhMYVAzcHNIb2t3VFJJdExkK1pTRFV4b2l0MWNzSjZzSmdIdE1zQ09XeDJOdHQ2MjJrZ3d5eEYwMlp4QzZPWGYvUVFPaVhVa2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDgzMTE0CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4zMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjMyCm55VEdWTnVnSE5UZFFTRW9zOHZjaERhNEI0Yk5MOHllOFJPR1p4RzFyOGw3SWsvR3Y1b1FKWlpoME1DOHlldlJFZzlLWi9hbWN1WnlRRnhYTHM5WER3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.32/poe2way-desktop_1.0.32_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDczWGpxVXZlZWJqMjlUYU5lWC92d2NIbG5IZW43Q2FHMzRWQnFRZzZnSFVaelJWdkVpWERWekZMcXVXdm1KVWxubk5mV0t4WGtaNmV2ckR2V3JOaGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDkyODI4CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4zM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjMzCkZCb1BPS2haT0ZsVUJMbEwwNzIwU1VzaXllbHhCUVFhVWFJMkpLenR1Yi9ZZExrY2tadkVwVlZFUWdUOTVwb3hpNWF1VjZwaDdPUFFRN0ZXdHNlUUJnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.33/poe2way-desktop_1.0.33_x64-setup.exe"
     }
   }
 }
