@@ -1,11 +1,11 @@
 {
-  "version": "1.0.40",
-  "notes": "",
-  "pub_date": "2026-12-17T23:36:35.875Z",
+  "version": "1.0.41",
+  "notes": "# poe2way desktop 1.0.41\n\n- 일부 PC에서 빌드 가이드의 직업 아이콘과 그림이 깨져 보이던 문제를 수정했습니다.\n- 서판·경로석·유물의 일부 옵션을 시세 검색 조건으로 고를 수 없던 문제를 수정했습니다.\n- PoB 계산을 30분 동안 쓰지 않으면 PoB 엔진을 꺼서 메모리를 줄입니다. 다음 계산 때 자동으로 다시 켜지며, 처음 한 번은 몇 초 걸릴 수 있습니다.\n- 보관함 시세 강조 창을 처음 쓸 때 만들도록 바꿔 앱 시작 시 메모리 사용량을 줄였습니다.\n",
+  "pub_date": "2026-12-18T05:45:26.000Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDdSa1M2MmVRSzdLenUvUnIzVklFcUpNSDZCM0VmUzRPd2dRRVdRN2RwK0NOSDAzUVM0QlRKWExlakJSbVFZRnd6T1RKZlkyMWp1NXlTREkrVTZMUVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTUwMTg2CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC40MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQwCm41KzhIYUhJaHNBUjQzWUd5V0xYR1dnNWhTa1A5TE9tSUdHcnBrMzF0Qndqc0d3MkdqNUwzOGpxeEtIOGZIdXJsZXRuazlLRkljWnBOZHF2b1ltVkFRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.40/poe2way-desktop_1.0.40_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDh4eTlkUFRtNVpIYWZ3L2Q5dnp6eGRnaDY5cG1ObWlLRGZybHVQTlpuTDR0Rk5Yak15anFtdGtKWEZkWVdrRm53T3N0cEhuZzVaS2I5eW1Sc1l6R2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTczNjAwCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC40MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQxCi9nd1VUNmFlaGlRM1B2QWtGdi9nVTAwdDR5VjB5ajhGNHRhY09qU01oa05SNFZhSXVWRy9TZURUN3M4MldRV0RrRmxiVndyNzBFRVBYVDcrQ2hSYUNRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.41/poe2way-desktop_1.0.41_x64-setup.exe"
     }
   }
 }
