@@ -1,11 +1,11 @@
 {
-  "version": "1.0.43",
-  "notes": "",
-  "pub_date": "2026-12-18T09:46:40.620Z",
+  "version": "1.0.44",
+  "notes": "# poe2way desktop 1.0.44\n\n- Alt+E로 탐험 보상을 조회할 때 일부 젬과 룬의 이름을 잘못 인식하던 문제를 수정했습니다.\n- 서판 시세를 조회할 때 남은 사용 횟수가 같은 매물을 비교합니다.\n- 서판과 유물의 옵션 조합별 참고 호가를 확인하고 해당 조합으로 매물을 검색할 수 있습니다.\n- 보관함의 일반·마법 아이템에 같은 베이스와 레벨 구간의 매물 가격 중앙값을 표시합니다.\n- 게임 내 정규식 오버레이에서 옵션을 시세에 미치는 영향이 큰 순서로 정렬할 수 있습니다.\n- 최신 게임 데이터에 맞춰 일부 고유 아이템의 시세 검색 조건을 조정했습니다.\n",
+  "pub_date": "2026-12-18T15:25:12.083Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC83VmY2MTgvSktGZG8xeklqckk2WGp6eUhyakdlY01tdVZuMG9HRFFJYmQzOUdrQk1mZUh5d3Q5TnNvcTZld3lkTFpyQmtBbXBtQ3E3ZmJQeHFWUndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg2NzQzCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC40M194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQzCmdUUitUeHFyaFg1TEJpV0FkS2lkN2kxNjhzQkpOZDFOUFYrNXNMRmpsVkluR3RPRC95aVdFNWQvOVluVklpcCtQU29GbFJpUEVleW4wQVljRHd5MURRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.43/poe2way-desktop_1.0.43_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbCtxK2F1ekpTMjE2MjNmSmQxRDFDd1FKNDRGdk03QThZSDVVdWpwNkVrbVVpOUFTS3laM2FRWDlYTHUrZG94VWU1NDQvNTJsT1JhM1gwVDdtRHBIN2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjA3MDU3CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC40NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ0CkRDbWRzemFnSUVKM09kd3dHaTVFSkhhUkFURlM4elVWbzdkVzlRdUFjWkNud3FsaFhDZEVOM3pTdFloRVg4MDdnR0NydWlVLzN5dlJPWFJoTFF2bUN3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.44/poe2way-desktop_1.0.44_x64-setup.exe"
     }
   }
 }
