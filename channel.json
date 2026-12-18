@@ -1,11 +1,11 @@
 {
-  "version": "1.0.45",
-  "notes": "# poe2way desktop 1.0.45\n\n- Alt+R 단축키로 게임 화면 우측에 여닫을 수 있는 탐험 도우미 오버레이를 추가했습니다.\n- 섬의 소문 탭에서 소문 문구별 생성 맵, 등장 보스, 기대 보상, 지하 구역과 대탐험 인게임 지형을 검색·확인하고 선호/비선호 섬을 표시할 수 있습니다.\n- 룬 스태킹 탭에서 비석 단위로 룬을 기록하고 색상별 정렬, 선호/비선호 표시, 우측 펼침 패널을 통해 누적 적용 속성을 확인할 수 있습니다.\n- 탐험 도우미 오버레이의 배경 불투명도 조절과 가장자리·모서리 크기 조절, 좌우 패널 비율 조절을 지원합니다.\n",
-  "pub_date": "2026-12-18T16:23:02.605Z",
+  "version": "1.0.46",
+  "notes": "# poe2way desktop 1.0.46\n\n- Ctrl+F8로 게임 화면에서 공성전 전황 지도를 열 수 있습니다.\n- 성 번호나 점령자 이름으로 성을 찾고, 주변 성의 상대 전력과 지휘관 수를 비교할 수 있습니다.\n- 즐겨찾기한 성을 한 화면에 모아 볼 수 있습니다.\n- 성 위치는 아틀라스 블록 좌표를 바탕으로 추정하며, 설정에서 지도를 회전하거나 좌우로 반전할 수 있습니다.\n- 내 진영을 선택하면 공격 후보와 점령 시 전선이 크게 바뀌는 요충지를 확인할 수 있습니다.\n- 이 PC에서 관측한 점령 교체, 전력 하락, 격전지를 시간대별로 확인하고 지도에서 해당 성을 바로 찾을 수 있습니다.\n- 마켓(Alt+M)과 보관함 추적기(Alt+T) 창의 너비와 높이를 조절하고, 테두리를 더블클릭해 자동 크기로 되돌릴 수 있습니다.\n- 마켓 창을 접은 상태에서도 드래그해 옮기거나 닫을 수 있습니다.\n",
+  "pub_date": "2026-12-18T18:10:21.888Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHloSmIyNlorM3d2REFZVE9QN3U5Snp1R05mT3YwMGtQMjRzalphUHdkS3dKdjlrV2NZdzRkbEt3bFpwaUp5ZGlpWnBmUEZFYjJIeWdnUXhZeFh1K1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjEwNDIzCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC40NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ1CkNaRnJ4cWRwS0pWS2NSdFZUNkhDd09XcXBEdnNDTnU4RXVrbjlGVnAwNHU2TnNiNEs5Qk9IanFkdUhRNUVkNDIwV2dWQmdKRy9hU0tPR3hhSVVIZUJBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.45/poe2way-desktop_1.0.45_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDk5RWc5aGF0OUczK2xSVlJQOW9IRkNqOTE3eTFEMWtFR1hoOWpvWVIwZm9xVi9qK3dlcm42Y1JOWnE0cDB0bkE1Y1RVZkhPcHpUbkNiUUxpdEZSRHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjE2OTY3CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC40Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ2CnNaL3p3YkpQV3g4N0YwR0pxWWlOdHVHSzAvWUxnTlV6QWZBNWh2WDQyK1hYRXBuRm1QQldpUW13UlgzNUd1R3J6OXM0SjJZanBLQllQckpweDU3bkRBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.46/poe2way-desktop_1.0.46_x64-setup.exe"
     }
   }
 }
