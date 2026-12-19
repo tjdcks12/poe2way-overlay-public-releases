@@ -1,11 +1,11 @@
 {
-  "version": "1.0.50",
-  "notes": "# poe2way desktop 1.0.50\n\n- 게임 위에서 공성전 전황 지도, 추정 위력, 전략, 용병 티어·상성표를 바로 볼 수 있는 공성전 오버레이를 추가했습니다.\n- Alt+E 평가창에서 서판·주얼 옵션 조합 분석과 추정 호가, 보관함 잔여 사용 횟수 표시를 개선했습니다.\n- Alt+E 보상·룬·탐험 젬 미리보기 이름 인식 정확도를 높였습니다.\n- 빌드 가이드·경제·크래프팅 화면에 프리미엄 기능 안내를 추가했습니다.\n",
-  "pub_date": "2026-12-19T09:58:40.183Z",
+  "version": "1.0.52",
+  "notes": "# poe2way desktop 1.0.52\n\n- Alt+E 아이템 평가창에 거래소 응답 대기 없이 상위 백분위 등급, 핵심 옵션 기여도, 크래프팅 급등 추천 옵션을 바로 확인하는 AI 분석 패널을 추가했습니다.\n- Alt+E AI 분석과 Alt+Shift+T 인게임 보관함 강조의 별 등급 기준을 하나로 통일하고, 실매물 추정가 확인 시 평가 등급이 실매물 시세와 일치하도록 연동했습니다.\n- 1·2티어 핵심 옵션 가중치와 다중 고티어 시너지, 부위별 기준선, 희귀 공격 무기 조합 검증, 일반·마법·특수 크래프팅 베이스 및 고티어 마법 아이템 평가를 정교화했습니다.\n- 복합·훼손·분열·제작 옵션의 평가 누락을 수정하고, 시세 자료가 부족하거나 평가가 보류된 보관함 아이템을 기본적으로 물음표(?)로 표시하도록 개선했습니다.\n- 보관함에 등록한 탭 순서를 마우스 드래그로 바꿀 수 있도록 개선했습니다.\n- 마켓 및 보관함 오버레이 창의 가로·세로 크기 조절, 창 너비에 맞춘 반응형 배치, 접힌 상태에서의 이동 및 닫기 조작을 개선했습니다.\n- Alt+R 단축키로 게임 화면 위에 여닫을 수 있는 탐험 도우미 오버레이(섬의 소문, 룬 스태킹, 323개 룬 보상 조합 및 실시간 시세 확인)를 추가했습니다.\n",
+  "pub_date": "2026-12-19T15:51:33.223Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDVNQ0E3Si9QY2hBQUZyR0s2cmdINUhMTXRQNnBYUlJFRlZQdE9iRkU2SCtVbXh5ZGRyWW9PdDY1QktKUS9IaW12SmNCTWtjT0JtS3ppdnFuazJETEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjczODg4CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC41MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjUwCkZOUUtKaHhoUXhGVzV2bUNnNVpjcElIaVl5Tld2b2VpcGY0eGZycEd0dDVDYWNDb0wwTVFqOU1iY0hHME8rVjBhZHh4dDNMeFlWQlQ4eGxkaXJTMUF3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.50/poe2way-desktop_1.0.50_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHdkZjZybjVDcitMYldURWhVWEpCOUtKZVo3dEpXOUMxT2hsTHptcytkMkFYM2FVWjQ3YWtaSFkxSlMwS1c3UVZjaCtWOTlsaCt2dFhtYmdxOWtydUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk1MDU3CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC41Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjUyCkptVGRWSEZuNWJmSkhqenlTNmhKUG9ZQUMwZ1ZlRlFEUTc3cVFXTHpXc2ZuWk11RzVsYXFlL0NtbHpEaWNvTXlUSnpPR1RQWkNJYzFHcVNGOTJGa0FBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.52/poe2way-desktop_1.0.52_x64-setup.exe"
     }
   }
 }
