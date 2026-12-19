@@ -1,11 +1,11 @@
 {
-  "version": "1.0.49",
-  "notes": "# poe2way desktop 1.0.49\n\n- 공성전 지도(Ctrl+F8)에 내가 밝힌 성채와 개척 구역을 안개 걷힘으로 시각화하는 개척 지도 기능을 추가했습니다. (프리미엄)\n- 공성전 지도에서 전체 전황 지도, 성 상세 정보, 추정 수비·진입 위력, 전략 탭과 창 레이아웃 조절은 무료로 계속 이용할 수 있으며, 성 찾기(검색)·개척 지도·즐겨찾기·점령 기록은 프리미엄 기능으로 전환됩니다.\n- 공성전 성 찾기 검색 결과 목록 높이를 넓혀 여러 후보를 한눈에 확인하고 스크롤하기 쉽게 개선했습니다.\n- 앱 언어 설정을 변경하면 공성전 창도 재시작 없이 즉시 반영되며, 개척 지도와 안내 문구에 10개 언어를 지원합니다.\n",
-  "pub_date": "2026-12-19T08:02:08.330Z",
+  "version": "1.0.50",
+  "notes": "# poe2way desktop 1.0.50\n\n- 게임 위에서 공성전 전황 지도, 추정 위력, 전략, 용병 티어·상성표를 바로 볼 수 있는 공성전 오버레이를 추가했습니다.\n- Alt+E 평가창에서 서판·주얼 옵션 조합 분석과 추정 호가, 보관함 잔여 사용 횟수 표시를 개선했습니다.\n- Alt+E 보상·룬·탐험 젬 미리보기 이름 인식 정확도를 높였습니다.\n- 빌드 가이드·경제·크래프팅 화면에 프리미엄 기능 안내를 추가했습니다.\n",
+  "pub_date": "2026-12-19T09:58:40.183Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDNrZlR0c2taWi84dWJhbFhGbmJmUjlxQW0zL0xWU2FHZWJOcEhtMklTUGRjZDlmVHZ1ZEhUUXlFRVJ2WGVyUWMyblhOU3J6bHBwcWVvSXY0NGJ6R1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjY2ODY5CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC40OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ5CkdMc0QrUHE4V1F4VHZUcGJNV1FKWXZhR204TWJ2blloUXJFR2xybktvYitBZ1NsSHdmNmNINDl0VTRyamxlZldhcVgzOCs0bDMxTSs0dWZiTTExcUJBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.49/poe2way-desktop_1.0.49_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDVNQ0E3Si9QY2hBQUZyR0s2cmdINUhMTXRQNnBYUlJFRlZQdE9iRkU2SCtVbXh5ZGRyWW9PdDY1QktKUS9IaW12SmNCTWtjT0JtS3ppdnFuazJETEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjczODg4CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC41MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjUwCkZOUUtKaHhoUXhGVzV2bUNnNVpjcElIaVl5Tld2b2VpcGY0eGZycEd0dDVDYWNDb0wwTVFqOU1iY0hHME8rVjBhZHh4dDNMeFlWQlQ4eGxkaXJTMUF3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.50/poe2way-desktop_1.0.50_x64-setup.exe"
     }
   }
 }
