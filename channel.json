@@ -1,11 +1,11 @@
 {
-  "version": "1.0.59",
-  "notes": "# poe2way desktop 1.0.59\n\n- 공성전 성 메모(Premium): 성마다 메모를 남기면 지도에서 그 성 아래에 함께 보이고, 성 찾기와 목록 필터에서 메모 내용으로도 찾을 수 있습니다. 메모는 이 PC에만 저장됩니다.\n- 공성전 창에서 지도와 목록 사이 경계를 끌어 폭을 바꿀 수 있습니다. 두 번 누르면 기본 비율로 돌아갑니다.\n- 공성전 배치 시뮬레이터에 판마다 비우기 버튼과 되돌리기·초기화 버튼을 추가했습니다.\n- 공성전 점령 기록과 전략 탭이 넓은 창에서 여러 열로 보입니다.\n- 홈 맨 위 소개 슬라이드는 닫기 버튼 없이 항상 보이고, 앱을 켜면 홈 화면에서 시작합니다.\n- 새 공지 알림이 뜬 뒤 게임 화면 오른쪽 아래가 클릭되지 않던 문제를 수정했습니다.\n",
-  "pub_date": "2026-12-20T15:04:06.867Z",
+  "version": "1.0.60",
+  "notes": "# poe2way desktop 1.0.60\n\n- 인게임 보관함 강조에서 서판, 겹쳐 쌓이는 화폐·파편처럼 그림 위에 숫자가 표시되는 아이템이 강조되지 않던 문제를 수정했습니다.\n",
+  "pub_date": "2026-12-20T19:20:24.071987Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDVOWFlhTkRZOVh2Qk03ZnhmZnl1U3NhNWdkcklWWjhNU2JySE5XWFM5OGpHZWMyNEF3dnhIdzFaNnFKT3hscXJmMGYra0VGWExKSTAyalRxMkdRWVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc4NjM1CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC41OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjU5ClVZajR0djd2Zm0rVGxvc0xQOFNuN0pwZXBNQ3RzUEdPR0EwQUFlWk5IMHMvZkRNblR4eWZQR0ZRUXJyMk9XYitHWmhOb09vUE5mdEg5Q2xhMnRaeEFBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.59/poe2way-desktop_1.0.59_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDcxQkUxTWt1NFluNi9IU3FnVWJxK0tLQy83OTEwWFNYSXZ4QW1NMVJuVktiSkRJQzFuQThSbW9wMy9PeWxqNVZ6OGpHSHRTak9ZVXo2cFMzZmRlWUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzkzOTE1CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC42MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjYwCks4c1pUWlgrMlV5dG1IMFBuRUFDOFB4VmluWmNDaXEvTW9ZenBSNktuZjh4aGVlQzVVQ2dZYmZZY3NCZWxWaWdXbUlGTXFlb05VL2RHSTFPSmFIMEJRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.60/poe2way-desktop_1.0.60_x64-setup.exe"
     }
   }
 }
