@@ -1,11 +1,11 @@
 {
-  "version": "1.0.53",
-  "notes": "# poe2way desktop 1.0.53\n\n- 보관함 가치 확인의 아이템 불러오기 요청 한도를 실시간 검색과 분리하고, 과거 거래소 요청 횟수가 과도하게 누적 계산되어 수십 분씩 반복 대기하던 문제를 수정했습니다.\n- 보관함 조회 중 거래소 서버 응답이 지연되거나 일시 오류가 발생하면 요청 한도 대기와 구분해 안내하고 자동으로 재시도하도록 개선했습니다.\n- 선택 메뉴에서 키보드 입력으로 항목을 바로 검색하는 기능을 복구했습니다.\n",
-  "pub_date": "2026-12-19T21:54:03.724Z",
+  "version": "1.0.54",
+  "notes": "# poe2way desktop 1.0.54\n\n- 보관함 가치 확인 뒤 실시간 검색 알림이 거래소 요청 한도 때문에 몇 시간씩 멈추던 문제를 수정했습니다.\n- 보관함 가치 확인이 거래소 검색 한도를 절반까지만 쓰도록 바꿔, 확인 뒤 일반 거래소 검색이 차단되는 일을 줄였습니다.\n- 판매 목록이 바뀌지 않았으면 보관함을 다시 확인할 때 아이템을 처음부터 다시 불러오지 않습니다.\n- 은신처 복귀 시 보관함 갱신 알림의 기본 주기를 60분으로 바꿨습니다. 60분보다 짧게 설정해 둔 경우도 60분으로 옮깁니다.\n",
+  "pub_date": "2026-12-20T07:41:59.553Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDJDTTBVdEcraGoxUEVJa0w2WTdEMnZCQ3dyVUpNR2pKSEVkK2FnWWZpWkZlSGV5SlBZa01FV3crM1hadG55ZHlOb3dIckZ3ZS9Xb21VUmdCclFsN3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzE2NzI1CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC41M194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjUzCjRZRFAvZW9TQ3ZnTFBKTFlwRVBDRElJYlhNSDh3WVV4MjBiMHA4SW1LNVRRd2p4L04wVG5hMUc0aDVPR1NpMjh1R3dXZUdmdE1oNGxoTGFNWnZqS0J3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.53/poe2way-desktop_1.0.53_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDRORE9QY0luREZNeWJPRWJwTitjaUhhNjhTL0RJNmlXZGFaV0R1VkYzSGhaMmV5OFQwL1NCWWgrQkN6T29qTmZ5WlJRaXVQeXFOTE9ORSthMHIwRndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzUyMDIxCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC41NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjU0ClJCWXdvbnl2M0xOc2dVNzFyckZpSDRaQjVXMGlEWHd0aWtXeUFPWEtzd2lxYnhsRDNmcmRaQ0xRN3ZsczNkUUhqUFkvQ0EvOFlQcEhpMUxRK2ZkRkRRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.54/poe2way-desktop_1.0.54_x64-setup.exe"
     }
   }
 }
