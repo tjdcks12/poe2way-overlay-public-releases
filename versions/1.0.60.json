@@ -1,0 +1,18 @@
+{
+  "version": "1.0.60",
+  "edition": "public",
+  "overlayCommit": "b3d41e34bf3f9ef4caed22aa46cbfec0b49c758f",
+  "webCommit": "ac25e4605861e4c9906864cc01ac33631c7945f8",
+  "sourceTreeVerified": true,
+  "createdAt": "2026-12-20T19:20:24.071987Z",
+  "assets": [
+    {
+      "edition": "public",
+      "file": "poe2way-desktop_1.0.60_x64-setup.exe",
+      "bytes": 44609331,
+      "sha256": "8d27da63ddffb5787b5bc59a6662b072d4819bd64651bf0300596dd94eb2a648",
+      "signature": "poe2way-desktop_1.0.60_x64-setup.exe.sig"
+    }
+  ],
+  "updaterSignatureVerified": true
+}
