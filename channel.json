@@ -1,11 +1,11 @@
 {
-  "version": "1.0.65",
+  "version": "1.0.66",
   "notes": "",
-  "pub_date": "2026-12-21T10:46:25.948Z",
+  "pub_date": "2026-12-21T13:01:38.870Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDlEVzRWMmF5UkdJckplTVQ4T3RDSFg4aXhhVGpIclI2OXFLYVJCOXNhc1lldGcxZDNmeVZ5UENrVXp2RlNIeVlPTkJ3NFJuaVZGM1BIakExdEtSSkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ5OTU2CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC42NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjY1Cm52ZTE1T3VHQ29TSlFjdS82d0J2ZEU5SU9zR1YvOXVQdEFKVHlhbWJLQ3pFUXZGV2tXSGlqYzQzVFRYVUUzYTFrSFFJbFFscXhSZEw2REwyR1N5OUJBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.65/poe2way-desktop_1.0.65_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDZGK1VPWVlvTnJOMjlqSDBSVVg5M2ZQYnUzV0RrWTJyQi93ME1GcXMvM1pSOG5QNkxFZHFDSVB2MmdRLzVWT05LczlFYmhrNXJNeWNrWlR1cm5DMUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU3NTg3CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC42Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjY2CndjNVBxc3BuV2NCR2E0TXpTVUdJeVg3MGN4NnhBczAyNGhEaDVUb0Rib0ZNY1ZiN0VkLzJGUVN1eGFqNURIc1FOdTl2Q1JPc2JNdllUcGd3OWptSkNBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.66/poe2way-desktop_1.0.66_x64-setup.exe"
     }
   }
 }
