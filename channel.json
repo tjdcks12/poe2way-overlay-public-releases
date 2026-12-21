@@ -1,11 +1,11 @@
 {
-  "version": "1.0.62",
-  "notes": "# poe2way desktop 1.0.62\n\n- 화면 오른쪽 아래 공지 알림이 게임 위에 남아 스킬바나 버튼 클릭을 막던 문제를 수정했습니다. 이제 게임을 하는 중에는 알림이 뜨지 않고, 떠 있던 알림도 게임으로 돌아가면 바로 사라집니다.\n- 게임이 전체 화면 모드면 POE2WAY 창을 누를 때 게임이 최소화된다는 안내와 '창 모드 전체화면'으로 바꾸는 방법을 보여 줍니다.\n- 크래프팅 시뮬레이터에서 접두 또는 접미 옵션이 가득 찬 아이템에도 에센스로 옵션을 바꿔 넣을 수 있게 했습니다.\n- 보관함 가치 추적에서 매직·일반 서판도 시세를 따로 계산해, 값나가는 매직 서판에 별표가 붙습니다.\n",
-  "pub_date": "2026-12-21T08:47:57.223Z",
+  "version": "1.0.63",
+  "notes": "",
+  "pub_date": "2026-12-21T09:49:50.893Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDRkZW9QazRQbVJ3Qk9OWThWV0trTjREc3VxOWxVelRmUEw2NHhBbklFa1dhNytMR1NydmNnOFRXb2RDdlVaV0pnOUd0WGlJNlVBNnA5eWxtRGFYRWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQyMzg4CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC42Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjYyClJJdzdXTzlRZDdkSzkvZUtpL3ROV1A4WnVpY2p5Sldqbi84UC9FRDROZXZnRWZxOEkwRmZ5WkdWMStnMkk5Qk96cnZzdUxXbDhhWWJmZnJERlJZU0J3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.62/poe2way-desktop_1.0.62_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDhEWGp5N2pST0ZRUTdrZmdhcmpDOG16K0c1d2g5b09CMkpXWXZkYkV2bmNBVHFKZlVBcVVucFhzMTZaNGdrSVpxbm9Mb2Z5VmtNSUNybmV2S0pPY2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ2NDY4CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC42M194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjYzCmdEU1FyazhyNlRra3dkV0xONkQwUWp3VFUxamloZW56aXV1YjVHaWZ4R0tHVC9MTVhxNnBoVGd3RE5XTkw1VUdJb3BsVGlJdjFSVi9VTnRaWHdBY0NRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.63/poe2way-desktop_1.0.63_x64-setup.exe"
     }
   }
 }
