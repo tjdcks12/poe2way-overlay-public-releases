@@ -1,11 +1,11 @@
 {
-  "version": "1.0.66",
-  "notes": "",
-  "pub_date": "2026-12-21T13:01:38.870Z",
+  "version": "1.0.67",
+  "notes": "# poe2way desktop 1.0.67\n\n- 카카오 거래소 응답이 느릴 때 Alt+E 시세 검색과 보관함 조회를 같은 매물을 보여 주는 해외 거래소 서버로 자동으로 조회해, 결과가 훨씬 빨리 나옵니다. 카카오 거래소가 다시 빨라지면 저절로 돌아갑니다.\n- 결과는 지금처럼 한국어로 보이고, '거래소에서 열기'·은신처 이동·실시간 검색은 그대로 카카오 거래소를 씁니다.\n",
+  "pub_date": "2026-12-21T13:53:05.575Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDZGK1VPWVlvTnJOMjlqSDBSVVg5M2ZQYnUzV0RrWTJyQi93ME1GcXMvM1pSOG5QNkxFZHFDSVB2MmdRLzVWT05LczlFYmhrNXJNeWNrWlR1cm5DMUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU3NTg3CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC42Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjY2CndjNVBxc3BuV2NCR2E0TXpTVUdJeVg3MGN4NnhBczAyNGhEaDVUb0Rib0ZNY1ZiN0VkLzJGUVN1eGFqNURIc1FOdTl2Q1JPc2JNdllUcGd3OWptSkNBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.66/poe2way-desktop_1.0.66_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDNCbXJmdU0xUXRRVTRtWm1oNEhjT282bjRRRFc1cnRQcU9sTE5wc2RQN0cwUS9waXlPNTBtUkxqMVQ5NkY2TGUxWHVWQk9XUjNuekRtMEhsZENWYmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYwNzI2CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC42N194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjY3CnFNWU1GU3BkZWhOd2VkRFpIRFVVYzdycEw2YTl2dEhZUVdYSkliZ3l0bTZ3Rk9yZThCdkZBN0ZtUmd2SkwzQ1ZhV3dJWUNua2pEZU5OVG9BWkl5VkRRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.67/poe2way-desktop_1.0.67_x64-setup.exe"
     }
   }
 }
