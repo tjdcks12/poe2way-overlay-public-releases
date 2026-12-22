@@ -1,11 +1,11 @@
 {
-  "version": "1.0.72",
-  "notes": "# poe2way desktop 1.0.72\n\n- 설정에 검색을 추가했습니다. 설정 화면 왼쪽 위 검색칸이나 Ctrl+K로 설정 이름·설명·단축키를 찾고, 결과를 누르면 해당 설정으로 이동해 강조합니다.\n- 홈과 공지의 '설정 열기'를 누르면 탐험·의식 보상 스캔 설정으로 바로 이동해 강조합니다.\n- 보상 스캔에 동의하기 전에 단축키를 누르면 게임 위에 안내가 표시됩니다. 안내를 누르면 앱의 해당 설정이 열립니다.\n- 카카오 거래소 이용 시, 해외 서버 조회가 일시적으로 차단되면 카카오 서버로 자동 전환해 조회합니다.\n- 보관함 조회가 거래소 요청 한도를 많이 쓰지 않도록 조정해, 아이템 가격 확인에 쓸 여유를 늘렸습니다.\n",
-  "pub_date": "2026-12-22T15:54:00.096Z",
+  "version": "1.0.73",
+  "notes": "",
+  "pub_date": "2026-12-22T17:03:06.747Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDA2ejlrK1l6RkJ1cUdzQnRLaTZDM0Y2a0tmMVJabFVRNnpuUGFKQTVyblNUbDNDK3UrcTNVa25kd25EZ214QTNkY2Z3cGlEOEdIa09JaCtOaTd5dGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU0MzAwCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC43Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjcyCkozMlhZMnVCSEFGYWc0M3pYQTh6Z3RRVDBPdkRidTBiREw4QXpHRGtic3gyNnhlUlJDYWlHS3ZEV1hzV0R1U0x0emZLOFV1TGVqNHk2NnUyTFFYS0FnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.72/poe2way-desktop_1.0.72_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHlWM25KdzczMUVUd3U2MjQrOTJhYWZ1UUpQNWpnVkxJL1Z5ZG1zbzZyaTdvSnVhQUdMUDlRZXNDTEI5Y0NCR1pERVdZc3pGYi9JWUtnY1JGSEpiMFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU4NDg1CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC43M194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjczCjJKN0hZMlpHN3lIYTJXTHZ0WHo4TDdFeTBtMmVoeElreVJjMjJwb2I2ZnRlYzFueUcrSTZtMUxTRTBvNkxYR0w5TGFnTzhUeWs1clJwNEZhcmZZM0F3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.73/poe2way-desktop_1.0.73_x64-setup.exe"
     }
   }
 }
