@@ -1,11 +1,11 @@
 {
-  "version": "1.0.70",
-  "notes": "# poe2way desktop 1.0.70\n\n- 공지 알림을 닫은 뒤에도 화면 우측 하단의 클릭이 막히던 문제를 고쳤습니다.\n- Alt+E에서 일반(흰색) 장비의 베이스 시세를 볼 수 있습니다. 설정의 '베이스/고유 시세 먼저 보기'를 켜면 표시됩니다.\n- Alt+E에서 서판과 주얼의 옵션 조합이 가격에 주는 영향을 설명하고, 거래소 매물과 나란히 비교합니다.\n- Alt+E에서 주얼의 일부 옵션이 빠져 보이던 문제와 마법사의 피의 일부 옵션을 인식하지 못하던 문제를 고쳤습니다.\n- 공성전 지도에 A1~D4 구역 격자를 추가하고, 확대하지 않아도 번호와 전력이 보이게 했습니다.\n- 시세와 가이드 화면의 아이템 아이콘이 더 빨리 표시됩니다.\n",
-  "pub_date": "2026-12-22T10:26:34.409Z",
+  "version": "1.0.71",
+  "notes": "# poe2way desktop 1.0.71\n\n- 탐험·의식 보상 스캔을 추가했습니다. 게임에서 Alt+Shift+R을 누르면 섬의 소문 등급, 룬형태 조합 보상의 합계, 의식 제단 보상의 시세를 화면 위에 표시합니다.\n- 보상 스캔은 기본으로 꺼져 있습니다. GGG의 공식 허용 여부가 확인되지 않아 계정 제재를 받을 수 있으니, 설정에서 안내를 읽고 동의한 뒤 켜 주세요.\n- Alt+E에서 장비와 주얼의 빈칸에 붙으면 비싸지는 옵션을 최대 3개까지, 가격 배수와 붙을 확률과 함께 보여줍니다. (프리미엄) 기존 '조합 해설' 탭은 이 기능으로 대체했습니다.\n- 보관함 시세 합계에 가격이 없던 서판과 주얼의 검증된 추정가를 포함하고, 추정가 소계를 따로 표시합니다.\n- Alt+E에서 고유 플라스크 이미지가 제대로 보이지 않던 문제를 고쳤습니다.\n- 빌드 가이드에서 저장 바가 메뉴를 가려 파일 가져오기를 누르기 어렵던 문제를 고쳤습니다.\n- 공성전 지도의 구역 번호를 각 칸의 오른쪽 아래에 고정하고, 지도가 상단 버튼에 가려지지 않게 했습니다.\n",
+  "pub_date": "2026-12-22T14:05:29.348Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDI2N0s5Z0JnUThNUXJ1NzZ2L3lybGhTaW1mL280d0NpQWxuSFV3bnYyYUFnbjN2OS9DV1B4a044elFYekJ1RGxtTG84cHh5YTdRdHAvSk10S0FpQndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTMxMDE1CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC43MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjcwClg5TXBQUUJIYU9VYy8vMVl6SE95aVJvU1RIQ1N2ZERxREU2Y1RiWlNQVElHNnVxUElXZHBNWW9hMG9HZUNEK0RDaGNzMEpLcFU4Q0t0VExkYkVPbURBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.70/poe2way-desktop_1.0.70_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDlsUWt4eWZnM3dPMEhuWjN2bUh4MWFjVzJaYjhkendkbDR5UmpOYTRobFhjb0NscmlJSStNWVoxTkhhd1JmTVRBZ014cGgrSGVDUGxUaDlNWW9iS1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQ3ODYwCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC43MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjcxClhmMTJJMUJUTEJTY0N3c00wdEF4RktYSnd1ZW1LQ2tXOHdhWmNpSjZPRWFSNUtZZTVnUUV1dVlmMDNCQ0VncVVpL2VOK1U3UkpuTHVicDFnQW5wd0FBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.71/poe2way-desktop_1.0.71_x64-setup.exe"
     }
   }
 }
