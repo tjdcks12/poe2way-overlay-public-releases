@@ -1,11 +1,11 @@
 {
-  "version": "1.0.69",
-  "notes": "# poe2way desktop 1.0.69\n\n- Alt+E 고유 아이템 시세에 신뢰도를 표시하고, 개별 가격 평가가 어려운 경우에도 참고 시세를 보여줍니다.\n- 오버레이를 숨겨도 보관함 강조를 켜고 끌 수 있습니다.\n",
-  "pub_date": "2026-12-21T17:34:01.213Z",
+  "version": "1.0.70",
+  "notes": "# poe2way desktop 1.0.70\n\n- 공지 알림을 닫은 뒤에도 화면 우측 하단의 클릭이 막히던 문제를 고쳤습니다.\n- Alt+E에서 일반(흰색) 장비의 베이스 시세를 볼 수 있습니다. 설정의 '베이스/고유 시세 먼저 보기'를 켜면 표시됩니다.\n- Alt+E에서 서판과 주얼의 옵션 조합이 가격에 주는 영향을 설명하고, 거래소 매물과 나란히 비교합니다.\n- Alt+E에서 주얼의 일부 옵션이 빠져 보이던 문제와 마법사의 피의 일부 옵션을 인식하지 못하던 문제를 고쳤습니다.\n- 공성전 지도에 A1~D4 구역 격자를 추가하고, 확대하지 않아도 번호와 전력이 보이게 했습니다.\n- 시세와 가이드 화면의 아이템 아이콘이 더 빨리 표시됩니다.\n",
+  "pub_date": "2026-12-22T10:26:34.409Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDdQelJndDU2MlRxRkl4R3BJVTBlQTJiNnYxOEs5N0tCWmRENHpjRE4zalN4blFpd3B2ZFNuaVllcTQ4cjZpZkJTSmQ2MXpuNDZDOVRuNkM3eHhEY1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODczOTI4CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC42OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjY5CkFtdzdkN1F1a01rV2dxQnVxNi96ZlJoM214cjNEd1FON2tNazFCZGJzNTFIRExWM0M4ZzBSZnJOdWRLZ2xSa3k1bHZUcjJPYkFvV1NJaGVVTUJXU0JRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.69/poe2way-desktop_1.0.69_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDI2N0s5Z0JnUThNUXJ1NzZ2L3lybGhTaW1mL280d0NpQWxuSFV3bnYyYUFnbjN2OS9DV1B4a044elFYekJ1RGxtTG84cHh5YTdRdHAvSk10S0FpQndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTMxMDE1CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC43MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjcwClg5TXBQUUJIYU9VYy8vMVl6SE95aVJvU1RIQ1N2ZERxREU2Y1RiWlNQVElHNnVxUElXZHBNWW9hMG9HZUNEK0RDaGNzMEpLcFU4Q0t0VExkYkVPbURBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.70/poe2way-desktop_1.0.70_x64-setup.exe"
     }
   }
 }
