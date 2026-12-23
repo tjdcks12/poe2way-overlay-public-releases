@@ -1,11 +1,11 @@
 {
-  "version": "1.0.74",
-  "notes": "# poe2way desktop 1.0.74\n\n- Alt+E로 경로석을 보면 위험한 옵션을 '치명'과 '주의'로 표시합니다. 등급은 직접 바꿔 프리셋으로 저장할 수 있고, 치명 옵션이 붙은 경로석을 빼고 찾는 게임 검색식도 복사할 수 있습니다.\n- PoB 빌드를 연결하면 내 빌드의 저항과 피해를 계산해 경로석 위험 등급을 맞춥니다.\n- Alt+E 매물 목록에 '옵션 펼치기'를 추가했습니다. 매물마다 붙은 옵션과 룬, 홈을 한눈에 비교할 수 있습니다.\n- Alt+E에서 옵션마다 제작·분열·훼손 여부를 골라 검색할 수 있습니다.\n- 공성전의 공격 계획과 배치 시뮬레이터를 한 화면으로 합쳤습니다. 병력을 끌어다 놓아 배치하고 예상 결과를 확인할 수 있습니다. 더 유리한 배치 추천은 프리미엄에서 제공합니다.\n- 고유 아이템과 베이스 시세가 며칠 전 가격까지 섞여 실제와 다르게 나오던 문제를 고쳤습니다. 이제 최근 매물을 우선해 계산하고, 계산에 쓴 기간을 표시합니다.\n- 탐험 보상 스캔이 룬형태 조합 목록에서 상위 엑잘티드 오브를 읽지 못하거나, 젬이 많은 목록을 인식하지 못하던 문제를 고쳤습니다.\n- 룬형태 조합 목록의 미가공 젬과 유동체도 Alt+E로 가격을 확인할 수 있습니다.\n",
-  "pub_date": "2026-12-22T20:55:13.563Z",
+  "version": "1.0.75",
+  "notes": "",
+  "pub_date": "2026-12-23T10:36:48.498Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDlCaUMrVGxlcEdvelFjQmdCME1rRFU4L1piZFBXNi81ZXoxaDg5Q1hMMTdzWjhZc2M3UG5OMDhhcm1STXJ6OHlWckw3YitBTm43NjFSSjhPeTI5RkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTcyMzUwCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC43NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjc0CjNxMFhNK1dxbnZ5U1I0RG5IZzdmWGZpK0VSYWROcVpjRjFnb2dWM1V6dGdBVUd1Z2lKYi9kVnRXa0NxUTRzU3NtYXQvVVdHQ2x1SFpKYjBNSEtnZUJ3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.74/poe2way-desktop_1.0.74_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbCt6R0JrczZOZmorRzFOU0M4K3dncVB0UUNDTWdPcmRBdGJXZzliTTJPeXNzeGFxWE1iT001SVBFNFV6SGJKVERrcWQraEkzUEpwMTNWVVVMYUpEakFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIxNjY0CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC43NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjc1CmdNMmR6dGRObDZIb3JZMFBUNEpsR3NDWko5b0ppNmZwc0xLQ05DZEZ1RG52VnFLV2xVakxZdXo4NXpTZDJjQ1kwemw0MkQ5d1hadTZwYU9rQUFBOENnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.75/poe2way-desktop_1.0.75_x64-setup.exe"
     }
   }
 }
