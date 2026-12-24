@@ -1,11 +1,11 @@
 {
-  "version": "1.0.79",
-  "notes": "# poe2way desktop 1.0.79\n\n- 시세 필터: 퀄리티 24%·27% 이상으로 떨어진 일반 장비는 따로 계산한 시세로 강조합니다.\n- 시세 필터: 강조할 장비의 최소 퀄리티와 아이템의 빛 효과를 직접 고를 수 있습니다. AI Agent에게 바꿔 달라고 해도 됩니다.\n- 시세 필터: 땅에 떨어진 고유 아이템은 미확인 상태의 가격으로 판단합니다.\n- 마법 서판과 마법 주얼의 가치도 별로 보여줍니다.\n- 비슷한 매물이 없는 희귀 서판은 '?' 대신 예상 가치를 별로 보여주고, '!' 표시는 없앴습니다.\n- 크리에이터만 보기 추가: 게임 위 빌드 가이드 창(Alt+B)에서 인증 크리에이터의 가이드만 볼 수 있습니다.\n- 빌드·파밍 가이드에 인증 크리에이터의 채널명과 인증 표시가 나오고, 빌드 가이드 화면 상단을 보기 좋게 정리했습니다.\n- 게임 1.0.1.2 패치 데이터를 반영했습니다.\n",
-  "pub_date": "2026-12-24T06:47:00.035Z",
+  "version": "1.0.80",
+  "notes": "# poe2way desktop 1.0.80\n\n- Alt+E 매물 가격에 엑잘티드와 카오스 환산값이 함께 나옵니다. 분열·훼손·제작된 아이템만 찾거나 빼고 찾을 수도 있습니다.\n- AI Agent에게 파밍 가이드를 써 달라고 할 수 있습니다. 목표와 예산을 말하면 서판, 경로석, 패시브, 진행 순서까지 초안을 만들어 줍니다. (프리미엄)\n- 이미 쓴 내 파밍 가이드나 다른 가이드를 바탕으로 고쳐 달라고 해도 됩니다. 초안은 비공개로 저장됩니다. (프리미엄)\n- AI가 쓰거나 고친 곳은 웹의 파밍 가이드 편집 화면에 표시되어, 하나씩 확인하거나 되돌린 뒤 공개할 수 있습니다.\n- 서판과 주얼의 '핵심' 옵션 표시가 정확해졌습니다. 이제 같은 종류의 다른 옵션보다 값을 크게 올리는 옵션에만 붙습니다.\n- 홈 화면에 자주 묻는 질문을 추가했습니다. 아이템 복사가 안 될 때 해결 방법도 볼 수 있습니다.\n- 앱을 업데이트한 뒤 이전 AI Agent 대화를 이어 가도 새로 추가된 기능을 쓸 수 있습니다.\n- 빌드 가이드의 장비 이름, 옵션과 퀘스트 보상이 앱에서 쓰는 언어로 나옵니다.\n",
+  "pub_date": "2026-12-24T14:35:51.008Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHd2bHQrM1dreUtVaXZlSjI2WFRkQys0M3pYZTI4b2VXSFhHYlplOEV4RXdHdERiNGhMZDFZRUVQdUZiREJkRFIrbitmUVA3Mld4UHZGSFI1VGhtSndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk0NjY1CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC43OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjc5CkxHT0k5N2JqYzFZczlTTTFmM05sTXE2bVRIekFiMG5GN3dBWEJrNnhzZUJLYUdyUVFYbFB5bUkrVU9xZ3FaMnIxTjYrd05hdjZGWXlkQUc0Tmk2R0NnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.79/poe2way-desktop_1.0.79_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDBqcUU1aVVPN2VoLzdhR29RQmdtbDg2U2VWYlhUdmx5ZmJWNXlTZGRBYktuOTJMZk5yTmRmQmpONG5MNVg0UkhTWG81OFEwY0tReXVra2UzSTBJbWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIyMjcyCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjgwCjNoMzEzUGxQb3ZLL3JDeVgyOFdvL2lzTThDb2NyaEp6d2FjaVo1OXNBTis2WnVxdG1idXN6eWZzOTdwM08vZVN0K2ZObUp3aTMweW4wQTh0M1hMcUNRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.80/poe2way-desktop_1.0.80_x64-setup.exe"
     }
   }
 }
