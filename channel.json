@@ -1,11 +1,11 @@
 {
-  "version": "1.0.83",
-  "notes": "# poe2way desktop 1.0.83\n\n- Alt+E에서 내 아이템에 없는 옵션을 추가해 검색할 수 있습니다. '옵션 추가'에서 옵션을 고르고 최소 수치를 적으면, 그 옵션이 붙은 매물의 가격을 볼 수 있습니다.\n- Alt+E 매물이 처음부터 옵션까지 펼쳐져 나옵니다. 전처럼 한 줄씩 보려면 '표로 보기'를 누르세요.\n- 아이템 평가, 액트 가이드, 보관함, 대시보드, 탐험 도우미를 패드 버튼으로 열 수 있습니다. 설정의 '패드 버튼'에서 지정하세요. Xbox, PS5, PS4 패드를 지원합니다.\n- 룬처럼 거래가 적은 품목의 시세가 실제보다 크게 높게 나오던 문제를 고쳤습니다. 몇 건의 비싼 거래에 시세가 끌려가지 않습니다.\n- 탐험 보상 가격과 시세 필터 등급에도 고친 시세가 적용됩니다. 이미 게임에 적용한 필터는 시세 필터에서 다시 적용해 주세요.\n- 일부 수정된 한글판 PoB에서 설정 저장 오류로 빌드가 열리지 않던 문제를 고쳤습니다.\n- HDR처럼 화면이 밝게 보이는 환경에서 의식 보상 스캔이 보상을 찾지 못하던 문제를 고쳤습니다.\n",
-  "pub_date": "2026-12-25T14:49:27.292Z",
+  "version": "1.0.84",
+  "notes": "# poe2way desktop 1.0.84\n\n- Alt+E '옵션 추가'에서 두 줄짜리 복합(훼손·하이브리드) 옵션이 한 항목으로 묶여 나오며, 고르면 기존 복합 옵션처럼 함께 추가되고 한 번에 켜고 끌 수 있습니다.\n- Alt+E '옵션 추가' 검색 목록에서 위·아래 화살표 키로 이동하고 엔터 키로 바로 선택할 수 있습니다.\n- Alt+E 평가창의 훼손 옵션 색상을 인게임에 맞춘 녹색 계열로 바꿨습니다.\n",
+  "pub_date": "2026-12-25T17:41:19.824Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDJHcENhQ1ZUR1VJeHFNczRERU5RWHZVSUZpNGJSN2o1ZHBWOEt1MVRrcllsaENhTFNCdUxqR0JlT3c4UDdpano1OFNFa0ZWNTYwZzlHUG9ON0haQlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA4NTg2CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44M194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjgzClJPMXlqNmxnZURQb0doLzhjV2tES3Eyek93RTljUS9XYy84L28xWnN3TWZxQlcwdTlTQjRzYlU2ODQ1M0tybEh1ZXltMmFyV3dWMkc5Z0dSSFN3eUJRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.83/poe2way-desktop_1.0.83_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDJrbktpZmw4R0JrQ2Z3eVFvMkp2UEc2WDA5UlhzMHNaakxpZGpWK1dzT2ZEZkVLRW5pSXVRYU0rZUVFMlpVZ1JqN3ZXTmppTFExYUdTZ1laR2lGVGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE5NzE5CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg0CmZMZGxXTURHUFdvYXo1Ukk1ZW1uTDZTcS9uOVBmUFR0b3A4UU5rcUV0YlEwL2lhTWxnT21FVnZNd1dEMXlIdDJwdmkvWWdWejA2a0l0OGFDMW45RUJRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.84/poe2way-desktop_1.0.84_x64-setup.exe"
     }
   }
 }
