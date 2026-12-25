@@ -1,11 +1,11 @@
 {
-  "version": "1.0.81",
-  "notes": "# poe2way desktop 1.0.81\n\n- 설정에 '하드웨어 가속 끄기'를 추가했습니다. poe2way를 켰을 때 게임이 끊긴다면 켜 보세요. 앱을 다시 시작하면 적용됩니다.\n- 실시간 검색을 켜 두었을 때 게임 위 아이콘이 계속 깜빡이지 않습니다. 켜져 있다는 초록색 표시는 그대로입니다.\n",
-  "pub_date": "2026-12-24T17:40:08.801Z",
+  "version": "1.0.82",
+  "notes": "# poe2way desktop 1.0.82\n\n- 정규식에서 수치가 있는 서판, 경로석, 유물, 스타터 옵션은 원하는 최소 수치를 직접 적어 찾을 수 있습니다.\n- 경로석 정규식에 몬스터 희귀도와 몬스터 효율을 추가했습니다. 게임에서 없어진 환영 조건은 뺐습니다.\n- 축성으로 오른 스킬 레벨이 Alt+E에서 체크되지 않던 문제를 고쳤습니다.\n- Alt+E가 장갑과 반지의 추가 피해처럼 가격에 영향이 큰 옵션을 더 잘 골라 검색합니다.\n- 바알 고유의 시세를 볼 때 함양된 매물과 일반 매물을 더 정확히 구분합니다.\n- 짧은 시간에 시세를 많이 조회했을 때 거래소에서 오래 차단되는 일을 줄였습니다.\n",
+  "pub_date": "2026-12-25T07:36:14.861Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDkzSitaRkNDb1o0L1lUeG1NUk5BUmwxaUhMYnVaZldaODJ4VHVITThCRmFOZ0RFaTVYak5VTUpUM1diSGdCeitwdDlaek1oU3V6d2hjRGlCZm1HSUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTMxODYwCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjgxCnNKRWx6ODRFWE1NTlFjL2FwR3c5azlpbDZGTVhyTnd4Z0FBa2RkSldFTEErenp1WDVZRGpLWTVsSlBWTGI1Q3RON3dLSzFaRkZ1NDIxQ0NGZ2lmVUNnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.81/poe2way-desktop_1.0.81_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDVGVTJ2QlJaRkEwMzBGTWVGQkNua2xBWEJseTJ6MnRxMGs2bk1BNWVyd2w0aDRLcllJbWY5b01KYTRBdTFxMDE2L012VzdxS1pLQm5lNzBaMkhkNVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgzNjk1CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjgyCnFzVXdWRVNaOE5vQ2Y5UVpwU3V5UFVKSFUxWVV5QUtrLzNpejNZVlY0YUlyNXFiN3UyNktmVXVqajl5UEJyNlUwOGV6R29mZmtBUVJDbThKazFvSUFnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.82/poe2way-desktop_1.0.82_x64-setup.exe"
     }
   }
 }
