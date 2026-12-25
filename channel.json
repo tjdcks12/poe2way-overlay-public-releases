@@ -1,11 +1,11 @@
 {
-  "version": "1.0.84",
-  "notes": "# poe2way desktop 1.0.84\n\n- Alt+E '옵션 추가'에서 두 줄짜리 복합(훼손·하이브리드) 옵션이 한 항목으로 묶여 나오며, 고르면 기존 복합 옵션처럼 함께 추가되고 한 번에 켜고 끌 수 있습니다.\n- Alt+E '옵션 추가' 검색 목록에서 위·아래 화살표 키로 이동하고 엔터 키로 바로 선택할 수 있습니다.\n- Alt+E 평가창의 훼손 옵션 색상을 인게임에 맞춘 녹색 계열로 바꿨습니다.\n",
-  "pub_date": "2026-12-25T17:41:19.824Z",
+  "version": "1.0.85",
+  "notes": "# poe2way desktop 1.0.85\n\n- 마스터 앳 암즈의 무기 세트 3을 지원합니다. 빌드 가이드의 장비·젬·패시브 트리에서 세트 3을 보고 편집할 수 있습니다.\n- PoB와 Mobalytics 빌드를 가져올 때 무기 세트 3의 장비와 패시브도 함께 가져옵니다.\n- PoB 0.27 이상에서 AI Agent가 무기 세트를 바꾸지 못하던 문제를 고쳤습니다.\n- 액트 가이드에서 순서를 골라 진행하는 지역의 몬스터 레벨을 가이드 순서에 맞게 표시합니다. 지역에 들어가면 실제 레벨을 보여 줍니다.\n",
+  "pub_date": "2026-12-25T20:55:01.711Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDJrbktpZmw4R0JrQ2Z3eVFvMkp2UEc2WDA5UlhzMHNaakxpZGpWK1dzT2ZEZkVLRW5pSXVRYU0rZUVFMlpVZ1JqN3ZXTmppTFExYUdTZ1laR2lGVGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE5NzE5CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg0CmZMZGxXTURHUFdvYXo1Ukk1ZW1uTDZTcS9uOVBmUFR0b3A4UU5rcUV0YlEwL2lhTWxnT21FVnZNd1dEMXlIdDJwdmkvWWdWejA2a0l0OGFDMW45RUJRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.84/poe2way-desktop_1.0.84_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbCtBQUpobE1McTlxcjRqVWVGandzNGlGOUxRU2l0VXdyeXJZSUhua1ZzaUxrTHNXcXZEMjhKT0tZaFhFa2gwLzNxTVZqZ1Q0eXIxcm9sWUNxZFZNTGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjI3NDUxCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg1CkU4MTcycXVQaDYzU2diSVpFUU8xdTVVUkpUbXNqaGtQZXdrSDR3WmlVdVEyNmpuejRJTnBCT29BK3QwUnpqSXBnaFRaelY1a3pMQitrVlZwL0VVQUN3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.85/poe2way-desktop_1.0.85_x64-setup.exe"
     }
   }
 }
