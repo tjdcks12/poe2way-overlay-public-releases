@@ -1,11 +1,11 @@
 {
-  "version": "1.0.85",
-  "notes": "# poe2way desktop 1.0.85\n\n- 마스터 앳 암즈의 무기 세트 3을 지원합니다. 빌드 가이드의 장비·젬·패시브 트리에서 세트 3을 보고 편집할 수 있습니다.\n- PoB와 Mobalytics 빌드를 가져올 때 무기 세트 3의 장비와 패시브도 함께 가져옵니다.\n- PoB 0.27 이상에서 AI Agent가 무기 세트를 바꾸지 못하던 문제를 고쳤습니다.\n- 액트 가이드에서 순서를 골라 진행하는 지역의 몬스터 레벨을 가이드 순서에 맞게 표시합니다. 지역에 들어가면 실제 레벨을 보여 줍니다.\n",
-  "pub_date": "2026-12-25T20:55:01.711Z",
+  "version": "1.0.86",
+  "notes": "# poe2way desktop 1.0.86\n\n- Windows 보안(Microsoft Defender)이 1.0.85 설치 파일을 바이러스로 잘못 인식하는 문제에 대응해 설치 파일을 새로 만들었습니다.\n- 기능은 1.0.85와 같습니다. 1.0.85를 이미 설치했다면 그대로 써도 됩니다.\n",
+  "pub_date": "2026-12-26T03:17:36.373Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbCtBQUpobE1McTlxcjRqVWVGandzNGlGOUxRU2l0VXdyeXJZSUhua1ZzaUxrTHNXcXZEMjhKT0tZaFhFa2gwLzNxTVZqZ1Q0eXIxcm9sWUNxZFZNTGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjI3NDUxCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg1CkU4MTcycXVQaDYzU2diSVpFUU8xdTVVUkpUbXNqaGtQZXdrSDR3WmlVdVEyNmpuejRJTnBCT29BK3QwUnpqSXBnaFRaelY1a3pMQitrVlZwL0VVQUN3PT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.85/poe2way-desktop_1.0.85_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDY0UFZUbTFjRkUvN2NhRSszV3ZSOU5yMHlkY0xhOGRMYXlERXB0amcwT2hKMzZvWmJnYVpaNWRzSzdwYmNrZEorSDAycXFOUEdIRnFhNUFlYUJJS1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjUzODcwCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg2CjJETjZqOFdYT3dZc0JndVNCR0ZwSHg3NVlIaWpwTlBPQmpqK1pFNW9KWi82WUV5UkthNXJSUDR4ZFNkLy9UY1FIY1RaWmxIQ3VVNzVFWVZYc3ZRTUNBPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.86/poe2way-desktop_1.0.86_x64-setup.exe"
     }
   }
 }
