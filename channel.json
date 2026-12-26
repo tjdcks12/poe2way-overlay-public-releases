@@ -1,11 +1,11 @@
 {
-  "version": "1.0.88",
-  "notes": "# poe2way desktop 1.0.88\n\n- 액트 가이드를 간단히 보기, 바 형태, 접은 상태로 써도 창을 가로로 넓히면 타이머, 자동 따라가기, 불투명도 같은 버튼이 제목줄에 나타납니다. 창이 좁으면 전처럼 숨겨집니다.\n- 액트 가이드 바 형태를 읽기 쉽게 바꿨습니다. 할 일은 번호를 붙인 단계로, 보상은 따로 모아 보여줍니다.\n",
-  "pub_date": "2026-12-26T18:04:02.522Z",
+  "version": "1.0.89",
+  "notes": "# poe2way desktop 1.0.89\n\n- 파괴된 성이 있어도 공성전 지도가 열립니다. 파괴된 성과 무기를 가진 성은 지도와 목록에 따로 표시합니다.\n- 진 바리야와 새겨진 결전의 시세를 거래소 매물에서 찾습니다.\n- 밝은 지형에서 탐험 보상 스캔이 보상을 찾지 못하던 문제를 고쳤습니다.\n- 문서 폴더를 다른 드라이브로 옮긴 PC에서도 게임 폴더를 찾습니다.\n- NVIDIA 앱과 단축키가 겹치면 어떤 키인지 알려 주고, '다시 연결'을 누르면 다시 확인합니다.\n- 게임 위에서 Esc로 창을 닫을 때 게임 창까지 닫힐 수 있던 동작과, 가이드 창 가장자리에서 마우스가 끊길 수 있던 동작을 개선했습니다.\n",
+  "pub_date": "2026-12-26T20:06:52.765Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDJWZElKT0RDcEhuUjJzYitqYzQrMlBVV3ptcGZpdkRWTzFwbUFaYjZZUEFRV0xOdXMwYi9TMlpoU2FMWGo1aUNZVFlYZEhFN1NPbnI1azdmMTBTSVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzA3NzEyCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg4CmZyTnd3YjhzRGtnSGF3M2hWaWlFa3k0a3pub3hSVmNkTDZTd1FVc0Z0Tm5yTUVoQk9ndTBmQ3pWa3h2TytuZ2xmZmZDbm5NWkRPRG5ucHpWWC8wMURRPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.88/poe2way-desktop_1.0.88_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDNjd2gvd1lxVTRheHdQeWtYdHMxbmpDdEtoMVhKSDgvcWs0RDJINis2SG5ONWdrallQYW1Mb3Q3R3B6WnIwSDdKQzJlQkcvM2t2TDFNSnBVR1Q4dlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE0OTk2CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg5ClY1NGMzVkhQK1dWOE44SExEM3A1RVhsVUJiZlpMbDh5WWZCWms0N2VJeFEvcVVVOG16RWNQYUNFWFpLNGw3V01Na1laMzBvbE9sb1VjWERLVWs1MUNnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.89/poe2way-desktop_1.0.89_x64-setup.exe"
     }
   }
 }
