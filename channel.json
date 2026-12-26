@@ -1,11 +1,11 @@
 {
-  "version": "1.0.87",
-  "notes": "# poe2way desktop 1.0.87\n\n- 기준 화폐를 카오스로 설정하면 탐험과 의식 보상 시세도 카오스로 표시합니다.\n- 앱에서 여는 거래소 검색 링크를 거래소가 쓰는 주소 형식에 맞췄습니다.\n- 설치 파일과 앱에 디지털 서명을 넣어, Windows에서 게시자를 확인할 수 있습니다.\n",
-  "pub_date": "2026-12-26T07:00:28.411Z",
+  "version": "1.0.88",
+  "notes": "# poe2way desktop 1.0.88\n\n- 액트 가이드를 간단히 보기, 바 형태, 접은 상태로 써도 창을 가로로 넓히면 타이머, 자동 따라가기, 불투명도 같은 버튼이 제목줄에 나타납니다. 창이 좁으면 전처럼 숨겨집니다.\n- 액트 가이드 바 형태를 읽기 쉽게 바꿨습니다. 할 일은 번호를 붙인 단계로, 보상은 따로 모아 보여줍니다.\n",
+  "pub_date": "2026-12-26T18:04:02.522Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDlWZEFTSndiOGlVdk4vRVl1Snl4OXh0Q0oxNnJDTWlMZHV6OHFPNFNZWUxRNzB6WmJmcWRZdm8yWGUwRFdHUHVrUG0zMVFTb1BlaVRUdWFOYW5qZEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjY3ODkxCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44N194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg3ClpwRC9ES3hKTWh0cExmWXFtODJjeGVmYUdoL3ZFZWtoRSt3R0lpdDZlbWpUNnk3TVhaeUVKV0crRXJWZVRsRXo5OUZGanpRWjhqMmNmUi9HNTh3Y0JnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.87/poe2way-desktop_1.0.87_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDJWZElKT0RDcEhuUjJzYitqYzQrMlBVV3ptcGZpdkRWTzFwbUFaYjZZUEFRV0xOdXMwYi9TMlpoU2FMWGo1aUNZVFlYZEhFN1NPbnI1azdmMTBTSVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzA3NzEyCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg4CmZyTnd3YjhzRGtnSGF3M2hWaWlFa3k0a3pub3hSVmNkTDZTd1FVc0Z0Tm5yTUVoQk9ndTBmQ3pWa3h2TytuZ2xmZmZDbm5NWkRPRG5ucHpWWC8wMURRPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.88/poe2way-desktop_1.0.88_x64-setup.exe"
     }
   }
 }
