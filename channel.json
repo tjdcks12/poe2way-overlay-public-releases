@@ -1,11 +1,11 @@
 {
-  "version": "1.0.86",
-  "notes": "# poe2way desktop 1.0.86\n\n- Windows 보안(Microsoft Defender)이 1.0.85 설치 파일을 바이러스로 잘못 인식하는 문제에 대응해 설치 파일을 새로 만들었습니다.\n- 기능은 1.0.85와 같습니다. 1.0.85를 이미 설치했다면 그대로 써도 됩니다.\n",
-  "pub_date": "2026-12-26T03:17:36.373Z",
+  "version": "1.0.87",
+  "notes": "# poe2way desktop 1.0.87\n\n- 기준 화폐를 카오스로 설정하면 탐험과 의식 보상 시세도 카오스로 표시합니다.\n- 앱에서 여는 거래소 검색 링크를 거래소가 쓰는 주소 형식에 맞췄습니다.\n- 설치 파일과 앱에 디지털 서명을 넣어, Windows에서 게시자를 확인할 수 있습니다.\n",
+  "pub_date": "2026-12-26T07:00:28.411Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDY0UFZUbTFjRkUvN2NhRSszV3ZSOU5yMHlkY0xhOGRMYXlERXB0amcwT2hKMzZvWmJnYVpaNWRzSzdwYmNrZEorSDAycXFOUEdIRnFhNUFlYUJJS1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjUzODcwCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg2CjJETjZqOFdYT3dZc0JndVNCR0ZwSHg3NVlIaWpwTlBPQmpqK1pFNW9KWi82WUV5UkthNXJSUDR4ZFNkLy9UY1FIY1RaWmxIQ3VVNzVFWVZYc3ZRTUNBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.86/poe2way-desktop_1.0.86_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDlWZEFTSndiOGlVdk4vRVl1Snl4OXh0Q0oxNnJDTWlMZHV6OHFPNFNZWUxRNzB6WmJmcWRZdm8yWGUwRFdHUHVrUG0zMVFTb1BlaVRUdWFOYW5qZEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjY3ODkxCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44N194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg3ClpwRC9ES3hKTWh0cExmWXFtODJjeGVmYUdoL3ZFZWtoRSt3R0lpdDZlbWpUNnk3TVhaeUVKV0crRXJWZVRsRXo5OUZGanpRWjhqMmNmUi9HNTh3Y0JnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.87/poe2way-desktop_1.0.87_x64-setup.exe"
     }
   }
 }
