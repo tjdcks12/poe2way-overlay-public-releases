@@ -1,11 +1,11 @@
 {
-  "version": "1.0.89",
-  "notes": "# poe2way desktop 1.0.89\n\n- 파괴된 성이 있어도 공성전 지도가 열립니다. 파괴된 성과 무기를 가진 성은 지도와 목록에 따로 표시합니다.\n- 진 바리야와 새겨진 결전의 시세를 거래소 매물에서 찾습니다.\n- 밝은 지형에서 탐험 보상 스캔이 보상을 찾지 못하던 문제를 고쳤습니다.\n- 문서 폴더를 다른 드라이브로 옮긴 PC에서도 게임 폴더를 찾습니다.\n- NVIDIA 앱과 단축키가 겹치면 어떤 키인지 알려 주고, '다시 연결'을 누르면 다시 확인합니다.\n- 게임 위에서 Esc로 창을 닫을 때 게임 창까지 닫힐 수 있던 동작과, 가이드 창 가장자리에서 마우스가 끊길 수 있던 동작을 개선했습니다.\n",
-  "pub_date": "2026-12-26T20:06:52.765Z",
+  "version": "1.0.90",
+  "notes": "# poe2way desktop 1.0.90\n\n- 의식 보상 스캔에서 큰 장비가 여러 칸으로 나뉘어 ?가 여러 개 뜨던 문제를 고쳤습니다.\n- 의식 보상 중 알아보지 못한 장비에는 ?를 표시하지 않습니다. 징조의 ?는 그대로 표시합니다.\n- 공성전 지도를 축소하면 즐겨찾기한 성의 진영 색이 다르게 보이던 문제를 고쳤습니다.\n",
+  "pub_date": "2026-12-27T07:30:08.686Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDNjd2gvd1lxVTRheHdQeWtYdHMxbmpDdEtoMVhKSDgvcWs0RDJINis2SG5ONWdrallQYW1Mb3Q3R3B6WnIwSDdKQzJlQkcvM2t2TDFNSnBVR1Q4dlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE0OTk2CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC44OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg5ClY1NGMzVkhQK1dWOE44SExEM3A1RVhsVUJiZlpMbDh5WWZCWms0N2VJeFEvcVVVOG16RWNQYUNFWFpLNGw3V01Na1laMzBvbE9sb1VjWERLVWs1MUNnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.89/poe2way-desktop_1.0.89_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbHdJUlB1aVl0WHN0WnhrWTJNWFhkSldTdnVNcWhGbGNTQmlGZExIdXlxZnNuZWFvSi9penRIMnFkb0VaLzlTYTkzd2Y2d0JFeHpRMTVRZVYydVdEMUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzU2MDkyCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC45MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjkwCnExTndhaG1ZYy8wczNidjZXdm4wUS9SOHRQVW4xcm1iTE9SOUV4UUVEQ083ZmdZZVM5cFBVa2lxMFBxQ1AzczIvWWI2UVBlSWhjdk8zcndYbkMxSUR3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.90/poe2way-desktop_1.0.90_x64-setup.exe"
     }
   }
 }
