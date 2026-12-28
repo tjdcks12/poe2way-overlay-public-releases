@@ -1,11 +1,11 @@
 {
-  "version": "1.0.91",
-  "notes": "# poe2way desktop 1.0.91\n\n- 게임 위에 파밍 수익 기록 창을 추가했습니다. Alt+Shift+P로 열면 서판 세트별 수익과 맵 시간을 볼 수 있습니다.\n- 서판, 경로석, 획득한 아이템에 마우스를 올리고 Alt+X를 누르면 수익 기록에 바로 들어갑니다.\n- 아이템 평가의 옵션 추가 목록에서 우트레드의 성좌 같은 세력 룬 전용 옵션을 고를 수 있습니다.\n- 볼트 2개 추가 장전처럼 거래소와 문구가 다른 옵션도 검색 조건으로 켤 수 있습니다.\n- 한국어와 영어 외 언어에서도 반경 주얼 옵션을 검색할 수 있습니다.\n- 제작 시뮬레이터에 룬이 박힌 장비를 붙여 넣어도 읽기 전용으로 잠기지 않습니다. 소켓은 빈 상태로 불러옵니다.\n- 일부 무기의 훼손된 옵션을 인식하지 못해 제작 시뮬레이터에서 제작할 수 없던 문제를 고쳤습니다.\n- 타락한 21레벨 스킬 젬이 20레벨로 검색되던 문제를 고쳤습니다.\n- 계정을 연결했는데도 시장 창에서 실시간 검색이 켜지지 않던 문제를 고쳤습니다.\n- 다른 거래소의 즐겨찾기를 추가하면 미리 알려 주고, 가능한 주소는 연결된 거래소용으로 바꿔 줍니다.\n",
-  "pub_date": "2026-12-27T21:15:22.488Z",
+  "version": "1.0.92",
+  "notes": "# poe2way desktop 1.0.92\n\n- 아이템 평가에서 처음 켜지는 옵션을 점수순으로 고릅니다. 총저항, 총능력치, 무기 물리 피해, 신발 이동 속도를 먼저 봅니다.\n- 아이템 평가에서 고른 검색 범위와 필터를 다음 아이템에도 이어서 쓰고, 똑같은 아이템만 볼 수도 있습니다.\n- 서판을 남은 사용 횟수로 검색할 수 있습니다.\n- 정규식의 숫자 조건을 \"이하\"로도 바꿀 수 있습니다.\n- 미니맵 옆에 자주 쓰는 기능을 모아 두는 막대를 추가했습니다.\n- 단축키로 아이템의 poe2way DB 페이지를 열 수 있습니다.\n- 맵 정보 카드에 옵션이 어디서 왔는지 표시합니다.\n- 음성 질문을 지금 선택한 대화 탭으로 보냅니다. 모든 권한을 허용한 탭에서는 문장을 확인한 뒤 보냅니다.\n- 파밍 가이드에서 한 상황에 쓸 수 있는 경로석을 4개까지 비교해 볼 수 있습니다.\n- 공성 계산기에서 성을 공략할 때 7칸까지만 배치하도록 바꾸고, 위력이 모자라면 바로 알려 줍니다.\n- 다른 모니터에 띄운 창이 게임에서 Esc를 누르면 닫히던 문제를 고쳤습니다.\n",
+  "pub_date": "2026-12-28T08:08:52.030Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDNMRExUYlZQejRpZmRDV3NVajZIdTZqNnBneEZsMVZNdG9pMjQ0YmhISXZ2WjEzREgwcG9uaUo0M2xCZGVHOUJSb2k5UlNkbTJkdlRQWVRhZG1wQ1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA1MzY2CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC45MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjkxClFTOTl4dStjWkFuTlBrNVFOaWFaNVkxcDh5NE4rTTV6YnlVMXZmTXlnNFpsbkVxWGVlVFc5bnU0bi8yLytldFdPak9Va3ZacnYxbGpRU2RERG5OZkNBPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.91/poe2way-desktop_1.0.91_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDVjZ2I4ZFByY3BMQVBsNW5VVFF4czl6OHI2bWpnRlY0bGJjZXpBZTV2a0VoNXJ5dTdTU3hMUkRGUENVL1I5K3JzOCtZWkFKNUZrYTNoeDdob2E4eVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ0NjY0CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC45Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjkyCmt0UUFjV01MVEM2UVkxNVU5akJTcVhwaTl2dVBya1p6VGZycjlySS9ySGZpV1JUWnJuUUNLSERLdmxNbHptR3QvWlVSM0hxOXBxNXkvRVF0cmJBZUR3PT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.92/poe2way-desktop_1.0.92_x64-setup.exe"
     }
   }
 }
