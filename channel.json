@@ -1,11 +1,11 @@
 {
-  "version": "1.0.94",
-  "notes": "# poe2way desktop 1.0.94\n\n- 아이템 평가(Alt+E)와 보관함 추적기에서 15·16등급 경로석의 제안 가격을 카오스로 바로 보여 줍니다. (프리미엄)\n- 정규식 창(Alt+F)에 '가격으로 찾기' 탭을 추가했습니다. 원하는 가격을 고르면 그만한 경로석을 찾는 검색어가 나옵니다.\n- 경제 창(Alt+Shift+E)에 홈 탭을 추가했습니다. 화폐, 고유 아이템, 베이스 시세를 한 번에 검색하고, 특출난 베이스는 추가 홈과 퀄리티로 나눠 봅니다.\n- 아이템 평가에 거래소 상태를 표시하고, 기본 가격 단위를 카오스로 바꿨습니다.\n- 서판을 평가하면 접두·접미 구분 없이 '핵심' 옵션부터 골라 검색합니다. 핵심 옵션이 없으면 모든 옵션으로 검색합니다.\n- 흰색 제작 베이스를 평가하면 항상 같은 베이스와 아이템 레벨로 검색합니다.\n- 시세 필터는 이제 고유 아이템을 원래 필터 설정대로 둡니다. 필터 변경 알림은 게임에서 poe2way 필터를 쓰고 있을 때만 나옵니다.\n- 와이드 모니터에서 등록한 보관함 탭을 찾지 못하던 문제를 고쳤습니다.\n- 공성전 점령 기록에 이전 점령 진영을 표시하고, 파밍 가이드 창에는 선택이 필요한 패시브만 보여 줍니다.\n",
-  "pub_date": "2026-12-29T12:37:34.772Z",
+  "version": "1.0.95",
+  "notes": "# poe2way desktop 1.0.95\n\n- 시세 필터에서 이름표의 배경, 글자, 테두리 색을 원하는 색으로 고르고, 배경 투명도와 테두리 표시 여부도 정할 수 있습니다. 골드 이름표도 바꿀 수 있습니다.\n- 시세 필터에 '내 필터 한눈에 보기'를 추가했습니다. 품목을 누르면 표시 여부, 소리, 모양을 하나씩 바꿀 수 있습니다.\n- 화폐, 장신구, 플라스크 같은 종류마다 줍기 가격을 따로 정하거나 기준 필터대로 둘 수 있습니다. 무기와 방어구 베이스는 같은 가격을 씁니다.\n- 미확인 고유 아이템도 시세에 맞춰 표시할 수 있습니다. 따로 정하지 않으면 기준 필터대로 보입니다.\n- mp3 파일에서 원하는 구간만 잘라 알림음으로 쓸 수 있습니다.\n- '가격으로 찾기'에서 검색어마다 다른 이름이 보이도록 고쳤습니다.\n- 아이템 평가(Alt+E)에서 거래소 이용이 제한되면 언제 풀리는지 보여 주고, 특출난 베이스에도 베이스 등급을 표시합니다.\n- '피의 징표'로 붙인 옵션을 검색하면 결과가 나오지 않던 문제를 고쳤습니다.\n- 파밍 수익 기록에서 재화를 누르면 개수를 바로 입력할 수 있습니다.\n- 경제 창 홈 탭의 시세 변동을 웹과 같은 기준으로 맞췄습니다.\n",
+  "pub_date": "2026-12-29T20:06:55.110Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDVOMHFkakp6Z1M4R0hZWEw4ZlFJVjlDUW15enlTSXBaNnNmSjgweVVMTFRqcHhFMjBQQTB3c1RYU0w4NVpOVDBaRDliK2l1WnBPUTBONzVzc3Y5WndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ3MTU2CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC45NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjk0Cnl3cGZTRXFUSDh4L0pHSWdiYnlMakpRdlpmQTBPUjB0NXoreVAyRzRGUHJwMitpWkxhZHNreUgxbHRIZ1hjRFozTDBwRFhLQTNCM2syUi91UHZVRkJnPT0K",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.94/poe2way-desktop_1.0.94_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDdMa1VoTmRaS1FQN1I5dEpyK0o2NU5DNDB4Yy9vZHFwNHJSeWZXb3RwQXZaNU53SW80VTRKVXpGd3J4R2tLNnlFSHhNMHQxNTdLcGl5Zkc3bHh0N2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc0NDA1CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC45NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjk1CkhKUE9taGtWTHlDeEhxNUhiTUptWkdEVUVJRjZWUVkza1RaTDZsSVJxUFArWURwMWpLWnROV250ZXJRZ3ZzVm4rZWJ1VXFCNVNMWWljY1Y2djk1akJnPT0K",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.95/poe2way-desktop_1.0.95_x64-setup.exe"
     }
   }
 }
