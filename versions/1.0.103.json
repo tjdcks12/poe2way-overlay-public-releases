@@ -1,0 +1,23 @@
+{
+  "version": "1.0.103",
+  "edition": "public",
+  "overlayCommit": "60bf6e1f99d03c0586bb460707d537cf18cb5c64",
+  "webCommit": "ee44c818b12c427db391770ccff1f638b1388f9d",
+  "sourceTreeVerified": true,
+  "createdAt": "2027-01-01T15:54:27.894Z",
+  "assets": [
+    {
+      "edition": "public",
+      "file": "poe2way-desktop_1.0.103_x64-setup.exe",
+      "bytes": 46409248,
+      "sha256": "104cc8ebb40dff361091c074dbea32092cf50fa340d8b630c4755b23fe25de38",
+      "signature": "poe2way-desktop_1.0.103_x64-setup.exe.sig"
+    }
+  ],
+  "updaterSignatureVerified": true,
+  "iconPack": {
+    "file": "db-icons-e85f48175370ded73a464af1ce8ba7df87d4c679e46af09331599fb575973c50.pack",
+    "bytes": 69674040,
+    "sha256": "e85f48175370ded73a464af1ce8ba7df87d4c679e46af09331599fb575973c50"
+  }
+}
