@@ -1,11 +1,11 @@
 {
-  "version": "1.0.104",
-  "notes": "# poe2way desktop 1.0.104\n\n- 마법봉의 주문 피해, 무기의 치명타 확률 같은 옵션이 아이템 평가에서 핵심 옵션으로 표시되지 않던 문제를 고쳤습니다.\n- 프리미엄 AI 분석이 이런 무기를 실제보다 싸게 보던 문제를 고쳤습니다.\n- 프리미엄 AI 분석이 타락한 희귀 장비도 분석합니다.\n- 의식 보상 가격이 더 크게 보이고 1분 동안 유지됩니다.\n- 정규식 창을 클릭하거나 끌 때 뒤쪽 게임 화면이 함께 눌리던 문제를 고쳤습니다.\n- 정규식 창의 '가격으로 찾기'에서 가격을 조절할 때 창이 위아래로 움직이던 문제를 고쳤습니다.\n- AI Agent가 파밍 가이드의 참고 링크를 읽고 고칠 수 있습니다.\n",
-  "pub_date": "2027-01-01T18:56:00.170Z",
+  "version": "1.0.105",
+  "notes": "# poe2way desktop 1.0.105\n\n- 의식 보상 가격을 초록색 표시로 바꾸고, 좁은 칸에서는 두 줄로 나눠 읽기 쉽게 했습니다.\n- 의식 보상에서 보류 버튼을 눌러도 가격이 사라지지 않습니다.\n- 의식 보상 창을 열었는데도 '보상을 찾지 못했어요'가 나오던 문제를 고쳤습니다.\n- 물물교환의 징조, 재기의 징조처럼 그림이 비슷한 의식 보상이 '?'로 나오던 문제를 줄였습니다.\n- 아이템 평가의 매물 비교에서 두 줄짜리 옵션 하나가 서로 다른 옵션 두 개처럼 보이던 문제를 고쳤습니다.\n- 정규식 편집 창에 초기화 버튼을 추가했습니다.\n- 카카오 거래소가 느릴 때 거래소 링크가 제대로 열리지 않던 문제를 고쳤습니다.\n",
+  "pub_date": "2027-01-01T21:27:24.580Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDlSWmUrRDVrMXMyYjZNZjFQYThxT1lWTGp6Qzg0OW5XVUdCNFR2c2hwQW1LTFVrYXV3K1hrNjRGTHovR0o0ZUhTNHdWSnVsbUdVODlMaU0vVitIWWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI5Njk4CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4xMDRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDQKdUZzTlFrQ3JRUVNHU2VOWklxempPdGZIcEcvZmRid0p0alJTYWlYa2ZFaUFJejkyUG1lM0hPRU1NZXlLUXZzdG0zQzAvK0pZazhlalRkeDc3SVRjQlE9PQo=",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.104/poe2way-desktop_1.0.104_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDlZZ28zMGo5UjF2dHVHdXNLcGcyeGd5K3FnOGZYOEh6TERyZGkrdGtMNjB6M3pTNW9PR3NNbjFiY2ZTNCtMaG5hQnZsd3FkZWltblhPbjQwZWJOaFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODM4NzQzCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4xMDVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDUKcUxKWXZTc2MzcUtzaHZ4SVNpN1ZHeTNJK0pvK1ZoZW1xK3RNYmlZeWR4R2dVTlA0d2Q5ejJlMWlCczJPdHN2QlhrbjRycy9TVGNjcEVyYXQ5MWJyQ2c9PQo=",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.105/poe2way-desktop_1.0.105_x64-setup.exe"
     }
   }
 }
