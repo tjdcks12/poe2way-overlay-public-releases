@@ -1,11 +1,11 @@
 {
-  "version": "1.0.108",
-  "notes": "# poe2way desktop 1.0.108\n\n- 공물이 부족해 흑백으로 보이는 의식 보상도 인식해 시세를 보여 줍니다. 마법사의 피처럼 비싼 유니크가 빈칸으로 나오던 문제를 고쳤습니다.\n- 보상을 보류한 뒤 다시 스캔하면 나머지 보상이 '?'로 나오던 문제를 개선했습니다.\n- 한 번 읽은 의식 창은 아이템 설명창이 제목을 가려도 다시 읽습니다. 설명창에 가려진 칸은 표시하지 않습니다.\n",
-  "pub_date": "2027-01-02T13:14:50.641Z",
+  "version": "1.0.109",
+  "notes": "# poe2way desktop 1.0.109\n\n- 검색 창(Alt+F)의 주얼 탭에 다이아몬드를 추가했습니다. 주얼 종류는 그림을 보고 고를 수 있습니다.\n- 다이아몬드 주얼을 평가해도 핵심 옵션과 그 개수를 표시합니다.\n- 공물이 부족해 흑백으로 보이는 의식 보상에 다른 보상의 시세가 표시될 수 있던 문제를 줄였습니다.\n- 보류한 보상이 많은 의식 창에서 일부 유니크를 읽지 못하던 문제를 개선했습니다.\n- 의식에서 읽지 못한 보상의 '?' 표시를 더 눈에 띄게 바꿨습니다.\n- 마우스 버튼을 누른 채 스캔하면 버튼을 떼는 순간 스캔이 취소되던 문제를 고쳤습니다.\n",
+  "pub_date": "2027-01-02T14:48:00.020Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbCthTmZnNWUvc3B6VHgrb1kvSjlqUmlTRy9qQnJKdGlIUEdGTDdKTDJmZ25zQ0xJdlQxdUREV29nUWEweW1XN1JZYTZuVm1IQWJTbkVDZ1pXaUlKZ1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk1NTA0CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4xMDhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDgKVnhPbTJ3bHRCWnB3SmluSDdMS1VlQjhhWTNWc281bVkxUXYwNjZycnRmNm0yNDJ1SDZTN0ZBTTUvdXc0MUhnTXBMUC82WEFyTFk0MUVDS2ltaDgvREE9PQo=",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.108/poe2way-desktop_1.0.108_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDVpajc4Tk5HenJHSU9BanJlbjQ2c29TYzhGUUtvTVg4Nm9GaGhveDFJT1NaUUFMYkdEblVzdUlIZElNVU9BUmxFZnlpU21sNE5lTkNCTFVHbnpubFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTAxMDg1CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4xMDlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDkKNDVFdUtLa3ZXVC85cW1yeDdlTXBvYUdBd0VqWmhrVzhsMEZ3VnNKaGpjMDNBUzhvOVNSWWFkNEpXTCtTYkRTUnFOZlBmTVJQdlRJZDVUWjBzNFRCQ2c9PQo=",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.109/poe2way-desktop_1.0.109_x64-setup.exe"
     }
   }
 }
