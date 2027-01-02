@@ -1,11 +1,11 @@
 {
-  "version": "1.0.107",
-  "notes": "# poe2way desktop 1.0.107\n\n- 한국어나 영어로 게임할 때 화폐 거래소의 아이템 선택 창에서 단축키를 누르면 품목마다 시세와 24시간 변동률을 보여 줍니다. 설정에서 안내를 읽고 동의하면 쓸 수 있습니다.\n- 검색 창(Alt+F)에 주얼 탭을 추가했습니다. 원하는 옵션이 붙은 주얼을 보관함과 상점에서 찾을 수 있습니다.\n- 주얼을 평가하면 핵심 옵션과 그 개수를 표시합니다.\n- 유니크를 평가하면 시세를 좌우하는 옵션을 처음부터 켜고 검색합니다.\n- 의식 창이 열려 있는데도 '보상을 찾지 못했어요'가 나오던 문제를 고쳤습니다.\n- 크래프팅에서 원하는 옵션이 여러 개일 때 더 저렴한 제작 순서를 추천합니다.\n- 생명력 재생 옵션이 있는 아이템을 크래프팅으로 가져오지 못하던 문제를 고쳤습니다.\n",
-  "pub_date": "2027-01-02T10:44:10.340Z",
+  "version": "1.0.108",
+  "notes": "# poe2way desktop 1.0.108\n\n- 공물이 부족해 흑백으로 보이는 의식 보상도 인식해 시세를 보여 줍니다. 마법사의 피처럼 비싼 유니크가 빈칸으로 나오던 문제를 고쳤습니다.\n- 보상을 보류한 뒤 다시 스캔하면 나머지 보상이 '?'로 나오던 문제를 개선했습니다.\n- 한 번 읽은 의식 창은 아이템 설명창이 제목을 가려도 다시 읽습니다. 설명창에 가려진 칸은 표시하지 않습니다.\n",
+  "pub_date": "2027-01-02T13:14:50.641Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC83K21NSjM1RGcrcFYwL2t6ajV0MmJlM3Zlc2Ywbm5Rd1I0VmFHR0FhOXBQTDFYaGlHR1pZUy8zUzFmTTREZXJQanQ5TXdCK291dlNJT1MxNldjcUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODg2NDI1CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4xMDdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDcKNlEwY1d6UFNjcUlqTVNKRi9OeEl5WFB0UFhyUWFaQ2hKVjgya0JZeTN0bm1FTW16N0FNWFRDV1hwWGdQbngycW9jeVhEdFVYMjE0cnVoRzA1Q2JRQVE9PQo=",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.107/poe2way-desktop_1.0.107_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbCthTmZnNWUvc3B6VHgrb1kvSjlqUmlTRy9qQnJKdGlIUEdGTDdKTDJmZ25zQ0xJdlQxdUREV29nUWEweW1XN1JZYTZuVm1IQWJTbkVDZ1pXaUlKZ1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk1NTA0CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4xMDhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDgKVnhPbTJ3bHRCWnB3SmluSDdMS1VlQjhhWTNWc281bVkxUXYwNjZycnRmNm0yNDJ1SDZTN0ZBTTUvdXc0MUhnTXBMUC82WEFyTFk0MUVDS2ltaDgvREE9PQo=",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.108/poe2way-desktop_1.0.108_x64-setup.exe"
     }
   }
 }
