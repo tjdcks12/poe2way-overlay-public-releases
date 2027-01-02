@@ -1,11 +1,11 @@
 {
-  "version": "1.0.105",
-  "notes": "# poe2way desktop 1.0.105\n\n- 의식 보상 가격을 초록색 표시로 바꾸고, 좁은 칸에서는 두 줄로 나눠 읽기 쉽게 했습니다.\n- 의식 보상에서 보류 버튼을 눌러도 가격이 사라지지 않습니다.\n- 의식 보상 창을 열었는데도 '보상을 찾지 못했어요'가 나오던 문제를 고쳤습니다.\n- 물물교환의 징조, 재기의 징조처럼 그림이 비슷한 의식 보상이 '?'로 나오던 문제를 줄였습니다.\n- 아이템 평가의 매물 비교에서 두 줄짜리 옵션 하나가 서로 다른 옵션 두 개처럼 보이던 문제를 고쳤습니다.\n- 정규식 편집 창에 초기화 버튼을 추가했습니다.\n- 카카오 거래소가 느릴 때 거래소 링크가 제대로 열리지 않던 문제를 고쳤습니다.\n",
-  "pub_date": "2027-01-01T21:27:24.580Z",
+  "version": "1.0.106",
+  "notes": "# poe2way desktop 1.0.106\n\n- 유니크 시세의 신뢰도를 실제 가격 계산에 쓴 매물 수로 판단합니다.\n- 의식 보상 가격이 떠 있을 때 Esc를 누르면 가격이 먼저 닫힙니다.\n- 공물이 부족해 어둡게 보이는 의식 보상의 인식을 개선하고, 읽지 못한 보상이 있으면 다시 읽는 방법을 안내합니다.\n",
+  "pub_date": "2027-01-02T07:39:21.855Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbDlZZ28zMGo5UjF2dHVHdXNLcGcyeGd5K3FnOGZYOEh6TERyZGkrdGtMNjB6M3pTNW9PR3NNbjFiY2ZTNCtMaG5hQnZsd3FkZWltblhPbjQwZWJOaFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODM4NzQzCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4xMDVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDUKcUxKWXZTc2MzcUtzaHZ4SVNpN1ZHeTNJK0pvK1ZoZW1xK3RNYmlZeWR4R2dVTlA0d2Q5ejJlMWlCczJPdHN2QlhrbjRycy9TVGNjcEVyYXQ5MWJyQ2c9PQo=",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.105/poe2way-desktop_1.0.105_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbCtLaFFreXBweTFnWUtyZnloSHZiTEQwK1RxTmp6Mk1zODV2NU9yQ00rdXViYlQ1dThDRkxrbFRMT0cvbXY4Z1VmNXYrbmgrYTYveWowckx3L042OFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc1NDcwCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4xMDZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDYKWHFsNXhxYXk2cldhKzd4K3hsUXo4d25jR3NoM0ZhS0ExRzNrYThFTG15S1FCdlRMR2Y5WGl5RDIxN3RVTTNjdjYzY3dleWFLRSt3akxPVWpJc3pSQ2c9PQo=",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.106/poe2way-desktop_1.0.106_x64-setup.exe"
     }
   }
 }
