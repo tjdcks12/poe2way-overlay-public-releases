@@ -1,11 +1,11 @@
 {
-  "version": "1.0.106",
-  "notes": "# poe2way desktop 1.0.106\n\n- 유니크 시세의 신뢰도를 실제 가격 계산에 쓴 매물 수로 판단합니다.\n- 의식 보상 가격이 떠 있을 때 Esc를 누르면 가격이 먼저 닫힙니다.\n- 공물이 부족해 어둡게 보이는 의식 보상의 인식을 개선하고, 읽지 못한 보상이 있으면 다시 읽는 방법을 안내합니다.\n",
-  "pub_date": "2027-01-02T07:39:21.855Z",
+  "version": "1.0.107",
+  "notes": "# poe2way desktop 1.0.107\n\n- 한국어나 영어로 게임할 때 화폐 거래소의 아이템 선택 창에서 단축키를 누르면 품목마다 시세와 24시간 변동률을 보여 줍니다. 설정에서 안내를 읽고 동의하면 쓸 수 있습니다.\n- 검색 창(Alt+F)에 주얼 탭을 추가했습니다. 원하는 옵션이 붙은 주얼을 보관함과 상점에서 찾을 수 있습니다.\n- 주얼을 평가하면 핵심 옵션과 그 개수를 표시합니다.\n- 유니크를 평가하면 시세를 좌우하는 옵션을 처음부터 켜고 검색합니다.\n- 의식 창이 열려 있는데도 '보상을 찾지 못했어요'가 나오던 문제를 고쳤습니다.\n- 크래프팅에서 원하는 옵션이 여러 개일 때 더 저렴한 제작 순서를 추천합니다.\n- 생명력 재생 옵션이 있는 아이템을 크래프팅으로 가져오지 못하던 문제를 고쳤습니다.\n",
+  "pub_date": "2027-01-02T10:44:10.340Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbCtLaFFreXBweTFnWUtyZnloSHZiTEQwK1RxTmp6Mk1zODV2NU9yQ00rdXViYlQ1dThDRkxrbFRMT0cvbXY4Z1VmNXYrbmgrYTYveWowckx3L042OFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc1NDcwCWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4xMDZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDYKWHFsNXhxYXk2cldhKzd4K3hsUXo4d25jR3NoM0ZhS0ExRzNrYThFTG15S1FCdlRMR2Y5WGl5RDIxN3RVTTNjdjYzY3dleWFLRSt3akxPVWpJc3pSQ2c9PQo=",
-      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.106/poe2way-desktop_1.0.106_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSay9VbXRINFhYbC83K21NSjM1RGcrcFYwL2t6ajV0MmJlM3Zlc2Ywbm5Rd1I0VmFHR0FhOXBQTDFYaGlHR1pZUy8zUzFmTTREZXJQanQ5TXdCK291dlNJT1MxNldjcUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODg2NDI1CWZpbGU6cG9lMndheSBkZXNrdG9wXzEuMC4xMDdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDcKNlEwY1d6UFNjcUlqTVNKRi9OeEl5WFB0UFhyUWFaQ2hKVjgya0JZeTN0bm1FTW16N0FNWFRDV1hwWGdQbngycW9jeVhEdFVYMjE0cnVoRzA1Q2JRQVE9PQo=",
+      "url": "https://github.com/tjdcks12/poe2way-overlay-public-releases/releases/download/v1.0.107/poe2way-desktop_1.0.107_x64-setup.exe"
     }
   }
 }
